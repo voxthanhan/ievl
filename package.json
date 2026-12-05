@@ -7,6 +7,7 @@
     "build": "npm run content:check && next build --webpack",
     "start": "next start",
     "content:check": "velite --clean && tsx scripts/check-content.ts",
+    "check:site": "node scripts/check-site.mjs",
     "typecheck": "npm run content:check && tsc --noEmit"
   },
   "engines": {

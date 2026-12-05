@@ -3,6 +3,11 @@ import { resolve, sep } from 'node:path';
 import { lessons } from '../.velite/index.js';
 
 const errors: string[] = [];
+const md14Codes = new Set(lessons.filter((lesson) => lesson.moduleCode === 'MĐ 14').map((lesson) => lesson.lessonCode));
+for (let number = 1; number <= 10; number++) {
+  const code = 'MĐ 14.' + String(number).padStart(2, '0');
+  if (!md14Codes.has(code)) errors.push(`Thiếu bài ${code}`);
+}
 
 function report(lesson: string, issue: string) {
   errors.push(`${lesson}: ${issue}`);
@@ -16,7 +21,12 @@ function isLocalFileUnder(root: string, name: string) {
 
 for (const lesson of lessons) {
   const { slug, figures, presentation, source } = lesson;
-  if (!isLocalFileUnder('docs', source.file.replace(/^docs\//, ''))) report(slug, `thiếu tài liệu nguồn ${source.file}`);
+  const sourceName = source.file.replace(/^docs\//, '');
+  if (source.localOnly) {
+    if (!/^docs\/[^/\\]+\.docx?$/i.test(source.file)) report(slug, `đường dẫn tài liệu gốc không hợp lệ: ${source.file}`);
+  } else if (!isLocalFileUnder('docs', sourceName)) {
+    report(slug, `thiếu tài liệu nguồn ${source.file}`);
+  }
 
   const figureIds = new Set<string>();
   for (const figure of figures) {

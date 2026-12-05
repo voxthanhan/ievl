@@ -1,0 +1,2404 @@
+---
+title: Khái quát chung về hệ thống trang bị điện
+slug: md-14-01
+moduleCode: MĐ 14
+moduleTitle: Trang bị điện
+lessonCode: MĐ 14.01
+section: Bài 1 · Trang bị điện
+summary: Cấu trúc truyền động điện, đặc tính động cơ và cách tính chọn công suất.
+status: preview
+source:
+  file: docs/14. MĐ 14. Trang bị điện.doc
+  section: Bài 1 · KHÁI QUÁT CHUNG VỀ HỆ THỐNG TRANG BỊ ĐIỆN
+  localOnly: true
+  tables: 17
+figures:
+  - id: overview
+    src: /images/lessons/md-14-01/overview.svg
+    title: Cấu trúc hệ truyền động điện
+    label: Minh họa nguyên lý
+    alt: Nguồn và bộ biến đổi → Động cơ điện → Bộ truyền lực → Máy công tác. Điều khiển nhận lệnh và tín hiệu phản hồi của hệ.
+    note: Điều khiển nhận lệnh và tín hiệu phản hồi của hệ. Tóm tắt từ phần nguyên lý trong giáo trình.
+presentation:
+  - id: muc-tieu
+    title: Mục tiêu bài học
+    points:
+      - Nhận biết các phần tử của hệ truyền động điện.
+      - Đọc đặc tính cơ của động cơ.
+      - Xác định dữ liệu cần thiết khi tính chọn công suất.
+    section: mục-tiêu
+  - id: nguyen-ly
+    title: Cấu trúc hệ truyền động điện
+    points:
+      - Theo dõi đường truyền năng lượng từ nguồn tới máy công tác.
+      - Phân biệt phần lực và phần điều khiển.
+    section: nội-dung-giáo-trình
+    figure: overview
+  - id: phan-tich
+    title: Đọc đặc tính cơ
+    points:
+      - Đối chiếu mômen và tốc độ trên đồ thị.
+      - Xác định điểm làm việc từ đặc tính động cơ và tải.
+    section: nội-dung-giáo-trình
+  - id: doi-chieu
+    title: Các trạng thái làm việc
+    points:
+      - So sánh quá trình mở máy, làm việc và hãm.
+      - Đối chiếu chiều mômen với chiều chuyển động trên đặc tính.
+    section: nội-dung-giáo-trình
+  - id: van-dung
+    title: Tính chọn công suất động cơ
+    points:
+      - Xác định chế độ tải và đại lượng đã cho.
+      - Đọc đồ thị phụ tải trước khi áp dụng phương pháp tính.
+      - Kiểm tra điều kiện phát nóng và quá tải theo bài.
+    section: nội-dung-giáo-trình
+  - id: on-tap
+    title: Ôn tập và bài tập
+    points:
+      - Chỉ ra vai trò của các khối trên sơ đồ truyền động.
+      - Trình bày dữ liệu cần thu thập trước khi chọn động cơ.
+    section: ôn-tập-và-báo-cáo
+    question:
+      prompt: Vì sao phải xem đồ thị phụ tải khi chọn động cơ?
+      answer: Tải thay đổi theo thời gian. Đồ thị cho biết các mức tải và thời gian tương ứng để xét công suất và điều kiện làm việc.
+---
+
+## Mục tiêu
+
+- Nhận biết các phần tử của hệ truyền động điện.
+- Đọc đặc tính cơ của động cơ.
+- Xác định dữ liệu cần thiết khi tính chọn công suất.
+
+## Nội dung giáo trình
+
+> **Ghi chú bản số hóa.** Bản Word có 16 vị trí hình thiếu ảnh nhúng. Các vị trí này được đánh dấu trong bài đọc. 1 đối tượng đồ họa Word cần đối chiếu lại với bản nguồn. Các ký tự công thức thuộc bộ mã Symbol cũ chưa xác định được được đánh dấu “〔ký hiệu Word〕”. Đối chiếu công thức với bản Word khi sử dụng.
+
+### **Giới thiệu:**
+
+Bài học này sẽ giới thiệu tới sinh viên các khái niệm hệ truyền động điện, hệ truyền động điện của máy sản xuất, cấu trúc và cách phân loại hệ thống truyền động điện, từ đó giúp sinh viên có thể phân tích được các hệ truyền động điện trong thực tế cũng như có được nguồn kiến thức cơ bản để phục vụ cho các bài học tiếp theo.
+
+### **Mục tiêu:**
+
+\- Trình bày được khái niệm, đặc điểm, ý nghĩa của hệ truyền động điện.
+
+\- Giải thích được cấu trúc chung và phân loại hệ truyền động điện.
+
+\- Rèn luyện đức tính chủ động, nghiêm túc trong học tập và công việc.
+
+**Nội dung chính:**
+
+### **1. Những khái niệm cơ bản về hệ thống truyền điện**
+
+#### 1.1. Định nghĩa hệ truyền động điện.
+
+Truyền động cho một máy, một dây chuyền sản xuất mà dùng năng lượng điện thì gọi là truyền động điện (TĐĐ).
+
+Định nghĩa: Hệ truyền động điện là một tập hợp các thiết bị như: thiết bị điện, thiết bị điện từ, thiết bị điện tử, cơ, thủy lực phục vụ cho việc biến đổi điện năng thành cơ năng cung cấp cho cơ cấu chấp hành trên các máy sản xuất, đồng thời có thể điều khiển dòng năng lượng đó theo yêu cầu công nghệ của máy sản xuất.
+
+Ví dụ: - Hệ truyền động của máy bơm nước
+
+> \- Truyền động mâm cặp của máy tiện
+>
+> \- Truyền động của cần trục và máy nâng
+
+![Hình từ Word, image1](/images/lessons/md-14-01/media/image1.png)
+
+2.  **Hệ truyền động của máy sản xuất.**
+
+Máy sản xuất là thiết bị sử dụng để sản xuất sản phẩm và thực hiện yêu cầu công nghệ.
+
+CCSX: Cơ cấu sản xuất hay cơ cấu làm việc, thực hiện các thao tác sản xuất và công nghệ (gia công chi tiết, nâng - hạ tải trọng, dịch chuyển...).
+
+Hệ truyền động của máy sản xuất là tập hợp các thiết bị phục vụ cho việc truyền chuyển động từ động cơ điện tới cơ cấu sản xuất thực hiện việc sản xuất ra sản phẩm theo yêu cầu công nghệ.
+
+Hệ truyền động của máy sản xuất.
+
+1.  Truyền động của máy bơm nước.
+
+> ![Hình từ Word, image2](/images/lessons/md-14-01/media/image2.png)
+
+*Hình 1-1. Truyền động của máy bơm nước*
+
+Động cơ điện Đ biến đổi điện năng thành cơ năng tạo ra mômen M làm quay trục máy và các cánh bơm. Cánh bơm chính là cơ cấu công tác CT nó chịu tác động của nước tạo ra Momen M_(CT) ngược chiều tốc độ quay ω của trục, chính Momen này tác động lên trục động cơ, ta gọi nó là Momen cản M_(C). Nếu M_(C) cân bằng với Momen động cơ: M_(C) = M thì hệ sẽ có chuyển động ổn định với tốc độ không đổi ω = const.
+
+2.  Truyền động mâm cặp máy tiện.
+
+> ![Hình từ Word, image3](/images/lessons/md-14-01/media/image3.png)
+
+*Hình 1-2.Truyền động mâm cặp máy tiện*
+
+Cơ cấu công tác CT bao gồm mâm cặp MC, phôi PH được kẹp trên mâm và dao cắt DC. Khi làm việc động cơ Đ tạo ram omen M làm quay trục, qua bộ truyền lực TL chuyển động quay được truyền dến mâm cặp và phôi. Lực cắt do dao tạo ra trên phôi sẽ hình thành Momen M_(CT) tác động trên cơ cấu công tác có chiều ngược với chiều chuyển động. Nếu dời điểm đặt của M_(CT) về trục dộng cơ ta có Momen cản M_(C). Nếu M_(C) cân bằng với Momen động cơ: M_(C) = M thì hệ sẽ có chuyển động ổn định với tốc độ không đổi ω = const.
+
+3.  Truyền động của cần trục hoặc máy nâng.
+
+> ![Hình từ Word, image4](/images/lessons/md-14-01/media/image4.png)
+
+*Hình 1- 3.Truyền động của cần trục*
+
+Cơ cấu công tác gồm trống tời TT, dây cáp C và tải trọng G. Lực trọng trường G tác động lên trống tời tạo ra Momen trên cơ cấu công tác M_(CT) và nếu dời điểm đặt của M_(CT) về trục dộng cơ ta có Momen cản M_(C). Nếu M_(C) cân bằng với Momen động cơ: M_(C) = M thì hệ sẽ có chuyển động ổn định với tốc độ không đổi ω = const.
+
+#### **1.3. Cấu trúc chung của hệ truyền động điện. (**Hình 4)
+
+> Về cấu trúc, một hệ thống TĐĐ nói chung bao gồm các khâu:
+
+![Hình từ Word, image5](/images/lessons/md-14-01/media/image5.png)
+
+*Hình 1-4. Cấu trúc chung của hệ truyền động điện*
+
+**BBĐ**: Bộ biến đổi, dùng để biến đổi loại dòng điện (xoay chiều thành một chiều hoặc ngược lại), biến đổi loại nguồn (nguồn áp thành nguồn dòng hoặc ngược lại), biến đổi mức điện áp (hoặc dòng điện), biến đổi số pha, biến đổi tần số...
+
+Các BBĐ thường dùng là máy phát điện, hệ máy phát - động cơ (hệ F-Đ), các chỉnh lưu không điều khiển và có điều khiển, các bộ biến tần...
+
+**Đ**: Động cơ điện, dùng để biến đổi điện năng thành cơ năng hay cơ năng thành điện năng (khi hãm điện). Động cơ có các loại: một chiều, xoay chiều và các loại động cơ đặc biệt. Các động cơ điện thường dùng là: động cơ xoay chiều KĐB ba pha rôto dây quấn hay lồng sóc; động cơ điện một chiều kích từ song song, nối tiếp hay kích từ bằng nam châm vĩnh cữu; động cơ xoay chiều đồng bộ...
+
+**TL**: Khâu truyền lực, dùng để truyền lực từ động cơ điện đến cơ cấu sản xuất hoặc dùng để biến đổi dạng chuyển động (quay thành tịnh tiến hay lắc) hoặc làm phù hợp về tốc độ, mômen, lực. Để truyền lực, có thể dùng các bánh răng, thanh răng, trục vít, xích, đai truyền, các bộ ly hợp cơ hoặc điện từ...
+
+**CCSX**: Cơ cấu sản xuất hay cơ cấu làm việc, thực hiện các thao tác sản xuất và công nghệ (gia công chi tiết, nâng - hạ tải trọng, dịch chuyển...).
+
+**ĐK**: Khối điều khiển, là các thiết bị dùng để điều khiển bộ biến đổi BBĐ, động cơ điện Đ, cơ cấu truyền lực. Khối điều khiển bao gồm các cơ cấu đo lường, các bộ điều chỉnh tham số và công nghệ, các khí cụ, thiết bị điều khiển đóng cắt có tiếp điểm (các rơle, công tắc tơ) hay không có tiếp điểm (điện tử, bán dẫn). Một số hệ TĐĐ TĐ khác có cả mạch ghép nối với các thiết bị tự động khác như máy tính điều khiển, các bộ vi xử lý, PLC...
+
+Các thiết bị đo lường, cảm biến (sensor) dùng để lấy các tín hiệu phản hồi có thể là các loại đồng hồ đo, các cảm biến từ, cơ, quang...
+
+\* Một hệ thống TĐĐ không nhất thiết phải có đầy đủ các khâu nêu trên. Tuy nhiên, một hệ thống TĐĐ bất kỳ luôn bao gồm hai phần chính:
+
+\- Phần lực: Bao gồm bộ biến đổi và động cơ điện.
+
+\- Phần điều khiển.
+
+\* Một hệ thống truyền động điện được gọi là hệ hở khi không có phản hồi, và được gọi là hệ kín khi có phản hồi, nghĩa là giá trị của đại lượng đầu ra được đưa trở lại đầu vào dưới dạng một tín hiệu nào đó để điều chỉnh lại việc điều khiển sao cho đại lượng đầu ra đạt giá trị mong muốn.
+
+#### **1.4. Phân loại các hệ truyền động điện.**
+
+Người ta phân loại các hệ truyền động điện theo nhiều cách khác nhau tùy theo đặc điểm của động cơ điện sử dụng trong hệ, theo mức độ tự động hoá, theo đặc điểm hoặc chủng loại thiết bị của bộ biến đổi... Từ cách phân loại sẽ hình thành tên gọi của hệ.
+
+*a) Theo đặc điểm của động cơ điện:*
+
+\- Truyền động điện một chiều: Dùng động cơ điện một chiều. Truyền động điện một chiều sử dụng cho các máy có yêu cầu cao về điều chỉnh tốc độ và mômen, nó có chất lượng điều chỉnh tốt. Tuy nhiên, động cơ điện một chiều có cấu tạo phức tạp và giá thành cao, hơn nữa nó đòi hỏi phải có bộ nguồn một chiều, do đó trong những trường hợp không có yêu cầu cao về điều chỉnh, người ta thường chọn động cơ KĐB để thay thế.
+
+\- Truyền động điện không đồng bộ: Dùng động cơ điện xoay chiều không đồng bộ. Động cơ KĐB ba pha có ưu điểm là có kết cấu đơn giản, dễ chế tạo, vận hành an toàn, sử dụng nguồn cấp trực tiếp từ lưới điện xoay chiều ba pha. Tuy nhiên, trước đây các hệ truyền động động cơ KĐB lại chiếm tỷ lệ rất nhỏ do việc điều chỉnh tốc độ động cơ KĐB có khó khăn hơn động cơ điện một chiều. Trong những năm gần đây, do sự phát triển mạnh mẽ của công nghiệp chế tạo các thiết bị bán dẫn công suất và kỹ thuật điện tử tin học, truyền động không đồng bộ phát triển mạnh mẽ và được khai thác các ưu điểm của mình, đặc biệt là các hệ có điều khiển tần số. Những hệ này đã đạt được chất lượng điều chỉnh cao, tương đương với hệ truyền động một chiều.
+
+*-* Truyền động điện đồng bộ: Dùng động cơ điện xoay chiều đồng bộ ba pha. Động cơ điện đồng bộ ba pha trước đây thường dùng cho loại truyền động không điều chỉnh tốc độ, công suất lớn hàng trăm KW đến hàng MW (các máy nén khí, quạt gió, bơm nước, máy nghiền.v.v..).
+
+> Ngày nay do sự phát triển mạnh mẽ của công nghiệp điện tử, động cơ đồng bộ được nghiên cứu
+>
+> ứng dụng nhiều trong công nghiệp, ở mọi loại giải công suất từ vài trăm W (cho cơ cấu ăn dao máy
+>
+> cắt gọt kim loại, cơ cấu chuyển động của tay máy, người máy) đến hàng MW (cho các truyền động máy cán, kéo tàu tốc độ cao...).
+
+*b) Theo tính năng điều chỉnh:*
+
+\- Truyền động không điều chỉnh: Động cơ chỉ quay máy sản xuất với một tốc độ nhất định.
+
+\- Truyền có điều chỉnh: Trong loại này, tuỳ thuộc yêu cầu công nghệ mà ta có truyền động điều chỉnh tốc độ, truyền động điều chỉnh mômen, lực kéo và truyền động điều chỉnh vị trí.
+
+*c) Theo thiết bị biến đổi:*
+
+> \- Hệ máy phát - động cơ (F-Đ): Động cơ điện một chiều được cấp điện từ một máy phát điện một chiều (bộ biến đổi máy điện).
+
+Thuộc hệ này có hệ máy điện khuếch đại - động cơ (MĐKĐ - Đ), đó là hệ có BBĐ là máy điện
+
+> khuếch đại từ trường ngang.
+
+\- Hệ chỉnh lưu - động cơ (CL - Đ): Động cơ một chiều được cấp điện từ một bộ chỉnh lưu
+
+> (BCL). Chỉnh lưu có thể không điều khiển (Điôt) hay có điều khiển (Thyristor)...
+
+*d) Một số cách phân loại khác:*
+
+> Ngoài các cách phân loại trên, còn có một số cách phân loại khác như truyền động đảo chiều và không đảo chiều, truyền động đơn (nếu dùng một động cơ) và truyền động nhiều động cơ (nếu dùng nhiều động cơ để phối hợp truyền động cho một cơ cấu công tác), truyền động quay và truyền động thẳng...
+
+### 2. Động cơ điện và các đặc tính cơ bản của động cơ điện
+
+### 2.1.Đặc tính của động cơ điện DC, các trạng thái khởi động và hãm
+
+#### 2.1.1. Động cơ điện một chiều kích từ độc lập
+
+1.  Phương trình đặc tính cơ.
+
+Sơ đồ điện, động cơ điện một chiều được kí hiệu như hình vẽ.
+
+Động cơ điện một chiều kích từ độc lập: Cuộn kích từ được cấp điện từ nguồn một chiều độc lập với nguồn điện cấp cho rôto.
+
+![Hình từ Word, image6](/images/lessons/md-14-01/media/image6.png)
+
+a b
+
+*Hình 1-5. Sơ đồ nguyên lý động cơ điện một chiều*
+
+a, Sơ đồ nguyên lý động cơ điện một chiều kích từ độ
+
+b, Sơ đồ nguyên lý động cơ điện một chiều kích từ độc song song
+
+Nếu cuộn kích từ và cuộn dây phần ứng được cấp điện bởi cùng một nguồn điện thì động cơ là loại kích từ song song. Trường hợp này nếu nguồn điện có công suất rất lớn so với công suất động
+
+cơ thì tính chất động cơ sẽ tương tự như động cơ kích từ độc lập.
+
+Khi động cơ làm việc, rôto mang cuộn dây phần ứng quay trong từ trường của cuộn cảm nên trong cuộn ứng xuất hiện một sức điện động cảm ứng có chiều ngược với điện áp đặt vào phần ứng động cơ. Theo sơ đồ nguyên lý có thể viết phương trình cân bằng điện áp của mạch phần ứng (rôto) như sau:
+
+\- Phương trình cân bằng điện áp của mạch phần ứng
+
+U_(ư) = E_(ư) + (R_(ư) + R_(f)). I_(ư)
+
+Trong đó:
+
+U_(ư) : Điện áp phần ứng
+
+E_(ư) : Sức điện động phần ứng
+
+R_(ư) : Điện trở của mạch phần ứng
+
+R_(f) : Điện trở phụ trong mạch phần ứng
+
+I_(ư) : Dòng điện mạch phần ứng
+
+Với: R_(ư) = r_(ư) + r_(cf) + r_(b) + r_(ct)
+
+E_(ư) = ![Hình từ Word, image7](/images/lessons/md-14-01/media/image7-wmf.png) = K![Hình từ Word, image8](/images/lessons/md-14-01/media/image8-wmf.png)
+
+Trong đó: P : Số đôi cực từ chính
+
+N : Số thanh dẫn tác dụng của cuộn dây phần ứng
+
+a : Số đôi mạch nhánh song song của cuộn dây phần ứng
+
+![Hình từ Word, image9](/images/lessons/md-14-01/media/image9-wmf.png): Từ thông kích từ dưới 1 cực từ
+
+![Hình từ Word, image10](/images/lessons/md-14-01/media/image10-wmf.png)Tốc độ góc
+
+K = ![Hình từ Word, image11](/images/lessons/md-14-01/media/image11-wmf.png) : Hệ số cấu tạo của động cơ
+
+\- Nếu biểu diễn sức điện động theo tốc độ quay n (V/p^(’)) thì:
+
+E_(ư) = K_(C). ![Hình từ Word, image12](/images/lessons/md-14-01/media/image12-wmf.png)n = ![Hình từ Word, image13](/images/lessons/md-14-01/media/image13-wmf.png)
+
+\- Phương trình đặc tính cơ điện của động cơ điện 1 chiều kích từ độc lập
+
+ω = ![Hình từ Word, image14](/images/lessons/md-14-01/media/image14-wmf.png)
+
+\- Phương trình đặc tính cơ của động cơ điện 1 chiều kích từ độc lập
+
+ω = ![Hình từ Word, image15](/images/lessons/md-14-01/media/image15-wmf.png)
+
+\- Đặc tính cơ điện:
+
+![Hình từ Word, image16](/images/lessons/md-14-01/media/image16.png)
+
+*Hình 1-6. Đặc tính cơ điện của động cơ*
+
+\- Đặc tính cơ:
+
+![Hình từ Word, image17](/images/lessons/md-14-01/media/image17.png)
+
+*Hình 1-7.Đặc tính cơ của động cơ*
+
+\- Khi I_(ư) = 0 hoặc M = 0 ta có:
+
+ω = ![Hình từ Word, image18](/images/lessons/md-14-01/media/image18-wmf.png)
+
+ω₀ : Gọi là tốc độ không tải ký tưởng của động cơ
+
+\- Khi ω_(ư) = 0 ta có:
+
+![Hình từ Word, image19](/images/lessons/md-14-01/media/image19-wmf.png) và M = Kφ.I_(nm)
+
+I_(nm) và M_(nm): Gọi là dòng điện ngắn mạch và Momen ngắn mạch
+
+*Bài tập thực hành:*
+
+*Câu 1:* Một động cơ DCKT độc lập c ó P_(đm)=15KW, U_(đm)= 220V, I_(đm)= 81,5A, Giá trị của điện trở phần ứng R_(ư) theo phương pháp tính gần đúng là:
+
+1.  0.22Ω
+
+#### 2.1 Ω
+
+3.  0.1Ω
+
+4.  0.05Ω
+
+*Câu 2:* Đặc tính cơ và đặc tính cơ điện của động cơ DC KT độc lập có dạng
+
+1.  Parabol
+
+2.  Hybepol
+
+3.  Đường thẳng
+
+4.  Đường cong
+
+*Câu 3:* Khi tăng tải trên trục động cơ DCKT độc lập sẽ làm
+
+1.  Dòng I_(ư) giảm
+
+2.  Dòng I_(ư) =const
+
+3.  Dòng I_(ư) tăng
+
+4.  Dòng I_(ư) =const, và I_(kt) tăng
+
+*Câu 4:* Động cơ kích từ độc lập được xem như tương đương với động cơ DCLKT song song khi\
+A. Điện trở phụ hai loại động cơ như nhau
+
+> B. Cuộn kích từ hai loại động cơ như nhau
+>
+> C. Điện áp đặt vào hai loại động cơ như nhau
+>
+> D. Nguồn điện 1 chiều có công suất vô cùng lớn và điện trở trong của nguồn được xem như bằng không
+
+*Câu 5:* Động cơ một chiều kích từ độc lập truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>P<sub>đm</sub> (kW)</td> <td>U<sub>đm</sub> (V)</td> <td>n (vg/ph)</td> <td> η<sub>đm</sub></td> <td>J (kgm<sup>2</sup>)</td> </tr> <tr> <td>4.4</td> <td>220</td> <td>1500</td> <td>0.85</td> <td>0.07</td> </tr> </tbody> </table>
+
+a\) Tính dòng điện định mức và điện trở phần ứng
+
+b\) Xây dựng đặc tính cơ tự nhiên của động cơ.
+
+c\) Tính tốc độ của động cơ khi M_(c) =2,5 M_(đm)
+
+1.  Các tham số ảnh hưởng phương trình đặc tính cơ.
+
+*a. Ảnh hưởng của điện trở phần ứng.*
+
+\- Giả thiết: U_(ư) = U_(đm) = const
+
+φ = φ_(đm) = const
+
+\- Muốn thay đổi điện trở mạch phần ứng ta nối thêm điện trở phụ R_(f) vào mạch phần ứng.
+
+Ta có: ω₀ = ![Hình từ Word, image20](/images/lessons/md-14-01/media/image20-wmf.png) const
+
+β = ![Hình từ Word, image21](/images/lessons/md-14-01/media/image21-wmf.png)
+
+\- Khi R_(f) càng lớn thì β càng nhỏ nghĩa là đặc tính cơ càng dốc. ứng với R_(f) = 0 ta có đường đặc tính cơ tự nhiên.
+
+![Hình từ Word, image22](/images/lessons/md-14-01/media/image22.png)
+
+*Hình 1-8.Các đặc tính cơ của động cơ điện một chiều kích từ độc lập*
+
+*khi thay đổi điện trở phụ phần ứng*
+
+Như vậy thay đổi R_(f) ta được 1 họ đặc tính biến trở có dạng như trên. ứng với một phụ tải M_(C) nào đó, nếu R_(f) càng lớn thì tốc độ động cơ càng giảm đồng thời dòng điện ngắn mạch cũng giảm. Cho nên ta thường sử dụng phương pháp này để hạn chế dòng điện và điều chỉnh tốc độ động cơ phía dưới tốc độ cơ bản.
+
+*b. Ảnh hưởng của điện áp phần ứng*
+
+\- Giả thiết: φ = φ_(đm) = const
+
+\- Khi thay đổi điện áp theo hướng giảm so với U_(đm) ta có:
+
+\+ Tốc độ không tải:
+
+ω_(0x) = ![Hình từ Word, image23](/images/lessons/md-14-01/media/image23-wmf.png) var
+
+\+ Độ cứng đặc tính cơ:
+
+β = ![Hình từ Word, image24](/images/lessons/md-14-01/media/image24-wmf.png) const
+
+\- Đường đặc tính cơ:
+
+![Hình từ Word, image25](/images/lessons/md-14-01/media/image25.png)
+
+*Hình 1-9.Các đặc tính cơ của động cơ điện một chiều kích từ độc lập*
+
+*khi thay đổi điện áp phần ứng*
+
+\- Khi giảm điện áp thì Momen ngắn mạch, I_(nm) của động cơ giảm và tốc độ của động cơ cũng giảm ứng với 1 phụ tải nhất định. Do đó phương pháp này cũng được dùng để điều chỉnh tốc độ động cơ và hạn chế dòng điện khi khởi động.
+
+*c. ảnh hưởng của từ thông*
+
+\- Giả thiết: U_(ư) = U_(đm) = const
+
+R_(ư) = const
+
+\- Muốn thay đổi φ ta có thay đổi I_(KT) động cơ
+
+ω_(0X) = ![Hình từ Word, image26](/images/lessons/md-14-01/media/image26-wmf.png)
+
+β = ![Hình từ Word, image27](/images/lessons/md-14-01/media/image27-wmf.png)
+
+\- Thực tế thường điều chỉnh giảm từ thông. Nên khi φ_(X) giảm thì ω_(0X) tăng, còn β sẽ giảm. Ta có một họ đặc tính cơ với ω_(0X) tăng dần và độ cứng của đặc tính giảm dần khi giảm từ thông.
+
+![Hình từ Word, image28](/images/lessons/md-14-01/media/image28.png)
+
+*Hình 1-10. Đặc tính cơ điện và đặc tính cơ của ĐCĐ một chiều kích từ độc lập khi giảm*
+
+*từ thông*
+
+\- Khi thay đổi từ thông thì:
+
+I_(nm) = ![Hình từ Word, image29](/images/lessons/md-14-01/media/image29-wmf.png) const
+
+M_(nm) = K.φ_(X).I_(nm) = var
+
+- Với dạng Momen phụ tải M_(C) thích hợp với chế độ làm việc của động cơ thì khi giảm φ tốc độ động cơ tăng lên.
+
+*Bài tập thực hành:*
+
+*Câu 1:* Một động cơ DCKT độc lập c ó P_(đm)=15KW, U_(đm)= 220V, I_(đm)= 81,5A, Giá trị của điện trở phần ứng R_(ư) theo phương pháp tính gần đúng là:
+
+5.  0.22Ω
+
+#### 2.1 Ω
+
+7.  0.1Ω
+
+8.  0.05Ω
+
+*Câu 2:* Đặc tính cơ và đặc tính cơ điện của động cơ DC KT độc lập có dạng
+
+5.  Parabol
+
+6.  Hybepol
+
+7.  Đường thẳng
+
+8.  Đường cong
+
+*Câu 3:* Giảm từ thông của động cơ DCKT song song sẽ làm
+
+1.  n₀ giảm, β tăng
+
+2.  n₀ tăng, β giảm
+
+3.  n₀ = 0, β ≠ 0
+
+4.  n₀ ≠ 0, β = 0
+
+*Câu 4:* Giả thiết ϕ = ϕ_(đm) = const, R_(ư)= const. Khi giảm điện áp đặt vào phần ứng của động cơ DCKT song song
+
+1.  n₀ giảm, β tăng
+
+2.  n₀ tăng, β giảm
+
+3.  n₀ giảm, β = const
+
+4.  n₀ = 0, β = 0
+
+*Câu 5:* Hai điểm cần xác định trong hệ trục tọa độ để vẽ đặc tính cơ điện tự nhiên của động cơ DC KT độc lập là:
+
+1.  Điểm 1: (0. ω0 ), điểm 2: (Iđm, ωđm)
+
+2.  Điểm 1: (0. ω₀ ), điểm 2: (0_(,) ω_(đm))
+
+3.  Điểm 1: (0. φ _(đm) ), điểm 2: (I_(đm,) 0)
+
+4.  Điểm 1: (I_(đm) . ω₀ ), điểm 2: (0_(,) ω_(đm))
+
+*Câu 6:* Phương trình đặc tính cơ của động cơ DC KT song song
+
+1.  n = (U/ K_(E)φ) + (R_(ư) + R_(f) ) M/ K_(M) K_(E) φ²
+
+2.  n = (U/ K_(E)φ) - (R_(ư) + R_(f) ) M/ K_(M) K_(E) φ²
+
+3.  n = (U/ K_(E)φ) - R_(ư) M/ K_(M) K_(E) φ²
+
+4.  n = (U/ K_(E)φ) + R_(ư) M/ K_(M) K_(E) φ²
+
+*Câu 7:* Muốn thay đổi từ thông của động cơ DCKT song song người tat hay đổi
+
+1.  Điện áp đặt vào phần ứng
+
+2.  điện trở phần ứng
+
+3.  Điện trở cuộn kích từ
+
+4.  Dòng điện phần ứng
+
+*Câu 8:* Khi tăng điện trở trên dây quấn phần ứng của động cơ Dc KT độc lập
+
+1.  Đặc tính cơ dốc hơn
+
+2.  Đặc tính cơ bình thường
+
+3.  Độ dốc đặc tính cơ ít dốc hơn
+
+4.  Đặc tính cơ cứng tuyết đối
+
+*Câu 9:* Khi cho điện trở phụ vào mạch phần ứng của động cơ DCKT song song
+
+1.  Độ cứng đặc tính cơ β sẽ lớn
+
+2.  Độ cứng đặc tính cơ β sẽ nhỏ
+
+3.  Độ cứng đặc tính cơ β -&gt; ∞
+
+4.  Độ cứng đặc tính cơ β = 0
+
+*Câu 10:* Động cơ một chiều kích từ độc lập truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>P<sub>đm</sub> (kW)</td> <td>U<sub>đm</sub> (V)</td> <td>n (vg/ph)</td> <td> η<sub>đm</sub></td> <td>J (kgm<sup>2</sup>)</td> </tr> <tr> <td>4.4</td> <td>220</td> <td>1500</td> <td>0.85</td> <td>0.07</td> </tr> </tbody> </table>
+
+Xây dựng đặc tính cơ nhân tạo trong các trường hợp
+
+a\) Điện áp trong mạch phần ứng là 200V.
+
+b\) Mác them điện trở phụ bằng 5 Ω vào trong mạch phần ứng.
+
+2.  Khởi động và tính toán điện trở khởi động.
+
+\- Dòng điện khởi động ban đầu là:
+
+I_(nm) = ![Hình từ Word, image30](/images/lessons/md-14-01/media/image30-wmf.png)
+
+R_(ư) : Thường có giá trị nhỏ nên dòng khởi động ban đầu là dòng ngắn mạch:
+
+I_(nm) = (20 ÷ 25)I_(đm)
+
+\- Để hạn chế dòng điện khởi động ta nối thêm một R_(f) vào mạch phần ứng theo sơ đồ:
+
+![Hình từ Word, image31](/images/lessons/md-14-01/media/image31.png)
+
+*Hình 1-11. Sơ đồ đấu dây của động cơ khởi động qua 3 cấp điện trở*
+
+\- Chọn R_(f) = r_(f1) + r_(f2) + r_(f3). Khi khởi động (ω =0) thì I_(kđ) không vượt quá 2,5 I_(đm) nhưng I_(nm) cũng không nên quá nhỏ làm cho M_(nm) cũng nhỏ đi so với nguồn Momen cản.
+
+I_(nm) = ![Hình từ Word, image32](/images/lessons/md-14-01/media/image32-wmf.png)
+
+\- Phương pháp xác định trị số điện trở phụ khởi động dùng đồ thị:
+
+\+ Dựa vào các thông số của động cơ vẽ đặc tính cơ tự nhiên
+
+\+ Chọn 2 giới hạn chuyển dòng điện khởi động động cơ
+
+I₁ ≤ (2 ÷ 2,5).I_(đm)
+
+I₂ ≥ (1,1 ÷ 1,3 )I_(đm)
+
+Lấy giá trị I₁, I₂ trên trục hoành: Từ I₁, I₂ kẻ 2 đường dóng song song trục tung cắt đặc tính cơ tự nhiên tại 2 điểm a và b.
+
+\- Nối ω₀ với hình (I₁) ta được đặc tính khởi động đầu tiên đặc tính này cắt đường dóng I₂ tại g.
+
+\- Tại g kẻ đường song song với trục hoành cắt đường dóng I₁ tại f
+
+\- Nối ω₀ với f được đường đặc tính khởi động thứ 2
+
+\- Cứ tiếp tục như vậy tới khi từ c kẻ đường song song với trục hoành sẽ gặp điểm b. Nếu điều kiện này không thoả mãn ta phải chọn lại I₁ hoặc I₂ rồi vẽ lại cho tới khi đạt được.
+
+\- Xác định giá trị các điện trở khởi động dựa vào biểu thức của độ giảm tốc độ ∆ω trên các đặc tính đã vẽ được ứng với 1 dòng điện.
+
+VD: Với I₁
+
+∆ω_(T N) = ![Hình từ Word, image33](/images/lessons/md-14-01/media/image33-wmf.png) ; ∆ω_(N T1) = ![Hình từ Word, image34](/images/lessons/md-14-01/media/image34-wmf.png)
+
+\+ Lập tỷ số: ![Hình từ Word, image35](/images/lessons/md-14-01/media/image35-wmf.png) = ![Hình từ Word, image36](/images/lessons/md-14-01/media/image36-wmf.png)
+
+\+ Từ đó rút ra:
+
+R_(f1) = ![Hình từ Word, image37](/images/lessons/md-14-01/media/image37-wmf.png)
+
+\+ Qua đồ thị ta có:
+
+R_(f1) = ![Hình từ Word, image38](/images/lessons/md-14-01/media/image38-wmf.png)
+
+\+ Tương tự như vậy:
+
+R_(f2) = ![Hình từ Word, image39](/images/lessons/md-14-01/media/image39-wmf.png)
+
+R_(f3) = ![Hình từ Word, image40](/images/lessons/md-14-01/media/image40-wmf.png).R_(ư)
+
+![Hình từ Word, image41](/images/lessons/md-14-01/media/image41.png)
+
+*Hình 1-12.Các đặc tính khởi động qua 3 cấp điện trở*
+
+*Bài tập thực hành:*
+
+Động cơ một chiều kích từ độc lập truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>P<sub>đm</sub> (kW)</td> <td>U<sub>đm</sub> (V)</td> <td>n (vg/ph)</td> <td> η<sub>đm</sub></td> <td>J (kgm<sup>2</sup>)</td> </tr> <tr> <td>4.4</td> <td>220</td> <td>1500</td> <td>0.85</td> <td>0.07</td> </tr> </tbody> </table>
+
+Xác định các cấp điện trở khởi động biết động cơ khởi động nhanh qua 3 cấp điệnn trở phụ
+
+1.  Các trạng thái hãm.
+
+*a. Hãm tái sinh*
+
+\- Xảy ra khi tốc độ quay của động cơ lớn hơn tốc độ không tải lý tưởng.
+
+\- Khi hãm tái sinh E_(ư) &gt;U_(ư) , động cơ làm việc như một máy phát điện song song với lưới.
+
+I_(h) = ![Hình từ Word, image42](/images/lessons/md-14-01/media/image42-wmf.png)&lt; 0
+
+M_(h) = ![Hình từ Word, image43](/images/lessons/md-14-01/media/image43-wmf.png) &lt; 0
+
+![Hình từ Word, image44](/images/lessons/md-14-01/media/image44.png)
+
+*Hình 1-13. Đặc tính cơ hãm tái sinh của động cơ điện một chiều kích từ độc lập*
+
+\- Trong trạng thái hãm tái sinh, dòng điện hãm đổi chiều và công suất được đưa trả về lưới điện: P = (E - U).I
+
+\- Đây là phương pháp hãm kinh tế nhất vì động cơ sinh ra điện năng hữu ích
+
+*b. Hãm ngược*
+
+\- Xảy ra khi phần ứng dưới tác dụng của động năng tích luỹ trong các bộ phận chuyển động hoặc do Momen thế năng quay ngược chiều với Momen điện từ của động cơ, khi đó chống lại sự chuyển động của cơ cấu sản xuất.
+
+\- Có hai trường hợp hãm ngược:
+
+\+ Đưa điện trở phụ vào mạch phần ứng
+
+![Hình từ Word, image45](/images/lessons/md-14-01/media/image45.png)
+
+*Hình 1-14. Đặc tính cơ khi hãm ngược khi đưa R_(f)*
+
+*vào mạch phần ứng với tải thế năng*
+
+Động cơ đang nâng tải ứng với điểm a. Đưa 1 R_(f) đủ lớn vào mạch phần ứng thì động cơ sẽ chuyển sang làm việc ở điểm b trên đặc tính biến trở. Tại b do M sinh ra nhỏ hơn M_(C) nên động cơ giảm tốc độ nhưng vẫn theo chiều nâng lên. Đến điểm c tốc độ = 0, nhưng vì M_(Đ) &lt; M_(T) nên dưới tác động của tải trọng động cơ quay theo chiều ngược lại. Đến điểm d, M_(Đ) = M_(C) hệ ổn định với tốc độ hạ không đổi ω_(ôđ), cd là đoạn đặc tính hãm ngược.
+
+I_(h) = ![Hình từ Word, image46](/images/lessons/md-14-01/media/image46-wmf.png)
+
+M = kφI_(h)
+
+\+ Đảo chiều điện áp phần ứng
+
+![Hình từ Word, image47](/images/lessons/md-14-01/media/image47.png)
+
+*Hình 1-15. Hãm ngược bằng phương pháp đảo cực tính điện áp*
+
+*đặt vào phần ứng động cơ.*
+
+Động cơ đang làm việc tại a trên đặc tính tự nhiên với tải M_(C), ta đổi chiều điện áp phần ứng và đưa vào trong mạch 1 R_(f) thì động cơ chuyển sang làm việc ở điểm b trên đặc tính biến trở. Tại b Momen đã đổi chiều chống lại chiều quay của động cơ nên tốc độ giảm theo đoạn bc. Tại c: ω = 0 nếu ta cắt phần ứng khỏi điện áp nguồn thì động cơ dừng lại, còn nếu vẫn giữ nguyên điện áp nguồn đặt vào động cơ và tại điểm c M_(Đ) &gt; M_(C) thì động cơ quay ngược lại và làm việc ổn định tại d. Đoạn bc là đặc tính hãm ngược.
+
+\- Dòng điện hãm:
+
+I_(h) = ![Hình từ Word, image48](/images/lessons/md-14-01/media/image48-wmf.png)
+
+M_(h) = kφI_(h)
+
+\- Dòng điện hãm I_(h) có chiều ngược với chiều làm việc ban đầu và dòng điện hãm này có thể khá lớn, do đó điện trở phụ đưa vào phải có giá trị đủ lớn để hạn chế dòng điện hãm ban đầu I_(hđ) trong phạm vi cho phép.
+
+I_(hđ) ≤ (2÷2,5)I_(đm)
+
+\- Phương trình đặc tính cơ
+
+**ω = -** ![Hình từ Word, image49](/images/lessons/md-14-01/media/image49-wmf.png)
+
+c\. Hãm động năng kích từ độc lập
+
+\- Là trạng thái động cơ làm việc như một máy phát mà năng lượng cơ học của động cơ đã tích luỹ được trong quá trình làm việc trước đó biến thành điện năng tiêu tán trong mạch hãm dưới dạng nhiệt.
+
+\- Khi động cơ đang quay cắt phần ứng động cơ ra khỏi lưới điện 1 chiều và đóng vào 1 điện trở hãm, còn mạch kích từ vẫn nối với nguồn như cũ.
+
+![Hình từ Word, image50](/images/lessons/md-14-01/media/image50.png)
+
+*Hình 1-16. Sơ đồ, đặc tính cơ khi hãm động năng kích từ độc lập*
+
+*của động cơ điện một chiều kích từ độc lập*
+
+\+ Tại thời điểm ban đầu, tốc độ vẫn có giá trị ω_(hđ)
+
+E_(hđ) = kΦω_(hđ)
+
+![Hình từ Word, image51](/images/lessons/md-14-01/media/image51-wmf.png)
+
+![Hình từ Word, image52](/images/lessons/md-14-01/media/image52-wmf.png)
+
+\+ I_(hđ) và M_(hđ) ngược chiều với dòng điện ban đầu của động cơ
+
+\+ Khi hãm động năng U_(ư) = 0
+
+![Hình từ Word, image53](/images/lessons/md-14-01/media/image53-wmf.png)
+
+![Hình từ Word, image54](/images/lessons/md-14-01/media/image54-wmf.png)
+
+\- Khi kΦ = const thì độ cứng đặc tính cơ hãm phụ thuộc R_(h), R_(h) càng nhỏ đặc tính cơ càng cứng, M_(h) càng lớn hãm càng nhanh.
+
+\- Chọn R_(h) sao cho dòng hãm ban đầu nằm trong giới hạn cho phép:
+
+I_(hđ) ≤ (2÷2,5)I_(đm)
+
+\- Phương trình cân bằng công suất khi hãm động năng:
+
+E_(ư).I_(h) = (R_(ư) +R_(h))I_(h)²
+
+*d. Hãm động năng tự kích*
+
+\- Xảy ra khi động cơ đang quay ta cắt cả phần ứng cả cuộn kích từ khỏi lưới điện và đóng vào một R_(h). Chiều dòng điện cuộn kích từ vẫn giữ không đổi.
+
+![Hình từ Word, image55](/images/lessons/md-14-01/media/image55-emf.png)
+
+*Hình 1-17. Sơ đồ hãm động năng tự kích của động cơ điện một chiều*
+
+*kích từ độc lập*
+
+\- Từ sơ đồ nguyên lý ta có:
+
+I_(ư) = I_(h) + I_(KT)
+
+I_(ư) = ![Hình từ Word, image56](/images/lessons/md-14-01/media/image56-wmf.png)
+
+\- Phương trình đặc tính cơ điện.
+
+![Hình từ Word, image57](/images/lessons/md-14-01/media/image57-wmf.png)
+
+\- Đặc tính cơ
+
+![Hình từ Word, image58](/images/lessons/md-14-01/media/image58-wmf.png)
+
+\- Hãm động năng có hiệu quả kém hơn hãm ngược khi chúng có cùng tốc độ ban đầu và cùng Momen cản M_(C). Tuy nhiên hãm động năng ưu việt hơn về mặt năng lượng
+
+*Bài tập thực hành:*
+
+*Câu 1:* Hãm ngược động cơ DCKT song song bằng cách đảo cực tính điện áp đặt vào phần ứng
+
+1.  Mômen động cơ cùng chiếu với tốc độ
+
+2.  Mômen động cơ ngược chiếu với tốc độ
+
+3.  Mômen động cơ bằng với tốc độ
+
+4.  Mômen và tốc độ bằng không
+
+*Câu 2:* Trạng thái hãm tái sinh xảy ra đối với động cơ DCKT độc lập khi
+
+1.  Mômen do tải trọng gây ra &gt; mômen ma sát
+
+2.  Mômen do tải trọng gây ra &lt; mômen ma sát
+
+3.  Mômen do tải trọng gây ra = mômen ma sát
+
+4.  mômen ma sát &lt; 0
+
+*Câu 3:* Hãm ngược động cơ DC KT song song bằng cách đưa R_(f) đủ lớn vào mạch phần ứng. Khi phụ tải mang tính chất thế năng
+
+1.  Mômen của động cơ lớn hơn mômen tải
+
+2.  Mômen của động cơ nhỏ hơn mômen tải
+
+3.  Mômen của động cơ bằng mômen tải
+
+4.  Mômen của động cơ không đổi
+
+*Câu 4:* Đối với động cơ DCKT độc lập, Khi giảm đột ngột điện áp nguồn U_(ư) lúc động cơ đang quay sẽ
+
+1.  Hãm tái sinh
+
+2.  Hãm ngược
+
+3.  Hãm động năng
+
+4.  Hãm do ma sát
+
+*Câu 5:* Dòng điện hãm ban đầu trong trạng thái hãm động năng kích từ độc lập
+
+1.  I_(h) = E_(hđ)/ (R_(ư) +R_(h))
+
+2.  I_(h) = - E_(hđ)/ (R_(ư) +R_(h))
+
+3.  I_(h) = E_(hđ)/ (R_(ư) - R_(h))
+
+4.  I_(h) = - E_(hđ)/ (R_(ư) - R_(h))
+
+*Câu 6:* Hãm động năng động cơ DCKT song song
+
+1.  Không tổn hao năng lượng
+
+2.  Tổn hao rất nhiều năng lượng
+
+3.  Tổn hao chủ yếu trên mạch kích từ
+
+4.  Động cơ bình thường
+
+*Câu 7:* Dòng điện hãm ban đầu trong trạng thái hãm tái sinh của động cơ DCKT độc lập
+
+1.  I_(h) = &#91;( U_(ư) + E_(ư))/R&#93; &lt; 0
+
+2.  I_(h) = &#91;( E_(ư) - U_(ư))/R&#93; &lt; 0
+
+3.  I_(h) = &#91;( U_(ư) - E_(ư))/R&#93; &lt; 0
+
+4.  I_(h) = &#91;E_(ư)/R&#93; &lt; 0
+
+*Câu 8:* Trạng thái hãm tái sinh của động cơ DCKT độc lập có đặc điểm
+
+1.  ω &gt; ω₀
+
+2.  ω &lt; ω₀
+
+3.  ω = ω₀
+
+4.  ω₀= const
+
+***Câu 9:*** Khi hãm tái sinh đối với động cơ DCKT độc lập
+
+1.  Động cơ không tiêu thụ năng lượng
+
+2.  Có tiêu thụ năng lượng nhưng không đáng kể
+
+3.  Tiêu thụ rất nhiều năng lượng
+
+4.  Động cơ biến thành máy phát điện
+
+*Câu 10:* Hãm động năng động cơ DCKTSS là
+
+1.  Cắt động cơ ra khỏi lưới điện
+
+2.  Cắt phần ứng ra khỏi lưới điện
+
+3.  Cắt phần cảm ra khỏi lưới điện
+
+4.  Cắt phần ứng ra khỏi lưới điện và nối kín qua R_(f)
+
+**THỰC HÀNH**
+
+**CÁC TRẠNG THÁI HOẠT ĐỘNG CỦA ĐỘNG CƠ MỘT CHIỀU**
+
+**KÍCH TỪ ĐỘC LẬP**
+
+I. Mục tiêu
+
+\- Kiểm nghiệm và hiểu đặc tính cơ của động cơ điện một chiều.
+
+\- Kiểm nghiệm và hiểu các chế độ hãm tái sinh của động cơ một chiều kích từ độc lập
+
+II\. Thảo luận
+
+### 1. Phương trình đặc tính cơ của động cơ một chiều kích từ độc lập có dạng:
+
+![Hình từ Word, image59](/images/lessons/md-14-01/media/image59-wmf.png) (1)
+
+Khi điện áp phần ứng U_(u), từ thông φ, điện trở phần ứng R_(u) không đổi thì quan hệ giữa tốc độ ω và Momen M là tuyến tính.
+
+### 2. Chế độ hãm tái sinh
+
+Khi động cơ bị kéo bởi một động cơ khác hoặc bởi một tải cơ thì động cơ xét sẽ chuyển sang chế độ máy phát hay chế độ hãm tái sinh.
+
+III\. Chuẩn bị dụng cụ và thiết bị
+
+\- 1 máy tính có cài đặt phần mềm thu thập dữ liệu LVDAM-EMS
+
+\- 1 bộ thu thập dữ liệu DATA ACQUISITION INTERFACE
+
+\- 1 máy điện một chiều DC MOTOR/GENERATOR
+
+\- 1 máy đo và tạo tải cơ DYNAMOMETER
+
+\- 1 bộ điện kháng lọc Smoothing Inductors
+
+\- 1 bộ cầu Power Thyristors
+
+\- 1 bộ phát xung Thyristor Firing Unit
+
+IV\. Thực hiện
+
+A. Đặc tính cơ
+
+### 1. Nối dây curoa giữa trục máy điện một chiều và Dynamometer
+
+### 2. Nối mạch điện như hình 1.2,
+
+*Chú ý:* - *Không nối nguồn U3*
+
+> *- Các đồng hồ V, A, N, T sử dụng bộ thu thập dữ liệu Data Acquision Interface đo thông qua máy tính do người hướng dẫn cài đặt trước.*
+
+### 3. Trên bộ Prime Mover/Dynamometer cài đặt như sau:
+
+> MODE: **DYN.** Vặn núm Manual về **MIN**.
+>
+> Load Control Mode: **Man.**
+
+### 4. Vặn núm điều chỉnh nguồn U1 về 0.
+
+### 5. Nhấn công tắc nguồn (nút xanh) cấp nguồn U1 và U2. Kiểm tra chắc chắn đủ nguồn kích từ U2 cỡ 200Vdc.
+
+6\. Vặn núm điều chỉnh nguồn U1 sao cho đồng hồ điện áp V trên phần ứng đạt cỡ 200Vdc. Động cơ đã quay. Quan sát tốc độ hiển thị trên màn hình. Ghi lại chiều quay của động cơ:
+
+**Động cơ quay:…………chiều kim đồng hồ**
+
+> ![Hình từ Word, image60](/images/lessons/md-14-01/media/image60.png)
+
+*Hình 2-14. Sơ đồ thực hành động cơ điện một chiều kích từ độc lập*
+
+Thay đổi Momen tải bằng cách vặn từ từ núm Manual trên vùng “Dynamometer Load Control” từ MIN đến MAX và ngược lại, lặp lại 3 lần, mỗi lần ghi lại thông số điện áp phần ứng, dòng điện phần ứng, tốc độ, Momen tải vào bảng 1.1.
+
+### 8. Vặn núm chỉnh nguồn U1 về 0. Tắt nguồn U1 và U2 bằng cách nhấn nút màu đỏ.
+
+***Bảng 2-1***
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>STT</td> <td colSpan={3}>Điện áp phần ứng</td> <td colSpan={3}>Dòng điện phần ứng</td> <td colSpan={3}>Tốc độ</td> <td colSpan={3}>Momen</td> </tr> <tr> <td>1</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>2</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>3</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>4</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>5</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>6</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>7</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>8</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>9</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>10</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> </tbody> </table>
+
+B. Chế độ hãm tái sinh
+
+### 9. Nối dây curoa giữa trục máy điện một chiều và Dynamometer
+
+### 10. Nối mạch điện như hình 1.2,
+
+**Chú ý:**
+
+\- *Nối nguồn U3, nguồn U3 phải độc lập với nguồn U1 và U2*
+
+*- Các đồng hồ V, A, N, T sử dụng bộ thu thập dữ liệu Data Acquision Interface*
+
+*đo thông qua máy tính do người hướng dẫn cài đặt trước.*
+
+### 11. Trên bộ Prime Mover/Dynamometer cài đặt như sau:
+
+> MODE: Prime Mover
+
+### 12. Đảm bảo đã vặn núm điều chỉnh điện áp nguồn U3 ở 0. Nhấn công tắc nguồn (nút xanh) cấp nguồn U3.
+
+13\. Vặn núm điều chỉnh U3 sao cho động cơ bắt đầu quay, kiểm tra chiều quay của động cơ sơ cấp Prime Mover xem có ***quay ngược chiều*** với chiều quay của động cơ ở bước thứ 6 hay không. Nếu động cơ ***quay cùng chiều*** với chiều quay của động cơ ở bước 6 thì tiến hành đảo cực tính của nguồn U3.
+
+### 14. Vặn núm điều chỉnh U3 về 0. Nhấn nút màu đỏ để tắt nguồn U3.
+
+### 15. Trên bộ Prime Mover/Dynamometer cài đặt như sau:
+
+> MODE: DYN.
+
+16\. Đảm bảo đã vặn núm điều chỉnh điện áp nguồn U1 ở 0. Nhấn công tắc nguồn (nút xanh) cấp nguồn U1 và U2. Kiểm tra chắc chắn đủ nguồn kích từ U2 cỡ 200Vdc.
+
+### 17. Vặn núm điều chỉnh nguồn U1 sao cho đồng hồ điện áp V trên phần ứng đạt cỡ 200Vdc. Động cơ đã quay.
+
+18\. Vặn núm điều chỉnh nguồn điều khiển Uđk trên bộ phát xung sao cho góc mở của Thyristor đạt đúng 120⁰, động cơ không quay.
+
+### 19. Trên bộ Prime Mover/Dynamometer cài đặt như sau:
+
+> MODE: Prime Mover
+
+### 20. Đảm bảo đã vặn núm điều chỉnh điện áp nguồn U3 ở 0. Nhấn công tắc nguồn (nút xanh) cấp nguồn U3.
+
+21\. Vặn núm điều chỉnh nguồn U3 tăng dần tốc độ động cơ đồng thời quan sát dòng điện phần ứng tăng dần từ 0 đến 0,8A. Mỗi lần tăng ghi lại các thông số vào bảng 1.2:
+
+***Bảng 2-2***
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>STT</td> <td>Điện áp (V)</td> <td>Dòng điện (A)</td> <td>Công suất (W)</td> <td>Tốc độ (rpm)</td> <td>Momen (Nm)</td> </tr> <tr> <td>1</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>2</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>3</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>4</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>5</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>6</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>7</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>8</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>9</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>10</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> </tbody> </table>
+
+### 22. Vặn núm điều chỉnh nguồn U3 giảm dần về 0. Nhấn nút đỏ tắt nguồn U3.
+
+### 23. Vặn núm điều chỉnh nguồn U1 giảm dần về 0. Nhấn nút đỏ tắt nguồn U1, U2.
+
+### 24. Thu gọn tất cả dây nối để vào nơi quay định.
+
+V. Nhận xét
+
+### 1. Từ kết quả thí nghiệm, vẽ và nhận xét đặc tính cơ của động cơ một chiều kích từ độc lập:
+
+Nhận xét:……………………………………………………………………
+
+………………………………………………………………………………………………………………………………………………………
+
+### 2. Nhận xét chế độ hãm tái sinh của động cơ:
+
+\- Công suất điện đưa vào động cơ: Pđ = …………………….W
+
+\- Công suất cơ Pcơ = …………………….W
+
+\- Nhận xét về chiều của năng lượng điện và cơ:……………………………
+
+………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
+
+#### 2.1.2. Động cơ điện một chiều kích từ nối tiếp.
+
+Phương trình đặc tính cơ.
+
+Đặc điểm của động cơ điện một chiều kích từ nối tiếp là cuộn kích từ mắc nối tiếp với cuộn dây phần ứng, nên cuộn kích từ có tiết diện lớn, điện trở nhỏ, số vòng ít, chế tạo dễ dàng. Sơ đồ nguyên lý của động cơ một chiều kích nối tiếp được mô tả trên hình dưới đây.Vì dòng kích từ cũng là dòng phần ứng nên từ thông của động cơ biến đổi theo dòng điện phần ứng.
+
+![Hình từ Word, image61](/images/lessons/md-14-01/media/image61.png)
+
+*Hình 1-18. Sơ đồ nguyên lý động cơ một chiều kích từ nối tiếp.*
+
+Từ sơ đồ nguyên lý ta có:
+
+U_(ư) = E_(ư) + I_(ư)R_(ư) = K![Hình từ Word, image62](/images/lessons/md-14-01/media/image62.png) +I_(ư)R_(ư)
+
+Với : R = r_(ư) + r_(ctf) + r_(ct) + r_(kt)
+
+Sau khi biến đổi ta nhận được:
+
+![Hình từ Word, image63](/images/lessons/md-14-01/media/image63.png)
+
+![Hình từ Word, image64](/images/lessons/md-14-01/media/image64.png)
+
+Trong các phương trình trên ![Hình từ Word, image65](/images/lessons/md-14-01/media/image65.png) biến đổi phụ thuộc dòng điện trong mạch kích từ theo đặc tính từ hoá ( đường 1 - hình vẽ)
+
+Để đơn giản khi thành lập phương trình các đặc tính ta giả thiết từ thông phụ thuộc tuyến tính với dòng điện kích từ như đường 2.
+
+![Hình từ Word, image66](/images/lessons/md-14-01/media/image66.png)
+
+Với C là hệ tỉ lệ.
+
+Nếu phản ứng phần ứng được bù đủ: ![Hình từ Word, image67](/images/lessons/md-14-01/media/image67.png)
+
+Thế vào phương trình ta được:
+
+![Hình từ Word, image68](/images/lessons/md-14-01/media/image68.png)
+
+Trong đó: Đặt ![Hình từ Word, image69](/images/lessons/md-14-01/media/image69.png) ![Hình từ Word, image70](/images/lessons/md-14-01/media/image70.png)
+
+Ta cũng có: ![Hình từ Word, image71](/images/lessons/md-14-01/media/image71.png)
+
+![Hình từ Word, image72](/images/lessons/md-14-01/media/image72.png)
+
+Trong đó: ![Hình từ Word, image73](/images/lessons/md-14-01/media/image73.png)
+
+Biểu thức là phương trình đặc tính cơ điện của động cơ và phương trình đặc tính cơ của động cơ. Dạng của đặc tính này được biểu diễn trên hình a, b. Ta thấy các đặc tính này có dạng Hypebol và mềm ở phạm vi dòng điện có giá trị nhỏ hơn định mức. ở vùng dòng điện lớn, do mạch từ bão hoà nên từ thông hầu như không đổi và đặc tính có dạng tuyến tính
+
+<table> <colgroup> <col /> <col /> </colgroup> <tbody> <tr> <td><img alt="Hình từ Word, image74" src="/images/lessons/md-14-01/media/image74.png" /></td> <td><img alt="Hình từ Word, image75" src="/images/lessons/md-14-01/media/image75.png" /></td> </tr> </tbody> </table>
+
+*Hình 1-19.*
+
+*a. Đặc tính cơ điện của động cơ điện một chiều kích từ nối tiếp.*
+
+*b. Đặc tính cơ của động cơ điện một chiều kích từ nối tiếp.*
+
+Giả thiết động cơ không tải (I = 0 hoặc M = 0) thì tốc độ không tải lý tưởng sẽ là vô cùng lớn. Nhưng thực tế do có ma sát và các tổn thất phụ và động cơ có từ dư: ![Hình từ Word, image76](/images/lessons/md-14-01/media/image76.png) nên khi không tải thì tốc độ không tải của động cơ vẫn có một giá trị là: ![Hình từ Word, image77](/images/lessons/md-14-01/media/image77.png)
+
+Tốc độ ![Hình từ Word, image78](/images/lessons/md-14-01/media/image78.png) này thường rất lớn so với tốc độ định mức, nên thực tế không cho phép động cơ một chiều kích từ nối tiếp làm việc ở chế độ không tải.
+
+Ngoài ra nhìn vào đặc tính cơ của động cơ một chiều kích từ nối tiếp và cấu tạo của nó ta có nhận xét sau:
+
+\- Đặc tính cơ của động cơ một chiều kích từ nối tiếp mềm và độ cứng thay đổi theo phụ tải. Do đó thông qua tốc độ của động cơ ta có thể biết được sự thay đổi của phụ tải. Tuy nhiên không nên sử dụng động cơ này cho những truyền động có yêu cầu ổn định cao mà nên sử dụng nó trong những truyền động có yêu cầu tốc độ thay đổi theo tải.
+
+\- Động cơ kích từ nối tiếp có khả năng quá tải lớn về mômen. Nhờ cuộn kích từ nối tiếp nên ở vùng dòng điện phần ứng lớn hơn định mức thì từ thông động cơ lớn hơn định mức, do đó mômen của nó tăng nhanh hơn so với sự tăng của dòng điện. Như vậy với mức độ quá dòng điện như nhau thì động cơ một chiều kích từ nối tiếp có khả năng quá tải về mômen và khả năng khởi động tốt hơn động cơ một chiều kích từ độc lập. Nhờ ưu điểm đó mà động cơ kích từ nối tiếp rất thích hợp cho những truyền động làm việc thường có quá tải lớn và yêu cầu mômen khởi động lớn như máy nâng vận chuyển máy cán thép...
+
+\- Vì từ thông của động cơ chỉ phụ thuộc vào dòng điện phần ứng nên khả năng chịu tải của động cơ không bị ảnh hưởng bởi sự sụt áp của lưới điện. Loại động cơ này thích hợp cho những truyền động dùng trong ngành giao thông có đường dây cung cấp điện dài.
+
+*Bài tập thực hành:*
+
+*Câu 1:* Đặc tính cơ của động cơ động cơ một chiều kích từ nối tiếp có đặc điểm
+
+1.  Không thay đổi theo phụ tải
+
+2.  Thay đổi theo phụ tải
+
+3.  Thay đổi theo điện trở dây quấn phần ứng
+
+4.  Lớn hơn phụ tải
+
+*Câu 2:* Đặc tính của động cơ DCKT nối tiếp có dạng
+
+1.  Parabol
+
+2.  Hybepol
+
+3.  Đường thẳng
+
+4.  Đường cong
+
+*Câu 3:* Đặc tính cơ của động cơ một chiều kích từ nối tiếp có đặc điểm
+
+1.  Mềm ở phạm vi dòng điện nhỏ hơn định mức
+
+2.  Mềm ở phạm vi dòng điện lớn hơn định mức
+
+3.  Cứng ở phạm vi dòng điện nhỏ hơn định mức
+
+4.  Cứng ở phạm vi dòng điện lớn hơn định mức
+
+*Câu 4:* Tốc độ không tải lý tưởng của động cơ DC KT nối tiếp
+
+1.  n₀ = ∞
+
+2.  n₀ = 0
+
+3.  n₀ = U_(ư)/Kφ_(dư)
+
+4.  n₀ = U_(ư)/K_(E)φ_(dư)
+
+*Câu 5:* Động cơ một chiều kích từ nối tiếp truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>P<sub>đm</sub> (kW)</td> <td>U<sub>đm</sub> (V)</td> <td>n (vg/ph)</td> <td> η<sub>đm</sub></td> <td>R<sub>kt</sub> Ω</td> </tr> <tr> <td>4.4</td> <td>220</td> <td>1500</td> <td>0.85</td> <td>5</td> </tr> </tbody> </table>
+
+Xây dựng đặc tính cơ tự nhiên của động cơ
+
+2.1.1.2.Các tham số ảnh hưởng phương trình đặc tính cơ.
+
+Ở động cơ điện một chiều kích từ nối tiếp, dòng điện phần ứng cũng là dòng điện kích từ nên khả năng tải của động cơ hầu như không bị ảnh hưởng bởi điện áp.
+
+Phương trình đặc tính cơ ω = f(M) của động cơ điện một chiều kích từ nối tiếp cho thấy đặc tích cơ bị ảnh hưởng bởi điện trở mạch động cơ (mạch phần ứng và cũng là mạch kích từ). Đặc tính cơ tự nhiên cao nhất ứng với điện trở phụ R_(uf) = 0. Các đặc tính cơ nhân tạo ứng với R_(uf) ≠ 0. Đặc tính càng thấp khi R_(uf) càng lớn.
+
+> ![Hình từ Word, image79](/images/lessons/md-14-01/media/image79.png)
+>
+> *Hình 1-20. Ảnh hưởng của điện trở mạch phần ứng đến phương trình đặc tính cơ của động cơ một chiều kích từ nối tiếp*
+>
+> Trị số M_(mm) suy từ phương trình đặc tính cơ khi cho ω = 0
+
+![Hình từ Word, image80](/images/lessons/md-14-01/media/image80-wmf.png)
+
+K': Hê số phụ thuộc vào cấu tạo của cuộn dây kích từ
+
+Trong đó: ![Hình từ Word, image81](/images/lessons/md-14-01/media/image81-wmf.png)
+
+*Bài tập thực hành:*
+
+Động cơ một chiều kích từ nối tiếp truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>P<sub>đm</sub> (kW)</td> <td>U<sub>đm</sub> (V)</td> <td>n (vg/ph)</td> <td> η<sub>đm</sub></td> <td>R<sub>kt</sub> Ω</td> </tr> <tr> <td>4.4</td> <td>220</td> <td>1500</td> <td>0.85</td> <td>5</td> </tr> </tbody> </table>
+
+Xây dựng đặc tính cơ nhân tạo khi mắc thêm điện trở phụ R_(f) = 5Ω vào động cơ.
+
+2.1.1.4. Khởi động và tính toán điện trở khởi động.
+
+Lúc mở máy động cơ, phải đưa thêm điện trở mở máy vào mạch động cơ để hạn chế dòng điện mở máy không được vượt quá giới hạn 2,5I_(đm). Trong quá trình động cơ tăng tốc, phải cắt dần điện trở mở máy và khi kết thúc quá trình mở máy, động cơ sẽ làm việc trên đường đặc tính cơ tự nhiên không có điện trở mở máy.
+
+![Hình từ Word, image82](/images/lessons/md-14-01/media/image82.png)
+
+*Hình 1-21. Sơ đồ mở máy động cơ điện một chiều*
+
+*kích từ nối tiếp qua 2 cấp điện trở phụ*
+
+Khi động cơ được cấp điện, các tiếp điểm K₁ và K₂ mở để nối các điện trở R₁ và R₂ vào mạch động cơ. Dòng điện qua động cơ được hạn chế trong giới hạn cho phép ứng với mômen mở máy: M_(mm) = M₁ = (2-2,5)M_(đm)
+
+Động cơ bắt đầu tăng tốc theo đặc tính cơ 1 từ điểm a đến điểm b. Cùng với quá trình tăng tốc, mômen động cơ giảm dần. Tới điểm b, tốc độ động cơ là ω2 và mômen là M2=(1,1-1,3)Mđm thì tiếp điểm K2 đóng, cắt điện trở mở máy R2 ra khỏi mạch động cơ. Động cơ chuyển từ đặc tính cơ 2 sang làm việc tại điểm c trên đặc tính cơ 1. Thời gian chuyển đặc tính vô cùng ngắn nên tốc độ động cơ coi như giữ nguyên. Đoạn bc song song với trục hoành OM. Lúc này mômen động cơ lại tăng từ M2 lên M1, động cơ tiếp tục tăng tốc nhanh theo đặc tính cơ 1. Khi mômen động cơ giảm xuống còn M2 (ứng với tốc độ ω1) thì điện trở mở máy R1 còn lại được cắt nốt ra khỏi mạch động cơ nhờ đóng tiếp điểm K1. Động cơ chuyển sang làm việc tại điểm e trên đặc tính cơ tự nhiên và lại tăng tốc theo đặc tính này tới làm việc tại điểm A. Tại đây, mômen động cơ MĐ cân bằng với mômen cản MC nên động cơ sẽ quay với tốc độ ổn định ωA.
+
+\* Đảo chiều quay động cơ điện một chiều kích từ nối tiếp
+
+Cũng như động cơ điện một chiều kích từ song song, động cơ một chiều kích từ nối tiếp sẽ đảo chiều quay khi đảo chiều dòng điện phần ứng.
+
+![Hình từ Word, image83](/images/lessons/md-14-01/media/image83.png)
+
+*Hình 1-22. Đảo chiều quay động cơ điện một chiều kích từ nối tiếp*
+
+Bài tập thực hành:
+
+Động cơ một chiều kích từ nối tiếp truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>P<sub>đm</sub> (kW)</td> <td>U<sub>đm</sub> (V)</td> <td>n (vg/ph)</td> <td> η<sub>đm</sub></td> <td>R<sub>kt</sub> Ω</td> </tr> <tr> <td>4.4</td> <td>220</td> <td>1500</td> <td>0.85</td> <td>5</td> </tr> </tbody> </table>
+
+Xác định các cấp điện trở khởi động biết động cơ khởi động qua 3 cấp điện trở.
+
+5.  Các trạng thái hãm.
+
+\- Trạng thái hãm của động cơ kích từ nối tiếp: Do đặc điểm của động cơ điện một chiều kích từ nối tiếp có tốc độ ![Hình từ Word, image84](/images/lessons/md-14-01/media/image84.png) rất lớn nên dòng điện chỉ thực hiện hãm ngược và hãm động năng chứ không có trạng thái hãm tái sinh.
+
+*a.Trạng thái hãm ngược:*
+
+- *Hãm ngược bằng cách đưa R_(f) lớn vào động cơ.*
+
+> Đặc tính cơ khi hãm chính là đặc tính biến trở. ứng với tải thế năng, đoạn đặc tính cd chính là đặc
+
+![Hình từ Word, image85](/images/lessons/md-14-01/media/image85.png)
+
+> Đặc tính cơ hãm ngược với điện trở trong mạch phần ứng tính hãm ngược. Dòng điện hãm được tính như sau:
+
+![Hình từ Word, image86](/images/lessons/md-14-01/media/image86.png) (2-63)
+
+> Đặc tính cơ hãm ngược với R_(f) trong mạch được trình bày như hình vẽ.
+
+- *Hãm ngược bằng đảo chiều điện áp phần ứng*.
+
+Sơ đồ nguyên lý và đặc tính cơ khi hãm được biểu diễn trên hình vẽ.
+
+Chú ý khi thực hiện hãm chiều dòng điện kích từ cần giữ nguyên.
+
+Người ta thường sử dụng trạng thái này để hãm dừng máy.
+
+> Đoạn bc trên đặc tính cơ là đặc tính hãm ngược. Dòng điện hãm là: ![Hình từ Word, image87](/images/lessons/md-14-01/media/image87.png)
+
+Phương trình đặc tính cơ là:
+
+![Hình từ Word, image88](/images/lessons/md-14-01/media/image88.png)
+
+R_(f) đựoc tính để sao cho dòng điện hãm ban đầu nằm trong giới hạn cho phép ![Hình từ Word, image89](/images/lessons/md-14-01/media/image89.png)
+
+<table> <colgroup> <col /> <col /> </colgroup> <tbody> <tr> <td><p><img alt="Hình từ Word, image90" src="/images/lessons/md-14-01/media/image90.png" /></p> <p>a)</p></td> <td><p><img alt="Hình từ Word, image91" src="/images/lessons/md-14-01/media/image91.png" /></p> <p>b)</p></td> </tr> </tbody> </table>
+
+> *Hình 1-23.*
+>
+> *a. Sơ đồ nguyên lý hãm ngược đảo chiều điện áp phần ứng động cơ;*
+>
+> *b.Đặc tính cơ hãm ngược bằng đổi chiều cực tính điện áp phần ứng.*
+
+b.Trạng thái hãm động năng:
+
+\- Hãm động năng kích từ độc lập: Khi động cơ đang quay, muốn thực hiện hãm ta cắt phần ứng động cơ khỏi nguồn điện áp một chiều và đóng vào điện trở hãm. Còn cuộn kích từ được nối vào lưới điện với một điện trở phụ sao cho dòng kích từ lúc này có chièu như cũ và trị số không đổi bằng dòng I_(ktđm). Trạng thái hãm này giống như ở máy điện một chiều kích từ độc lập. Sơ đồ và đặc tính được thể hiện như hình 26.
+
+Phương trình đặc tính cơ khi hãm là:
+
+![Hình từ Word, image92](/images/lessons/md-14-01/media/image92.png)
+
+Trong đó: ![Hình từ Word, image93](/images/lessons/md-14-01/media/image93.png)
+
+<table> <colgroup> <col /> <col /> </colgroup> <tbody> <tr> <td><p><img alt="Hình từ Word, image94" src="/images/lessons/md-14-01/media/image94.png" /></p> <p>a)</p></td> <td><p><img alt="Hình từ Word, image95" src="/images/lessons/md-14-01/media/image95.png" /></p> <p>b)</p></td> </tr> </tbody> </table>
+
+> *Hình 1-24*
+
+*a. Sơ đồ nguyên lý hãm động năng động cơ một chiều kích từ nối tiếp.*
+
+*b. Đặc tính cơ hãm động năng kích từ độc lập cửa động cơ kích từ nối tiếp.*
+
+Điện trở hãm được chọn sao cho dòng điện hãm ban đầu nằm trong giới hạn cho phép:
+
+![Hình từ Word, image96](/images/lessons/md-14-01/media/image96.png)
+
+Nên: ![Hình từ Word, image97](/images/lessons/md-14-01/media/image97.png)
+
+\- Hãm động năng tự kích khi động cơ đang quay, muốn thực hiện hãm động năng tự kích ta cắt cả phần ứng lẫn cuộn kích từ khỏi lưới điện để đóng vào một điện trở hãm nhưng dòng kích từ vẫn giữ nguyên chiều cũ. Sơ đồ nguyên lý và đặc tính cơ hãm biểu diễn như hình vẽ sau:
+
+Phương trình đặc tính cơ khi hãm là:
+
+> ![Hình từ Word, image98](/images/lessons/md-14-01/media/image98.png)
+
+và từ thông kích tù giảm dần trong quá trình hãm động năng tự kích.
+
+<table> <colgroup> <col /> <col /> </colgroup> <tbody> <tr> <td><p><img alt="Hình từ Word, image99" src="/images/lessons/md-14-01/media/image99.png" /></p> <p>a)</p></td> <td><p><img alt="Hình từ Word, image100" src="/images/lessons/md-14-01/media/image100.png" /></p> <p>b)</p></td> </tr> </tbody> </table>
+
+> *Hình 1-25.*
+
+*a. Sơ đồ nguyên lý hãm động tự kích của động cơ một chiều kích từ nối tiếp.*
+
+*b. Đặc tính cơ hãm động năng tự kích cửa động kích từ nối tiếp.*
+
+*Bài tập thực hành:*
+
+*Câu 1:* Động cơ DC kích từ nối tiếp có khả năng
+
+1.  Hãm ngược
+
+2.  Hãm tái sinh
+
+3.  Hãm động năng
+
+4.  Hãm ngược và hãm động năng
+
+*Câu 2:* Hãm động năng động cơ DC kích từ nối tiếp là
+
+5.  Cắt động cơ ra khỏi lưới điện
+
+6.  Cắt phần ứng ra khỏi lưới điện
+
+7.  Cắt phần cảm ra khỏi lưới điện
+
+8.  Cắt phần ứng ra khỏi lưới điện và nối kín qua R_(f)
+
+*Câu 3:* Trạng thái hãm ngược của động cơ điện kích từ nối tiếp khi
+
+1.  P_(đ) &gt; 0, P_(cơ)&lt; 0, ΔP = &#124; P_(cơ) - P_(điện) &#124;
+
+2.  P_(đ) = 0, P_(cơ)&lt; 0, ΔP = &#124; P_(cơ) &#124;
+
+3.  P_(đ) &lt; 0, P_(cơ)&lt; 0, ΔP = &#124; P_(cơ) - P_(điện) &#124;
+
+4.  P_(đ) = 0, P_(cơ)= 0, ΔP = P_(đ) - P_(cơ)
+
+*Câu 4:* Dòng điện hãm ban đầu trong trạng thái hãm động năng kích từ nối tiếp
+
+5.  I_(h) = E_(hđ)/ (R_(ư) +R_(h))
+
+6.  I_(h) = - E_(hđ)/ (R_(ư) +R_(h))
+
+7.  I_(h) = E_(hđ)/ (R_(ư) - R_(h))
+
+8.  I_(h) = - E_(hđ)/ (R_(ư) - R_(h))
+
+### Đặc tính của động cơ điện không đồng bộ, các trạng thái khởi động và hãm
+
+Ưu điểm:
+
+\- Cấu tạo đơn giản.
+
+\- Giá thành hạ so với động cơ DC.
+
+\- Vận hành tin cậy, chắc chắn, không cần linh kiện phụ.
+
+Nhược điểm:
+
+\- Điều chỉnh tốc độ khó.
+
+> \- Khống chế quá trình quá độ khó khăn,các động cơ lồng sóc có các chỉ tiêu khởi động xấu (dòng khởi động lớn, mômen khởi động nhỏ).
+
+#### 2.2.1.Phương trình đặc tính cơ
+
+*Phương trình đặc tính cơ**.***
+
+<table> <colgroup> <col /> <col /> </colgroup> <tbody> <tr> <td><h5 id="để-lập-phương-trình-đặc-tính-cơ-ta-sử-dụng-sơ-đồ-thay-thế-một-pha-hình-2-29.-một-số-giả-thiết">Để lập phương trình đặc tính cơ ta sử dụng sơ đồ thay thế một pha (hình 2-29). Một số giả thiết:<br /> </h5> <p>- Ba pha động cơ là đối xứng</p> <p>- Nguồn xoay chiều hình sin ba pha đối xứng</p> <p>- Trở kháng không thay đổi theo nhiệt độ.</p> <p>- Tổng dẫn mạch từ không đổi, dòng từ hoá chỉ phụ thuộc điện áp vào Statorr.</p> <p>- Bỏ qua tổn thất do ma sát ổ đỡ, trong lõi thép.</p></td> <td><p><img alt="Hình từ Word, image101" src="/images/lessons/md-14-01/media/image101.png" /></p> <blockquote> <p><em>Hình 1-26.Sơ đồ thay thế</em></p> <p><em>một pha ĐC KĐB</em></p> </blockquote></td> </tr> </tbody> </table>
+
+Trong đó:
+
+U_(1ph) hay U_(1f) là trị số hiệu dụng của điện áp pha Statorr (V).
+
+I’₂ là dòng rôto đã quy đổi về Statorr (A).
+
+I_(μ) là thành phần dòng điện từ hóa
+
+I₁ là dòng điện pha dây quấn Statorr,
+
+> X_(μ), X_(1σ), X’_(2σ) là điện kháng mạch từ, điện kháng tản Statorr, điện kháng tản rôto đã quy đổi về Statorr.
+
+R_(μ), R₁, R’₂ là điện trở mạch từ, điện trở dây quấn pha Statorr, rôto đã quy đổi về Statorr
+
+s là hệ số trượt của động cơ:
+
+![Hình từ Word, image102](/images/lessons/md-14-01/media/image102-wmf.png)
+
+Trong đó:
+
+ω₁ tốc độ của từ trường quay ở Statorr động cơ, còn gọi là tốc độ đồng bộ (rad/s):
+
+![Hình từ Word, image103](/images/lessons/md-14-01/media/image103-wmf.png) hay ![Hình từ Word, image104](/images/lessons/md-14-01/media/image104-wmf.png)
+
+ω tốc độ góc của rôto động cơ (rad/s).
+
+f₁ tần số của điện áp nguồn đặt vào Statorr (Hz),
+
+p số đôi cực của động cơ.
+
+Ngoài ra, nếu gọi f₂ là tần số của dòng điện Rotor thì f₂ = s f₁
+
+Từ sơ đồ thay thế:
+
+![Hình từ Word, image105](/images/lessons/md-14-01/media/image105-wmf.png)
+
+> Đặt X_(nm) = X_(1σ) + X^(')_(2σ) là điện kháng ngắn mạch. Nó có giá trị lớn nhất khi ngắn mạch động cơ.
+>
+> ![Hình từ Word, image106](/images/lessons/md-14-01/media/image106.png)
+>
+> *Hình 1-27. Đặc tính dòng Statorr*
+>
+> Ta thấy:
+>
+> Khi ω = 0, s = 1 thì I₁ = I_(1nm)
+>
+> Khi ω = ω₁, s = 0 thì:
+>
+> ![Hình từ Word, image107](/images/lessons/md-14-01/media/image107-wmf.png)
+>
+> ![Hình từ Word, image108](/images/lessons/md-14-01/media/image108.png)
+>
+> *Hình 1-28. Đặc tính dòng rôto*
+>
+> Ta có dòng điện Rotor quy đổi về Statorr:**Hình Word cần đối chiếu:** image109.wmf
+>
+> ![Hình từ Word, image110](/images/lessons/md-14-01/media/image110.png)
+
+Khi ω = ω₁, s=0 thì I^(')₂ =0.
+
+Khi ω = 0, s = 1 ![Hình từ Word, image111](/images/lessons/md-14-01/media/image111-wmf.png)
+
+Dựa vào điều kiện cân bằng công suất trong động cơ: Công suất điện từ chuyển từ Statorr sang Rotor:
+
+P₁₂ = M_(đt).ω₁
+
+> P₁₂ = P_(cơ)+![Hình từ Word, image112](/images/lessons/md-14-01/media/image112-wmf.png)
+
+Nếu bỏ qua tổn thất phụ thì có thể coi Momen điện từ M_(đt) của động cơ bằng Momen cơ M_(cơ): M_(đt)= M_(cơ)= M
+
+> hay Mω₁ = M. ω + ![Hình từ Word, image113](/images/lessons/md-14-01/media/image113-wmf.png)
+
+Nên: ![Hình từ Word, image114](/images/lessons/md-14-01/media/image114-wmf.png)= M(ω₁- ω) = Mω₁s (2)
+
+> Xét công suất nhiệt trong cuộn dây 3 pha: ΔP₂ = 3R’₂ .I’₂² (3)
+>
+> Nên: ![Hình từ Word, image115](/images/lessons/md-14-01/media/image115-wmf.png)
+>
+> Ta được:
+>
+> ![Hình từ Word, image116](/images/lessons/md-14-01/media/image116.png) (4)
+>
+> Đó là quan hệ M = f(s)
+>
+> Phương trình (4) là phương trình đặc tính cơ của động cơ điện xoay chiều ba pha không đồng bộ.
+
+Xác định điểm cực trị:***\***
+Giải ![Hình từ Word, image117](/images/lessons/md-14-01/media/image117-wmf.png)
+
+Ta được:
+
+![Hình từ Word, image118](/images/lessons/md-14-01/media/image118.png) (5)
+
+Và: ![Hình từ Word, image119](/images/lessons/md-14-01/media/image119.png)
+
+![Hình từ Word, image120](/images/lessons/md-14-01/media/image120.png)
+
+> *Hình 1-29. Đồ thị đặc tính cơ của động cơ KĐB*
+
+![Hình từ Word, image121](/images/lessons/md-14-01/media/image121.png)
+
+> *Hình 1-30. Đồ thị đặc tính cơ của động cơ KĐB ω= f(M)*
+>
+> *trong chế độ động cơ.*
+
+*Bài tập thực hành:*
+
+***Câu 1:*** Độ trượt của ĐKB có dạng
+
+1.  s = ( n -n₀ )/n
+
+2.  s = ( n₀ - n )/n₀
+
+3.  s = ( n₀ + n )/n₀
+
+4.  s = ( n₀ - n )/n
+
+*Câu 2:* Khi tăng tải trên trục động cơ KĐB 3 pha sẽ làm động cơ
+
+1.  Quay nhanh hơn
+
+2.  n₀ giảm
+
+3.  Quay chậm hơn
+
+4.  Không đổi
+
+*Câu 3:* Động cơ điện xoay chiều không đồng bộ Roto dây quấn truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td><p>P<sub>đm</sub></p> <p>(kW)</p></td> <td><p>U<sub>1đm</sub></p> <p>(V)</p></td> <td><p>N<sub>đm</sub></p> <p>(vg/ph)</p></td> <td><p>λ</p></td> <td><p>I<sub>1đm</sub></p> <p>(A)</p></td> <td><p>cosϕ<sub>đm</sub></p></td> <td><p>E<sub>2nm</sub></p> <p>(V)</p></td> <td><p>I<sub>2đm</sub></p> <p>(A)</p></td> <td><p>J</p> <p>(kgm<sup>2</sup>)</p></td> <td><p>n<sub>0</sub></p> <p>(vg/ph)</p></td> </tr> <tr> <td><p>1.4</p></td> <td><p>380</p></td> <td><p>855</p></td> <td><p>2.3</p></td> <td><p>5.3</p></td> <td><p>0.65</p></td> <td><p>112</p></td> <td><p>4.3</p></td> <td><p>0.021</p></td> <td><p>870</p></td> </tr> </tbody> </table>
+
+a\) Tính hiệu suất định mức và điện trở Roto của động cơ
+
+> b\) Xây dựng đặc tính cơ tự nhiên
+
+#### 2.2.2. Các tham số ảnh hưởng phương trình đặc tính cơ
+
+Ảnh hưởng của điện áp lưới (U_(L)):
+
+Khi điện áp lưới suy giảm, theo biểu thức trên thì mômen tới hạn M_(th) sẽ giảm bình phương lần độ suy giảm của U_(L). Trong khi đó tốc độ đồng bộ ω₁, hệ số trượt tới hạn S_(th) không thay đổi, ta có dạng đặc tính cơ khi U_(L) giảm như hình.
+
+![Hình từ Word, image122](/images/lessons/md-14-01/media/image122.png)
+
+> *Hình 1- 31. Đặc tính cơ khi giảm điện áp*
+
+Ảnh hưởng của điện trở, điện kháng mạch Stator:
+
+Khi điện trở hoặc điện kháng mạch Stator bị thay đổi, hoặc thêm điện trở phụ (R_(1f)), điện kháng phụ (X_(1f)) vào mạch Stator, nếu ω_(o) = const, và theo biểu thức trên thì mômen M_(th) và S_(th) đều giảm, nên đặc tính cơ có dạng như hình 2.35.
+
+![Hình từ Word, image123](/images/lessons/md-14-01/media/image123.png)
+
+> *Hình 1-32. Đặc tính cơ khi có R_(f) và X_(f) trong m ạch.Stator.*
+
+Ảnh hưởng của điện trở, điện kháng mạch rôto:
+
+Khi thêm điện trở phụ R_(2f), điện kháng phụ X_(2f) vào mạch rôto động cơ, thì ω_(o) = const, và theo trên thì M_(th) = const; còn S_(th) sẽ thay đổi, nên đặc tính cơ có dạng như hình 3.36.
+
+![Hình từ Word, image124](/images/lessons/md-14-01/media/image124.png)
+
+> *Hình 1-33. Đặc tính cơ khi có R_(f) trong m ạch Roto.*
+
+Ảnh hưởng của tần số lưới cung cấp cho động cơ:
+
+Khi điện áp nguồn cung cấp cho động cơ có tần số (f1) thay đổi thì tốc độ từ trường ω_(o) và tốc độ của động cơ ω sẽ thay đổi theo vì ω_(o) = 2π.f₁/p.
+
+![Hình từ Word, image125](/images/lessons/md-14-01/media/image125.png)
+
+> *Hình 1-34. Đặc tính cơ khi thay đổi tần số.*
+
+Ảnh hưởng của số đôi cực p:
+
+Để thay đổi số đôi cực ở Stator ta thường thay đổi cách đấu dây. Do:
+
+![Hình từ Word, image126](/images/lessons/md-14-01/media/image126-wmf.png) và ![Hình từ Word, image127](/images/lessons/md-14-01/media/image127-wmf.png)
+
+![Hình từ Word, image128](/images/lessons/md-14-01/media/image128.png) ![Hình từ Word, image129](/images/lessons/md-14-01/media/image129.png)
+
+> *a, b,*
+>
+> *Hình 1-35.*
+
+*a) Đặc tính cơ khi thay đổi số đôi cực, M_(th) = const.*
+
+> *b) Đặc tính cơ khi thay đổi số đôi cực, p₁ = const.*
+
+*Bài tập thực hành:*
+
+*Câu 1:* Khi nối thêm điện trở phụ R_(f) vào mạch Rotor
+
+1.  R_(2f) càng nhỏ, S_(th) càng lớn, β càng nhỏ
+
+2.  R_(2f) càng lớn, S_(th) càng lớn, β càng nhỏ
+
+3.  R_(2f) càng nhỏ, S_(th) càng nhỏ, β không đổi
+
+4.  M_(th) = const, S_(th)= const, β= const
+
+*Câu 2:* Khi nối thêm điện trở hoặc điện kháng vào mạch Stator
+
+1.  n₀ = const, S_(th) giảm, M_(th) giảm
+
+2.  n₀ &gt; 0, S_(th) &lt; 0, M_(th) &gt; 0
+
+3.  n₀ = 0, S_(th) = 1, M_(th) &lt; 0
+
+4.  n₀&lt; 0, S_(th) ≥ 0, M_(th) ≥ 0
+
+*Câu 3:* Khi tăng tần số của ĐC KĐB (ĐKB)
+
+1.  M_(th) giảm bình phương lần
+
+2.  M_(th) Tăng bình phương lần
+
+3.  M_(th) giảm, với U_(đm) = const
+
+4.  M_(th) tăng
+
+*Câu 4:* Động cơ điện xoay chiều không đồng bộ Roto dây quấn truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td><p>P<sub>đm</sub></p> <p>(kW)</p></td> <td><p>U<sub>1đm</sub></p> <p>(V)</p></td> <td><p>N<sub>đm</sub></p> <p>(vg/ph)</p></td> <td><p>λ</p></td> <td><p>I<sub>1đm</sub></p> <p>(A)</p></td> <td><p>cosϕ<sub>đm</sub></p></td> <td><p>E<sub>2nm</sub></p> <p>(V)</p></td> <td><p>I<sub>2đm</sub></p> <p>(A)</p></td> <td><p>J</p> <p>(kgm<sup>2</sup>)</p></td> <td><p>n<sub>0</sub></p> <p>(vg/ph)</p></td> </tr> <tr> <td><p>1.4</p></td> <td><p>380</p></td> <td><p>855</p></td> <td><p>2.3</p></td> <td><p>5.3</p></td> <td><p>0.65</p></td> <td><p>112</p></td> <td><p>4.3</p></td> <td><p>0.021</p></td> <td><p>870</p></td> </tr> </tbody> </table>
+
+a\) Tính hiệu suất định mức và điện trở Roto của động cơ
+
+b\) Xây dựng đặc tính cơ tự nhiên và đặc tính cơ nhân tạo ứng với điện trở phụ mỗi pha R_(f) = 0.175Ω.
+
+Khi thêm điện trở phụ vào mạch Roto thì các thông số của phương trình đặc tính cơ thay đổi như thế nào từ đó rút ra nhận xét ?
+
+#### 2.2.3. Khởi động và tính toán điện trở khởi động
+
+Các yêu cầu về khởi động cũng như các phương pháp khởi động của động cơ không đồng bộ nói chung nói chung không khác biệt với động cơ một chiều kích từ độc lập ta đã xét. đối với động cơ rôto dây quấn để hạn chế dòng khởi động, tăng Momen khởi động người ta đưa điện trở phụ vào mạch rôto trong quá trình khởi động sau đó loại dần các điện trở phụ này theo từng cấp.
+
+![Hình từ Word, image130](/images/lessons/md-14-01/media/image130.png)
+
+> *Hình 1-36. Khởi động động cơ không đồng bộ rôto dây cuốn bằng cách đưa điện trở phụ vào mạch rôto khi khởi động*
+
+1)  *Sơ đồ nguyên lý ; b) Đặc tính cơ khởi động*
+
+Để xác định trị số các cấp điện trở khởi động ta có thể sử dụng sơ đồ các đặc tính dã được tuyến tính hoá trông đoạn khởi động. Quá trình tính toán khởi động như sau:
+
+\- Dựa vào các thông số của động cơ về đặc tính cơ tự nhiên.
+
+\- Chọn các trị số của Momen
+
+M₁ ≤ 0,85M_(th)
+
+M₂ ≤ (1,1- 1,3)M_(đm)
+
+Từ M₁và M₂ dóng song song với trục tung cắt đặc tính tự nhiên tại a và b, đường này cắt đường song song với trục hoành qua ự₁ tại N. Lấy N làm điểm đồng quy xuất phát của các đặc tính khởi động. Phương pháp vẽ giống như đối với động cơ một chiều kích từ độc lập.
+
+Xác định điện trở khởi động:
+
+Ta biết : ![Hình từ Word, image131](/images/lessons/md-14-01/media/image131-wmf.png)
+
+**Hình Word cần đối chiếu:** image109.wmf nên ![Hình từ Word, image132](/images/lessons/md-14-01/media/image132-wmf.png)
+
+Từ đồ thị ta có : ![Hình từ Word, image133](/images/lessons/md-14-01/media/image133-wmf.png)
+
+![Hình từ Word, image134](/images/lessons/md-14-01/media/image134-wmf.png)
+
+![Hình từ Word, image135](/images/lessons/md-14-01/media/image135-wmf.png)![Hình từ Word, image136](/images/lessons/md-14-01/media/image136.png)
+
+*Bài tập thực hành:*
+
+*Câu 1:* Khi đóng điện trực tiếp vào động cơ KĐB ba pha có công suất lớn
+
+1.  Làm động cơ quay nhanh hơn
+
+2.  Dòng khởi động lớn, sụt áp trên lưới điện
+
+3.  Động cơ chạy chậm hơn
+
+4.  Động cơ bị chấn động mạnh
+
+*Câu 2:* Động cơ điện xoay chiều không đồng bộ Roto dây quấn truyền động cho một máy sản xuất với các thông số ghi trên Cataloge:
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td><p>P<sub>đm</sub></p> <p>(kW)</p></td> <td><p>U<sub>1đm</sub></p> <p>(V)</p></td> <td><p>N<sub>đm</sub></p> <p>(vg/ph)</p></td> <td><p>λ</p></td> <td><p>I<sub>1đm</sub></p> <p>(A)</p></td> <td><p>cosϕ<sub>đm</sub></p></td> <td><p>E<sub>2nm</sub></p> <p>(V)</p></td> <td><p>I<sub>2đm</sub></p> <p>(A)</p></td> <td><p>J</p> <p>(kgm<sup>2</sup>)</p></td> <td><p>n<sub>0</sub></p> <p>(vg/ph)</p></td> </tr> <tr> <td><p>1.4</p></td> <td><p>380</p></td> <td><p>855</p></td> <td><p>2.3</p></td> <td><p>5.3</p></td> <td><p>0.65</p></td> <td><p>112</p></td> <td><p>4.3</p></td> <td><p>0.021</p></td> <td><p>870</p></td> </tr> </tbody> </table>
+
+2.Tính hiệu suất định mức và điện trở Roto của động cơ
+
+### 3. Xác định các cấp điện trở khởi động biết động cơ khởi động qua 3 cấp điện trở
+
+#### 2.2.4. Các trạng thái hãm
+
+2.2.4.1 Hãm tái sinh
+
+Hãm tái sinh xảy ra khi tốc độ ![Hình từ Word, image137](/images/lessons/md-14-01/media/image137.png) của rôto lớn hơn tốc độ đồng bộ ![Hình từ Word, image138](/images/lessons/md-14-01/media/image138.png) khi đang làm việc ở trạng thái động cơ thì từ trường quay cắt các thanh dẫn của cuộn dây Stator và rôto theo chiều như nhau, nên sức điện động Stator E₁ và sức điện động rôto E₂ trùng pha nhau, còn khi hãm tái sinh E₁ vẫn giữ chiều như cũ còn sức điện động E₂ có chiều ngược lại vì khi đó ![Hình từ Word, image137](/images/lessons/md-14-01/media/image137.png) &gt;![Hình từ Word, image138](/images/lessons/md-14-01/media/image138.png), các thanh dẫn rôto cắt từ trường quay theo chiều ngược lại. Dòng điện trong cuộn dây rôto được tính:
+
+![Hình từ Word, image139](/images/lessons/md-14-01/media/image139.png)
+
+Ta thấy rằng khi chuyển sang trạng thái hãm tái sinh S &lt; 0, như vậy chỉ có thành phần tác dụng của dòng điện rôto đổi chiều, do đó mômen đổi chiều, còn thành phần phản kháng vẫn giữ chiều như cũ: ở trong trạng thái hãm tái sinh động cơ làm việc như một máy phát điện song song với lưới, trả công suất tác dụng về lưới, còn vẫn tiêu thụ công suất phản kháng để duy trì từ trường quay.
+
+Những động cơ không đồng bộ điều chỉnh tốc độ bằng phương pháp tần số hoặc số đôi cực. Khi giảm tốc có thể thực hiện hãm và tái sinh.
+
+Trên hình 2.38 đoạn đặc tính hãm tái sinh là b![Hình từ Word, image140](/images/lessons/md-14-01/media/image140.png),b![Hình từ Word, image141](/images/lessons/md-14-01/media/image141.png), ở đó ![Hình từ Word, image142](/images/lessons/md-14-01/media/image142.png)hoặc ![Hình từ Word, image143](/images/lessons/md-14-01/media/image143.png)
+
+![Hình từ Word, image144](/images/lessons/md-14-01/media/image144.png) ![Hình từ Word, image145](/images/lessons/md-14-01/media/image145.png)
+
+> \(a\) (b)
+>
+> *Hình 1-37. Đặc tính cơ hãm tái sinh khi thay đổi T (a) khi tải thế năng (b)*
+
+Với những động cơ không đồng bộ sử dụng trong hệ truyền động có tải là thế năng, có thể thực hiện hãm tái sinh hạ tải trọng với tốc độ ![Hình từ Word, image137](/images/lessons/md-14-01/media/image137.png) &gt;-![Hình từ Word, image138](/images/lessons/md-14-01/media/image138.png) trên hình là đoạn hãm tái sinh khi hạ tải ứng với đường đặc tính cơ này, từ trường quay đã đổi chiều bằng cách đổi thứ tự hai trong ba pha điện áp Stator.
+
+#### 2.4.2 Hãm ngược
+
+a\. Hãm ngược nhờ thêm điện trở phụ vào mạch phần ứng
+
+Hãm ngược xảy ra khi động cơ đàn làm việc ta đóng vào mạch phần ứng (rôto) điện trở phụ đã lớn. Giả sử động cơ đang làm việc tại điểm A trên đặc tính cơ 1 góc phần tư I để nâng tải với tốc độ. Lúc này các tiếp điểm K đóng lại để dừng vật và hạ xuống. Động cơ được nối thêm điện trở phụ R_(p) vào mạch phần ứng nhờ mở các tiếp điển K (công tắc tơ K thôi tác động) đặc tính cơ tương ứng là đặc tính 2 rất dố
+
+![Hình từ Word, image146](/images/lessons/md-14-01/media/image146.png)
+
+*Hình 1-38. Đặc tính hãm ngược khi thêm R_(p)*
+
+Ở chế độ này, mômen động cơ sinh ra là mômen cản chuyển động xuống của vật còn mômen tải trọng là mômen gây ra chuyển động xuống. Động cơ làm việc ở chế độ máy phát.
+
+b\. Hãm ngược nhờ đảo chiều quay
+
+Hãm ngược xảy ra khi động cơ đang làm việc ta đổi thứ tự hai trong ba pha
+
+điện áp đặt vào Stator. Giả sử động cơ đang đóng điện quay thuận làm việc với tải có mômen phản kháng tại điểm A trên đặc tính cơ tự nhiên 1. Để hãm máy động cơ được đảo chiều quay nhờ đảo chỗ hai trong ba pha cấp điện cho Stator. Động cơ chuyển điểm làm việc từ A trên đặc tính cơ 1 sang B trên đặc tính cơ 2 với cùng tốc độ (do quán tính cơ). Quá trình hãm nối ngược băt đầu. Khi tốc độ động cơ giảm theo đặc tính 2 tới điểm D thì ự = 0. Lúc này nếu cắt điện thì động cơ sẽ dừng. Đoạn hãm ngược (M_(Đ) &lt; 0, ự_(Đ) &gt; 0) là BD. Nếu không cắt điện khi ự = 0 thì trường hợp ở hình (2.40d), động cơ có mômen M_(Đ) &gt; M_(c) nên bắt đầu tăng tốc, mở máy quay ngược lại theo đặc tính cơ 2 và làm việc ổn định tại điểm E với tốc độ ự_(E) theo chiều ngược lại.
+
+![Hình từ Word, image147](/images/lessons/md-14-01/media/image147.png)
+
+![Hình từ Word, image148](/images/lessons/md-14-01/media/image148.png)
+
+*Hình 1-39. Sơ đồ nối dây*
+
+> *Đặc tính hãm ngược (d) khi hãm ngược nhờ đảo chiều quay***.**
+
+Khi động cơ hãm nối ngược theo đặc tính cơ 2, điểm B ứng với mômen (âm) trị số nhỏ nên tác dụng hãm không hiệu quả. Thực tế phải tăng cường mômen hãm ban đầu (M_(h) ~ 2,5M_(đm)) nhờ vào đảo chiều quay của từ trường Stator vừa đưa thêm điện trở phụ ngược theo đặc tính 4 (đoạn KL) với mômen hãm ban đầu M_(k) đủ lớn. Tới điểm L thì ự = 0. Lúc này nếu cắt điện thì động cơ sẽ dừng. Nếu không cắt điện thì động cơ sẽ tăng tốc theo chiều ngược lại tới điểm N. Nếu lúc này lại cắt điện trở phụ thì động cơ sẽ chuyển điểm làm việc sang đặc tính cơ 2 và tăng tốc tiếp tới điểm E. Trường hợp điện trở phụ quá lớn, động cơ có đặc tính 3 khi hãm nối ngược thì quá trình hãm kết thúc tại điểm I. Động cơ không thể tăng tốc chạy ngược lại vì \|M_(I)\| &lt; \|M_(c)\|
+
+***Chú ý:*** Trong cả hai trường hợp hãm ngược vì ![Hình từ Word, image149](/images/lessons/md-14-01/media/image149.png) nên dòng điện rôto có giá trị lớn. Mặt khác vì tần số dòng điện rôto f₂ = S f₁ lớn, nên điện kháng X₂^(’) lớn, do đó mômen nhỏ. Vì vậy để tăng cường mômen hãm và hạn chế dòng điện rôto ta cần đưa thêm điện trở phụ đủ lớn vào mạch rôto. Điện trở này có thể ứng với dòng điện hãm ban đầu.
+
+2.2.4.3 Hãm động năng
+
+Trạng thái hãm động năng xẩy ra khi động cơ đang quay ta cắt Stator động cơ khỏi nguồn điện xoay chiều, rồi đóng vào nguồn một chiều. Người ta chia hãm động năng của động cơ loại này thành hai dạng: Hãm động năng kích từ độc lập và hãm động năng tự kích.
+
+a\. Hãm động năng kích từ độc lập (kích từ ngoài)
+
+Để hãm động năng kích từ độc lập một động cơ không đồng bộ rôto dây quấn, ta phải cắt Stator ra khỏi lưới điện xoay chiều (mở các tiếp điểm K) rồi cấp vào Stator dòng điện một chiều để kích từ (đóng các tiếp điểm H). Thay đổi dòng kích từ nhờ R_(kt) .
+
+![Hình từ Word, image150](/images/lessons/md-14-01/media/image150.png)
+
+> *Hình 1-40. Sơ đồ nguyên lý hãm động năng*
+
+Vì cuộn Stator là 3 pha nên khi cấp kích từ một chiều phải tiến hành đổi nối và có thể thực hiện theo một trông các sơ đồ
+
+![Hình từ Word, image151](/images/lessons/md-14-01/media/image151.png)
+
+> *Hình 1-41. Sơ đồ đấu dây mạch Stator và đồ thị véc tỏ sức điện động*
+
+Khi cắt Stator khỏi nguồn xoay chiều rồi đóng vào nguồn một chiều thì dòng một chiều này sinh ra một từ trường đứng yên so với Stator. Giả sử từ thông có chiều như mũi tên (hình 2.43). Rôto động cơ theo quán tính vẫn quay theo chiều cụ thể như trên hình vẽ và các thanh dẫn rôto sẽ cắt từ trường đứng yên. Nên xuất hiện trong nó một sức điện động cảm ứng e₂. Xác định chiều của e₂ theo quy tắc bàn tay phải và ứng với ký hiệu dấu (+) khi sức điện động có chiều đi vào và kí hiệu dấu (•), khi sức điện động có chiều đi ra. Vì rôto kín mạch nên b₂ lại sinh ra dòng i₁ cùng chiều. Tương tác giữa dòng điện i₂ và từ trường đứng yên tạo nên sức điện động F có chiều xác đinh theo quy tắc bàn tay trái.
+
+Lúc F sinh ra mômen hãm có chiều ngược với chiều quay của rôto làm cho rôto quay chậm lại và sức điện động e₂ cũng giảm dần. Động cơ làm việc ở chế độ máy phát điện. Động năng của hệ qua động cơ sẽ biến đổi thành điện năng tiêu thụ trên điện trở ở mạch rôto (điện trở cuộn ứng và điện trở nối thêm vào mạch phần ứng nếu có).
+
+Giả sử trước khi hãm, động cơ làm việc tại điểm A trên đặc tính cơ thì hãm động năng, động cơ chuyển sang làm việc tại điểm B trên đặc tính hãm động năng 2 ở góc phần tư II
+
+![Hình từ Word, image152](/images/lessons/md-14-01/media/image152.png)
+
+> *Hình 1-42. Đặc tính hãm động năng kích từ độc lập*
+
+Tốc độ động cơ giảm dần theo đặc tính hãm về O theo đoạn BO. Tại điểm O, động cơ sẽ dừng nếu tải là phản kháng. Nếu tải có tính chất thế năng thì động cơ sẽ bị kéo quay ngược, ổn định tại điểm D (góc phần tư IV).
+
+Điện trở mạch rôto và dòng kích từ cấp cho Stator lúc hãm động năng có ảnh hưởng tới dạng đặc tính cơ khi hãm. Thay đổi điện trở hãm ở mạch rôto theo sơ đồ.
+
+![Hình từ Word, image153](/images/lessons/md-14-01/media/image153.png)
+
+\(a\)
+
+![Hình từ Word, image154](/images/lessons/md-14-01/media/image154.png)
+
+\(b\)
+
+> *Hình 1-43*
+>
+> *a) Sơ đồ nguyên lý hãm động năng kích từ độc lập*
+>
+> *b) Các đặc tính cơ khi hãm động năng kích từ độc lập*
+
+Trên hình đường đặc tính hãm 1 và 2 ứng với cùng một dòng kích từ (I_(kt1) = I_(kt2)). Nhưng điện trở hãm trong mạch rôto khác nhau (R_(h1) &lt; R_(h2)). Đường đặc tính hãm 3 và 4 có dòng kích từ nhỏ hơn đặc tính hãm 1 và 2 (I_(kt3) = I_(kt4) &lt; I_(kt1) = I_(kt2)) và ứng với điện trở hãm khác nhau trông mạch rôto (R_(h3) &lt; R_(h4))
+
+Các đặc tính hãm 1 và 3 ứng với các dòng kích từ khác nhau (I_(kt1) &gt; I_(kt3)) nhưng cùng một giá trị điện trở hãm (R_(h1) = R_(h3))
+
+*b. Hãm động năng tự kích*
+
+Đối với hãm động tự kích, nguồn một chiều được tạo ra từ năng lượng mà động cơ đã tích luỹ được, sơ đồ nguyên lý này thể hiện trên hình vẽ.
+
+![Hình từ Word, image155](/images/lessons/md-14-01/media/image155.png)
+
+> *Hình 1-44. Sơ đồ nguyên lý hãm động năng tự kích*
+
+Trong cách hãm động năng kích từ độc lập (hay kích từ ngoài). Từ trường lúc này hãm được tạo ra nhờ nguồn một chiều từ bên ngoài và có giá trị không đổi. Trong cách hãm động năng tự kích từ, từ trường lúc hãm được tạo do chính dòng điện cảm ứng của phần ứng. Dòng cảm ứng xoay chiều sẽ được chỉnh lưu rồi cấp lại kích từ qua điện trở hạn chế. Từ trường hãm sẽ yếu dần khi tốc độ động cơ giảm (vì suất điện động cảm ứng giảm).
+
+![Hình từ Word, image156](/images/lessons/md-14-01/media/image156.png)
+
+> *Hình 1-45. Đặc tính cơ khi hãm bằng tụ điện*
+
+Hình vẽ trình bày sơ đồ nguyên lý nối động cơ để hãm bằng tụ điện. Các tụ điện nối tam giác mắc song song với động cơ và chúng được nạp điện đầy khi động cơ làm việc tại điểm làm việc trên đặc tính cơ 1.
+
+Khi cắt động cơ ra khỏi lưới điện thì các tụ điện sẽ phóng điện và tạo ra từ trường quay với tốc độ không tải lý tưởng ![Hình từ Word, image157](/images/lessons/md-14-01/media/image157.png), thấp hơn nhiều so với tốc độ không tải lý tưởng của đặc tính cơ 1. Do tốc độ làm việc ![Hình từ Word, image158](/images/lessons/md-14-01/media/image158.png)lớn hơn nhiều ![Hình từ Word, image157](/images/lessons/md-14-01/media/image157.png) nên động cơ chuyển sang hãm tái sinh tại điểm B trên đặc tính 2. Tốc độ động cơ giảm nhanh theo đặc tính 2 xuống tốc độ ![Hình từ Word, image157](/images/lessons/md-14-01/media/image157.png). Trị số điện dung của tụ điện càng lớn thì mômem hãm ban đầu càng lớn và tốc độ không tải lý tưởng ![Hình từ Word, image157](/images/lessons/md-14-01/media/image157.png) càng nhỏ (đường đặc tính 3). Nghĩa là quá trình hãm kéo xuống tốc độ thấp hơn, hãm hiệu quả hơn. Giá trị điện dung của tụ cần chọn sao cho dòng điện hãm ban đàu không vượt quá dòng điện mở máy với sơ đồ thì /
+
+> C=3185.k./
+
+Trong đó: I_(th) : Dòng từ hoá một pha của động cơ (A)
+
+U_(đm): Điện áp dây định mức (V)
+
+k: Hệ số quyết định mômen hãm hay dòng điện hãm ban đầu thường chọn K = 4 – 6.
+
+Quá trình hãm bằng tụ điện sẽ kết thúc khi tốc độ giảm còn (30 – 40)% giá trị tốc độ định mức và lúc này động cơ đã bị tiêu hao 3/4 cơ năng dự trữ được khi làm việc. Để dừng hoàn toàn động cơ có thể dùng phanh.
+
+*Bài tập thực hành:*
+
+*Câu 1:* Hãm ngược động cơ không đồng bộ bằng cách đảo cực tính điện áp đặt vào phần ứng
+
+5.  Mômen động cơ cùng chiếu với tốc độ
+
+6.  Mômen động cơ ngược chiếu với tốc độ
+
+7.  Mômen động cơ bằng với tốc độ
+
+8.  Mômen và tốc độ bằng không
+
+*Câu 2:* Trạng thái hãm tái sinh xảy ra đối với động cơ KĐB khi
+
+5.  Mômen do tải trọng gây ra &gt; mômen ma sát
+
+6.  Mômen do tải trọng gây ra &lt; mômen ma sát
+
+7.  Mômen do tải trọng gây ra = mômen ma sát
+
+8.  mômen ma sát &lt; 0
+
+*Câu 3:* Hãm ngược động cơ không đồng bộ bằng cách đưa R_(f) đủ lớn vào mạch phần ứng. Khi phụ tải mang tính chất thế năng
+
+5.  Mômen của động cơ lớn hơn mômen tải
+
+6.  Mômen của động cơ nhỏ hơn mômen tải
+
+7.  Mômen của động cơ bằng mômen tải
+
+8.  Mômen của động cơ không đổi
+
+*Câu 4:* Đối với động cơ không đồng bộ, khi giảm đột ngột điện áp nguồn U_(ư) lúc động cơ đang quay sẽ
+
+5.  Hãm tái sinh
+
+6.  Hãm ngược
+
+7.  Hãm động năng
+
+8.  Hãm do ma sát
+
+*Câu 5:* Trạng thái hãm tái sinh của động cơ không đồng bộ có đặc điểm
+
+5.  ω &gt; ω₀
+
+6.  ω &lt; ω₀
+
+7.  ω = ω₀
+
+8.  ω₀= const
+
+*Câu 6:* Khi hãm tái sinh đối với động cơ KĐB
+
+5.  Động cơ không tiêu thụ năng lượng
+
+6.  Có tiêu thụ năng lượng nhưng không đáng kể
+
+7.  Tiêu thụ rất nhiều năng lượng
+
+8.  Động cơ biến thành máy phát điện
+
+*Câu 7:* Hãm động năng động cơ KĐB là
+
+9.  Cắt động cơ ra khỏi lưới điện
+
+10. Cắt mạch Statorr ra khỏi lưới điện
+
+11. Cắt mạch Statorr ra khỏi lưới điện
+
+12. Cắt mạch Statorr ra khỏi lưới điện và nối kín qua R_(f)
+
+**THỰC HÀNH**
+
+**CÁC TRẠNG THÁI HOẠT ĐỘNG CỦA ĐỘNG CƠ**
+
+**KHÔNG ĐỒNG BỘ**
+
+I. Mục tiêu
+
+\- Kiểm nghiệm và hiểu đặc tính cơ của động cơ không đồng bộ (KĐB).
+
+\- Kiểm nghiệm và hiểu các chế độ hãm tái sinh của động cơ KĐB/
+
+II\. Thảo luận
+
+### 1. Phương trình đặc tính cơ của động cơ KĐB có dạng:
+
+![Hình từ Word, image159](/images/lessons/md-14-01/media/image159-wmf.png)
+
+Đặc tính cơ có dạng như trên hình
+
+Từ dạng ĐTC lý thuyết biết trước, ta có thể xác định ĐTC thực nghiệm bằng cách tăng dần tải cơ M_(c) từ 0 đến khi động cơ dừng, đo và ghi tại tốc độ tại từng điểm. Ứng với tải M_(c) làm động cơ giảm tốc đột ngột và dừng là Momen tới hạn của động cơ.
+
+### 2. Chế độ hãm tái sinh
+
+Khi động cơ bị kéo bởi một động cơ khác hoặc bởi tải cơ thì động cơ xét sẽ chuyển sang chế độ máy phát hay chế độ hãm tái sinh, hình 2.2.
+
+III\. Chuẩn bị dụng cụ và thiết bị
+
+\- 1 máy tính có cài đặt phần mềm thu thập dữ liệu LVDAM-EMS
+
+\- 1 bộ thu thập dữ liệu DATA ACQUISITION INTERFACE
+
+\- 1 máy điện KĐB SQUIRREL CAGE INDUCTION MOTOR
+
+\- 1 máy đo và tạo tải cơ DYNAMOMETER
+
+IV\. Thực hiện
+
+A. Đặc tính cơ
+
+### 1. Nối dây curoa giữa trục máy điện KĐB và Dynamometer
+
+### 2. Nối mạch điện như hình 2.3,
+
+*Chú ý:* - *Không nối nguồn U2*
+
+> *- Các đồng hồ V, A, N, T sử dụng bộ thu thập dữ liệu Data Acquision Interface đo thông qua máy tính do người hướng dẫn cài đặt trước.*
+
+### 3. Trên bộ Prime Mover/Dynamometer cài đặt như sau:
+
+> MODE: DYN. Vặn núm Manual về MIN.
+>
+> Load Control Mode: Man.
+
+### 4. Vặn núm điều chỉnh nguồn U1 về 0.
+
+### 5. Nhấn công tắc nguồn (nút xanh) cấp nguồn U1.
+
+6\. Vặn núm điều chỉnh nguồn U1 sao cho đồng hồ điện áp V(E2) điện áp pha Stator đạt cỡ 200Vdc. Động cơ đã quay. Quan sát chiều quay và tốc độ hiển thị trên màn hình. Ghi lại chiều quay của động cơ:
+
+**Động cơ quay:…………….chiều kim đồng hồ**
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+> *Hình 1-46. Sơ đồ thực hành động cơ không đồng bộ*
+
+7\. Thay đổi Momen tải bằng cách vặn từ từ núm Manual trên vùng “Dynamometer Load Control” từ MIN đếzn MAX và ngược lại, lặp lại 3 lần, mỗi lần ghi lại thông số điện áp Stator, dòng điện Stator, công suất điện (W), tốc độ và Momen tải vào bảng 2.1.
+
+### 8. Vặn núm chỉnh nguồn U1 về 0. Tắt nguồn U1 bằng cách nhấn nút màu đỏ.
+
+B. Chế độ hãm tái sinh
+
+### 9. Nối dây curoa giữa trục máy điện KĐB và Dynamometer
+
+### 10. Nối mạch điện như hình 2.3,
+
+*Chú ý:* - *Nối nguồn U2, nguồn U2 phải độc lập với nguồn U1*
+
+> *- Các đồng hồ V, A, N, T sử dụng bộ thu thập dữ liệu Data Acquision Interface đo thông qua máy tính do người hướng dẫn cài đặt trước.*
+
+### 11. Trên bộ Prime Mover/Dynamometer cài đặt như sau:
+
+> MODE: PRIME MOVER
+
+### 12. Vặn núm điều chỉnh nguồn U2 về 0.
+
+### 13. Nhấn công tắc nguồn (nút xanh) cấp nguồn U2.
+
+14\. Vặn núm điều chỉnh nguồn U2 sao cho động cơ bắt đầu quay. Quan sát chiều quay của động cơ***. Nếu động cơ quay ngược chiều với chiều quay của động cơ ở bước 6 thì đảo cực tính của nguồn U2***.
+
+### 15. Vặn núm điều chỉnh nguồn U2 về 0. Nhấn nút đỏ tắt nguồn U2.
+
+### 16. Vặn núm điều chỉnh nguồn U1 về 0.
+
+### 17. Nhấn công tắc nguồn (nút xanh) cấp nguồn U1.
+
+18\. Vặn núm điều chỉnh nguồn U1 sao cho đồng hồ điện áp V(E2) trên Stator động cơ đạt cỡ 200Vdc. Động cơ đã quay. Quan sát tốc độ hiển thị trên màn hình.
+
+19\. Nhấn công tắc nguồn (nút xanh) cấp nguồn U2. Vặn núm điều chỉnh nguồn U2 tăng dần đến khi đạt tốc độ **1500** vòng/phút. Ghi lại các thông số ở điểm làm việc không tải lý tưởng:
+
+\- Điện áp Stator: U1 = …………..V
+
+\- Dòng điện Stator: I1 = ……………A
+
+\- Công suất điện Pđ = ……………W
+
+\- Tốc độ: n = ……………..vòng/phút
+
+\- Momen: M = …………….Nm
+
+20\. Vặn núm điều chỉnh nguồn U2 tăng dần điện áp sao cho tốc độ động cơ tăng dần từ 1500 vòng lên 1600 vòng/phút. Mỗi lần tăng quan sát và ghi lại các thông số điện áp, dòng điện Stator, công suất điện vào động cơ, tốc độ và Momen động cơ vào bảng 2.2.
+
+***Bảng 2-3***
+
+<table> <colgroup> <col /> <col /> <col /> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td><p>STT</p></td> <td><p>Điện áp (V)</p></td> <td><p>Dòng điện (A)</p></td> <td><p>Công suất</p> <p>1 pha (W)</p></td> <td><p>Công suất</p> <p>3 pha (W)</p></td> <td><p>Tốc độ (rpm)</p></td> <td><p>Momen (Nm)</p></td> </tr> <tr> <td><p>1</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>2</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>3</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>4</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>5</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>6</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>7</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>8</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>9</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td><p>10</p></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> </tbody> </table>
+
+### 21. Vặn núm điều chỉnh nguồn U2 giảm dần về 0. Nhấn nút đỏ tắt nguồn U2.
+
+### 22. Vặn núm điều chỉnh nguồn U1 giảm dần về 0. Nhấn nút đỏ tắt nguồn U1.
+
+### 23. Thu gọn tất cả dây nối để vào nơi quay định.
+
+V. Nhận xét
+
+### 1. Từ kết quả thí nghiệm, vẽ và nhận xét đặc tính cơ của động cơ KĐB:
+
+//
+
+//
+
+Nhận xét:…… ………….…………………………………………………
+
+………………………………………………………………………………………………………………………………………………………………
+
+### 2. Nhận xét chế độ hãm tái sinh của động cơ:
+
+\- Công suất điện đưa vào động cơ: Pđ = …………………….W
+
+\- Công suất cơ Pcơ = …………………….W
+
+\- Nhận xét về chiều của năng lượng điện và cơ:… ……………………………
+
+### ***3. Tính chọn công suất động cơ***
+
+#### 3.1. Phương pháp chọn động cơ truyền động cho tải theo nguyên lý phát nhiệt
+
+#### 3.1.1. Phát nóng và nguội lạnh của máy điện
+
+*a. Nguyên nhân phát nóng động cơ*
+
+Trong quá trình làm việc, thực hiện biến đổi điện năng thành cơ năng, một phần năng lượng bị tiêu tán bên trong động cơ dưới dạng nhiệt, biểu diễn dưới dạng tổn thất công suất: /P = P_(đ) - P_(cơ)
+
+P_(đ): Công suất điện mà động cơ tiêu thụ từ lưới.
+
+P_(cơ) ( P_(c) ): Công suất cơ động cơ đưa ra ở đầu trục.
+
+Vì P_(cơ) = η. P_(đ) ⇒/P = (1-η). P_(đ) =![Hình từ Word, image160](/images/lessons/md-14-01/media/image160-wmf.png) = ![Hình từ Word, image161](/images/lessons/md-14-01/media/image161-wmf.png).
+
+(Nếu ở chế độ định mức)
+
+Công suất tổn hao gồm ba phần:
+
+\- Tổn hao do ma sát ở các ổ bi và Roto quay trong không khí.
+
+\- Tổn hao sắt từ, phụ thuộc và chất lượng lõi sắt rôto và Stator.
+
+\- Tổn hao trong các cuộn dây (tổn hao đồng) do hiệu ứng Jull. Tổn hao này tỉ lệ với bình phương dòng chạy qua Roto, Stator -&gt; phụ thuộc vào tải -&gt; Tổn hao thuộc loại tổn hao biến đổi, chiếm tỉ lệ lớn trong /: Vậy /= /_(không đổi) + /_(biến đổi) . Chính / sinh ra nhiệt lượng đốt nóng động cơ làm t⁰ động cơ tăng lên. Nếu động cơ không trao đổi nhiệt với môi trường xung quanh thì t⁰ tăng mãi đến/nếu động cơ làm việc lâu dài. Thực tế, nhiệt lượng toả ra môi trường ngoài qua mặt ngoài động cơ làm hạn chế sự phát nóng đó. Sau một thời gian làm việc, t⁰ động cơ không tăng nữa mà đạt trị số ổn định. Lúc đó, nhiệt lương tỏa ra môi trường trong một đơn vị thời gian bằng nhiệt lượng sinh ra trong động cơ. Đó là trạng thái cân bằng động về nhiệt của động cơ:
+
+b\. Các phương trình cân bằng nhiệt
+
+Giả thiết động cơ là một vật thể đồng nhất, nhiệt độ giống nhau ở mọi điểm và dẫn truyền nhiệt tức thời (hệ số dẫn nhiệt rất lớn). Nhiệt lượng sinh ra ở động cơ trong thời gian dt là: /dt (J), nhiệt lượng này chia làm hai phần: Phần nhiệt lượng làm cho động cơ nóng lên là C.dτ (C: Nhiệt dung của động cơ, tức là nhiệt lượng cần thiết làm cho động cơ nóng lên 1⁰c (J/⁰C)), τ: Nhiệt sai (nhiệt độ chênh lệch giữa động cơ và môi trường(⁰C). ). Phần nhiệt lượng từ động cơ toả ra môi trường trong khoảng dt: A. τ. dt (A: Hệ số toả nhiệt, nhiệt lượng mà động cơ toả ra môi trường trong 1 đơn vị thời gian khi chênh lệch giữa nhiệt độ động cơ và nhiệt độ môi trường là1⁰C(w/⁰C)); A phụ thuộc vào điều kiện làm mát của động cơ, nếu làm mát tốt thì A lớn.
+
+Vậy, phương trình cân bằng nhiệt: /.dt = Cdτ + Aτdt (1).
+
+Dùng phương pháp phân ly biến số, giải (1) với τ, điều kiện đầu: t=0, τ= τ_(bđ) ta có nghiệm: τ=τ_(ôđ) (1 - e^(-t/θ) )(2).
+
+τ_(ôđ) = ![Hình từ Word, image162](/images/lessons/md-14-01/media/image162-wmf.png): Nhiệt sai ổn định ; θ: Hằng số thời gian đốt nóng : θ = /(thực chất, nghiệm là: τ = τ_(ôđ) + (τ_(bđ)- τ_(ôđ)). e^(-t/θ), nhưng tại t = 0 có τ_(bd) = 0: t⁰ động cơ = t⁰môi trường) =&gt; τ= τ_(ôđ) (1 - e^(-t/θ)).
+
+Đây là phương trình biểu diễn đường cong phát nóng của động cơ.
+
+Khi đang làm việc với một nhiệt sai nào đó, nếu cắt động cơ khỏi nguồn điện thì động cơ sẽ nguội dần. Lúc này, nguyên nhân sinh ra nhiệt của động cơ chỉ còn là lượng mất mát do ma sát rất nhỏ nên xem nhiệt lượng phát ra: Q=0
+
+(τ_(ôđ) =0) =&gt; τ= τ_(bđ) .e^(-t/θ).
+
+Đây là phương trình biểu diễn đường cong nguội lạnh của động cơ.
+
+**Chú ý**: τ_(bđ) trong quá trình nguội lạnh chính là τ_(ôđ) trong quá trình phát nóng. Từ đó, ta xây dựng được đường cong phát nóng và nguội lạnh:
+
+#### 3.1.2. Các chế độ làm việc của truyền động điện
+
+Để tiến hành chọn công suất động cơ điện dựa theo chế độ nhiệt của động cơ, người ta phân loại các chế độ làm việc của động cơ:
+
+a\. Chế độ làm việc dài hạn
+
+Chế độ này động cơ làm việc có phụ tải trong một thời gian dài. Do đó, khi làm việc, động cơ có nhiệt độ đạt tới giá trị ổn định. Trong đó, nhiệt sai của động cơ cũng đạt tới trị số ổn định.
+
+*VD*: Động cơ làm việc ở chế độ dài hạn là các động cơ kéo quạt gió, bơm nước, máy nén khí.
+
+Giản độ phụ tải và đường cong nhiệt sai của động cơ như hình vẽ.
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+*Hình 1-47. Giản độ phụ tải và đường cong nhiệt sai ở chế độ dài hạn*
+
+b\. Chế độ làm việc ngắn hạn
+
+Động cơ làm việc có phụ tải trong 1 thời gian ngắn. Nhiệt sai của động cơ chưa đạt tới trị số ổn định thì mất phụ tải, thời gian nghỉ của động cơ rất dài, nhiệt sai của động cơ đủ để giảm xuống bằng nhiệt sai ban đầu.
+
+*VD*: Động cơ đóng, mở cửa đập nước, động cơ trong các cơ cấu nâng – hạ xà ngang, nêm chặt xà ở các máy cắt gọt kim loại lớn (Tiện đứng, phay giường, bào giường…). Giản đồ phụ tải, đường cong nhiệt sai như hình vẽ:
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+*Hình 1-48. Giản độ phụ tải và đường cong nhiệt sai ở chế độ ngắn hạn*
+
+c\. Chế độ làm việc ngắn hạn lặp lại.
+
+Thời gian làm việc có phụ tải và thời gian nghỉ xen kẽ nhau. Các khoảng thời gian này tương đối ngắn. trong thời gian làm việc: t_(lv), nhiệt sai của động cơ chưa đạt tới trị số ổn định thì mất phụ tải.Trong thời gian nghỉ, nhiệt sai động cơ giảm nhưng chưa về trị số cũ thì lại có phụ tải, nhiệt sai lại tăng lên. Quá trình cứ thế mà lặp lại, cuối cùng, nhiệt độ động cơ dao động xung quanh một nhiệt độ ổn định trung bình τ_(tb) nào đó giữa τ_(max) và τ_(min).
+
+*VD*: Cầu trục, máy hàn, cần trục…
+
+Chế độ này được đặc trưng bởi hệ số thời gian đóng điện tương đối:
+
+/% = ![Hình từ Word, image163](/images/lessons/md-14-01/media/image163-wmf.png). Các trị số tiêu chuẩn của /% là: 15%; 25%; 40%; 60%.
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+*Hình 1-49. Giản độ phụ tải và đường cong nhiệt sai ở chế độ ngắn hạn lặp lại*
+
+#### 3.1.3. Phương pháp chung chọn công suất động cơ.
+
+*a. Các chỉ tiêu chọn động cơ điện.*
+
+Chọn động cơ điện phải đảm bảo hai mặt: Kinh tế và kỹ thuật.
+
+*\* Về mặt kỹ thuật*:
+
+\- Động cơ được chọn phải có cấp điện áp phù hợp với nguồn.
+
+\- Động cơ phải thích ứng với môi trường làm việc (khô ráo, ẩm ướt, sạch sẽ hoặc bụi bẩn, nóng hoặc lạnh…).
+
+\- Động cơ đựơc chọn phải thoả mãn điều kiện phát nóng (Điều kiện cơ bản nhất), sao cho khi làm việc bình thường hoặc khi quá tải cho phép, t⁰ động cơ không được vượt quá t⁰ cho phép.
+
+\- Động cơ phải đảm bảo tốc độ yêu cầu, xem có hay không điều chỉnh tốc độ, có cấp hay vô cấp.
+
+\- Phải đảm bảo điều kiện khởi động tốt theo yêu cầu phụ tải.
+
+*\* Về mặt kinh tế.*
+
+Động cơ điện được chọn phải làm việc với hiệu suất kinh tế cao, vốn đầu tư rẻ chi phí vận hành, bảo quản và sửa chữa thấp, sử dụng hết công suất động cơ.
+
+b\. Các bước chọn công suất động cơ.
+
+Động cơ điện muốn kéo đựơc cơ cấu sản xuất cần phải sản ra một mômen M_(đ) có khả năng khắc phục được các mômen sau: Mômen phụ tải cơ cấu sản xuất: M_(pt); Mômen không tải M₀; Mômen động M_(đg), nghĩa là M_(đ) /M_(pt) + M₀ + M_(đg). Muốn tìm được M_(đ) cần có các điều kiện ban đầu và các bước tính toán.
+
+\* *Điều kiện ban đầu*.
+
+\- Phải có biểu đồ phụ tải cơ cấu sản xuất: M_(c) = f₁(t) hoặc P_(c) = f₂(t) hoặc nhiệt lượng tiêu hao Q= f₃(t) hay dòng điện I= f₄(t).
+
+\- Phải có biểu đồ biến thiên tốc độ trong qúa trình làm việc: n= f₅(t) hoặc /= f₆(t). Giả thiết biểu đồ đã cho như hình vẽ trang bên.
+
+\* *Các bước tính toán*.
+
+Trước hết căn cứ vào biểu đồ phụ tải tĩnh: Mc = f(t), tính mômen trung bình theo biểu thức: ![Hình từ Word, image164](/images/lessons/md-14-01/media/image164-wmf.png)
+
+Sau đó, chọn sơ bộ động cơ có M_(đm) ≥ M_(tb).
+
+\- Tính mômen động: M_(đg) ( xuất hiện trong quá trình quá độ: Mở, hãm, đảo chiều quay động cơ v.v…): ![Hình từ Word, image165](/images/lessons/md-14-01/media/image165-wmf.png)
+
+J_(ht): Mômen quán tính của hệ thống đã quy đổi về đầu trục động cơ.
+
+\- Vẽ biểu đồ M_(đg) = f(t) như hình vẽ.
+
+\- Vẽ biểu đồ phụ tải động của hệ thống như hình vẽ: M_(cđg)= M_(pt)+ M_(o) + M_(đg)
+
+\- Dựa vào biểu đồ phụ tải động, kiểm tra khả năng quá tải của động cơ theo điều kiện:
+
+λ_(M) . M_(đm) ≥ M_(max)
+
+Trong đó: M_(đm): Momen định mức của động cơ đã chọn sơ đồ.
+
+M_(max): Momen max trên biểu đồ phụ tải.
+
+λ_(M): Bội số mômen (hệ số quá tải).
+
+\- Kiểm tra lại suất động cơ theo điều kiện phát nóng. Nếu kiểm tra không thoả mãn =&gt; Chọn lại động cơ.
+
+#### 2.2. Chọn công suất động cơ cho truyền động không điều chỉnh tốc độ
+
+Để chọn công suất động cơ, ta cần phải biết đồ thị phụ tải M_(c)(t) và P_(c)(t) đã quy đổi về trục động cơ và giá trị tốc độ yêu cầu. Từ đồ thị phụ tải, chọn sơ bộ công suất động cơ, tra sổ tay các tham số, từ đó, xây dựng đồ thị phụ tải chính xác. Sau đó, tiến hành kiểm nghiệm động cơ đã chọn.
+
+#### 2.2.1. Chọn công suất động cơ làm việc dài hạn
+
+Đối với phụ tải dài hạn, có loại không đổi, có loại biến đổi.
+
+\* **Phụ tải dài hạn không đổi**:
+
+Động cơ cần chọn phải có công suất định mức lớn hơn công suất yêu cầu: P_(đm) ≥ P_(c) và tốc độ định mức phù hợp với yêu cầu. Thường thì chọn P_(đm) = (1 ÷ 1,3)P_(c). Trong trường hợp này, việc kiểm nghiệm động cơ đơn giản, không cần kiểm nghiệm quá tải về mômen, nhưng cần phải kiểm nghiệm điều kiện khởi động và phát nóng.
+
+\* **Phụ tải dài hạn biến đổi**: Để chọn được động cơ phải xuất phát từ đồ thị phụ tải, tính ra giá trị trung bình của mômen hoặc công suất:
+
+/; /
+
+Động cơ chọn phải có: M_(đm) = (1 ÷ 1,3).M_(tb)
+
+> P_(đm) = (1 ÷ 1,3).P_(tb)
+
+Điều kiện kiểm nghiệm: Kiểm nghiệm về phát nóng, khởi động, quá tải về mômen.
+
+#### 2.2.2. Chọn công suất động cơ làm việc ngắn hạn
+
+Trong chế độ làm việc ngắn hạn có thể sử dụng động cơ dài hạn hoặc sử dụng động cơ chuyên dùng cho chế độ làm việc ngắn hạn.
+
+*a) Chọn động cơ dài hạn làm việc với phụ tải ngắn hạn:*
+
+> Trong trường hợp không có động cơ chuyên dụng cho chế độ ngắn hạn, ta có thể chọn các động cơ thông thường chạy dài hạn để làm việc trong chế độ ngắn hạn. Nếu chọn động cơ dài hạn theo phương pháp thông thường có Pđm = (1÷1,3)Pc thì khi làm việc ngắn hạn trong khoảng thời gian tlv nhiệt độ động cơ mới tăng tới nhiệt độ τ1 đã nghỉ làm việc và sau đó hạ nhiệt độ đến nhiệt độ môi trường τmt. Rõ ràng việc này gây lãng phí vì không tận dụng hết khả năng chịu nhiệt (tới nhiệt độ τôđ) của động cơ.
+>
+> Vì vậy khi dùng động cơ dài hạn để làm việc ở chế độ ngắn hạn, cần chọn công suất động cơ nhỏ hơn để động cơ phải làm việc quá tải trong thời gian đóng điện tlv. Động cơ sẽ tăng nhiệt độ nhanh hơn nhưng khi kết thúc thời gian làm việc, nhiệt độ của động cơ không được quá nhiệt độ τôđ cho phép.
+
+Như vậy, để chọn động cơ dài hạn làm việc với phụ tải ngắn hạn, ta phải dựa vào công suất làm việc yêu cầu Plv và giả thiết hệ số quá tải công suất x để chọn sơ bộ công suất động cơ dài hạn (Plv = x.Pđm hay Mlv = x.Mđm). Từ đó có thể xác định được thời gian làm việc cho phép của động cơ vừa chọn. Việc tính chọn đó được lập lại nhiều lần làm sao cho tlv tính toán ≤ tlv yêu cầu.
+
+*b)* C*họn động cơ ngắn hạn làm việc với phụ tải ngắn hạn*:
+
+> Động cơ ngắn hạn được chế tạo có thời gian làm việc tiêu chuẩn là 15, 30, 60, 90 phút. Như vậy ta phải chọn tlv = tchuẩn và công suất động cơ Pđm chọn ≥ Plv hay Mđm chọn ≥ Mlv.
+
+Nếu tlv ≠ tchuẩn thì sơ bộ chọn động cơ có tchuẩn và Pđm gần với giá trị tlv và Plv. Sau đó xác định tổn thất động cơ ∆Pđm với công suất và ∆Plv với Plv. Quy tắc chọn động cơ là:
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+> Đồng thời tiến hành kiểm nghiệm động cơ theo điều kiện quá tải về mômen và mômen khởi động cũng như điều kiện phát nóng.
+
+#### 2.2.3. Chọn công suất động cơ làm việc ngắn hạn lặp lại
+
+Sau 1 thời gian, nhiệt sai động cơ sẽ ổn định biến thiên trong khoảng τ_(min), τ_(max). Tương tự như trường hợp phụ tải ngắn hạn, ta có thể chọn động cơ dài hạn làm việc với phụ tải ngắn hạn lặp lại hoặc chọn động cơ chuyên dùng ngắn hạn lặp lại.
+
+*\* *Chọn công suất động cơ dài hạn làm việc với phụ tải ngắn hạn lặp lại**.
+
+Thường động cơ dài hạn được chọn:
+
+> P_(đm) ≤ P_(lv)
+
+Hệ số quá tải về nhiệt:
+
+> 〔ký hiệu Word〕 = /
+
+Từ đường cong phát nóng, ta có 〔ký hiệu Word〕 = /
+
+Trong đó: 〔ký hiệu Word〕: Hằng số thời gian phát nóng ![Hình từ Word, image166](/images/lessons/md-14-01/media/image166-wmf.png); /
+
+β: Hệ số xét đến điều kiện làm mát bị xấu đi trong thời gian nghỉ t₀. (β = 0,5: Động cơ một chiều, β = 0,25: Động cơ KĐB).
+
+Dựa vào đồ thị phụ tải, xác định P_(lv yêu cầu), t_(lv,) t_(o) từ đó chọn sơ bộ công suất động cơ để có 〔ký hiệu Word〕 và 〔ký hiệu Word〕_(o) rồi tính 〔ký hiệu Word〕^(’) và suy ra 〔ký hiệu Word〕. Dùng phương pháp tính lặp sao cho: /
+
+\* **Chọn công suất động cơ ngắn hạn lặp lại cho phụ tải ngắn hạn lặp lại**.
+
+Động cơ ngắn hạn lặp lại được chế tạo chuyên dùng, độ bền cơ khí tốt, quán tính nhỏ, khả năng quá tải lớn (từ 2,5→3,5), đồng thời chế tạo chuẩn với ε% = 15%; 25%; 40%; 60%.
+
+Động cơ được chọn cần thỏa mãn hai điều kiện:
+
+\+ P_(đm) chọn ≥P_(lv).
+
+\+ ε%_(đm) chọn phù hợp với ε%_(lv).
+
+Trường hợp chưa phù hợp thì hiệu chỉnh lại P_(đm) theo công thức:
+
+> P_(đmchọn) ≥P_(lv)./
+
+**Chú ý**: Trường hợp phụ tải biến đổi thì phải dùng công thức các đại lượng đẳng trị:
+
+P_(đt) = /;/
+
+Sau đó kiểm tra quá tải về mômen, mômen khởi động và phát nóng.
+
+### 3.3. Tính chọn công suất động cơ cho truyền động có điều chỉnh tốc độ.
+
+Để tính chọn công suất động cơ trong trường hợp này, cần phải biết các yêu cầu cơ bản:
+
+\+ Đặc tính phụ tải: P_(yêu cầu (ω)); M_(yêu cầu(ω)); đồ thị phụ tải: P_(c)(t); M_(c)(t); ω(t).
+
+\+ Phạm vi điều chỉnh tốc độ: ω_(max), ω_(min)
+
+\+ Loại động cơ (một chiều hoặc xoay chiều) dự định chọn.
+
+\+ Phương pháp điều chỉnh và BBĐ trong hệ thống truyền động đó cần định hướng trước.
+
+Như vậy, để tính chọn công suất động cơ ta phải biết phụ tải. Trong nhiều trường hợp, phụ tải rất khác nhau. Ta có thể chia thành hai nhóm.
+
+\+ Nhóm 1: ở mọi tốc độ, điều chỉnh M_(c) = const, công suất cản tỉ lệ bậc 1 với tốc độ.
+
+\+ Nhóm 2: ở mọi tốc độ, điều chỉnh công suất không đổi (P_(c) = const), còn M_(c) tỉ lệ nghịch với tốc độ: /
+
+Đối với động cơ điện, các phương pháp điều chỉnh tốc độ theo tải cho phép được chia hai nhóm:
+
+\+ Nhóm 1: Điều chỉnh tốc độ với mômen cho phép của động cơ không biến đổi ở mọi tốc độ, thường gọi là các phương pháp điều chỉnh tốc độ cơ mômen cho phép không đổi, R_(p) tỉ lệ bậc nhất với ω.
+
+Các phương pháp này thường được thực hiện bằng cách thay đổi điện áp hoặc R_(p) mạch phần ứng của động cơ điện một chiều KTĐL, thay đổi R_(p) mạch rôtor hoặc số đôi cực ở ĐCKĐB.
+
+\+ Nhóm 2: Điều chỉnh tốc độ với P_(cp) = const; /, thực hiện bằng cách giảm φ(ĐCMC) hoặc thay đổi số đôi cực (1 số trường hợp ĐCKĐB).
+
+\* **Chọn công suất động cơ cho truyền động điều chỉnh tốc độ có: M_(c) = const**
+
+\* Trường hợp: M_(cp) = const
+
+Động cơ chọn phải có: M_(đm) = M_(c)
+
+> ω_(đm) = ω_(max) (điều chỉnh tốc độ thấp hơn tốc độ cơ bản)
+>
+> P_(đm) = M_(đm).ω_(đm) = M_(c)ω_(max) = P_(cmax).
+
+\* Trường hợp: P_(cp) = const
+
+Động cơ chọn phải có: P_(đm) = P_(cmax) =M_(c)ω_(max)
+
+> ω_(đm) = ω_(min) (điều chỉnh ở n&gt;n_(cb) do P_(cp) = const)
+>
+> M_(đm) =/
+
+Cho thấy: Những truyền động yêu cầu M_(c) = const, nếu chọn động cơ theo phương pháp điều chỉnh tốc độ có: P_(cp) = const (không phù hợp yêu cầu của tải) =&gt; M_(đm) = D.M_(c) =&gt; Tăng kích thước, giá thành động cơ.
+
+\* *Chọn công suất động cơ có P_(c) = const.*
+
+\- P_(cp) = const: Phù hợp với yêu cầu phụ tải.
+
+Yêu cầu: P_(đm) = P_(c)
+
+> M_(đm) = /
+
+Riêng ĐCMCKTĐL: P_(cp) = const (thực nghiệm với n&gt;c_(cb) bằng cách ↓φ)
+
+Yêu cầu chọn: ω_(đm) = ω_(min)
+
+> M_(đm) = /
+
+\* M_(cp) = const (không phù hợp với yêu cầu tải)
+
+Yêu cầu chọn: M_(đm) = M_(cmax)
+
+> Với /
+
+M_(cp) = const =&gt; thực hiện với ω &lt; ω_(cb) thì phải chọn:
+
+ω_(đm) = ω_(max)
+
+P_(đm) = M_(đm). ω_(đm) = P_(c)./
+
+#### 3.4. Kiểm nghiệm công suất động cơ
+
+Để khẳng định chắc chắn việc tính chọn sơ bộ công suất động cơ là chấp nhận được, ta cần phải kiểm nghiệm lại việc tính chọn đó. Yêu cầu kiểm nghiệm:
+
+\- Kiểm nghiệm phát nóng: ΔP ≤ ΔP_(cp)
+
+\- Kiểm nghiệm quá tải về mômen: λ_(M).M_(đm đông cơ) &gt; M_(cmax)
+
+\- Kiểm nghiệm mômen khởi động: M_(kđ đông cơ) ≥ M_(c mở máy)
+
+\* Để kiểm nghiệm công suất động cơ theo điều kiện phát nóng, người ta dùng 3 phương pháp sau:
+
+\- Phương pháp nhiệt sai cực đại
+
+\- Phương pháp tổn thất trung bình: ΔP_(tb)
+
+\- Phương pháp các đại lượng đẳng trị
+
+*\* Phương pháp tổn thất trung bình: ΔP_(tb)*
+
+Phương pháp tổn thất trung bình được xuất phát từ giả thiết. Trong quá trình làm việc với phụ tải biến đổi, điều kiện toả nhiệt không đổi, hằng số thời gian phát nóng θ không đổi, tổn thất công suất trung bình trong một chu kỳ làm việc không đượt vượt quá tổn thất công suất định mức của động cơ. nghĩa là nhiệt độ trong các cuộn dây không được vượt quá nhiệt độ cho phép.
+
+Tổn thất công suất trung bình tính cho một chu kỳ làm việc với phụ tải biến đổi được xét:
+
+> \[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Động cơ chọn phải thoả mãn điều kiện: ΔP_(đm) ≥ ΔP_(tb)
+
+Trong đó: ΔP_(đm) được xác định từ trước: /
+
+Trong thực tế, để xác định ΔP_(tb), ta dựa vào quan hệ P_(cơ)(t) và đường cong η(P_(cơ)):
+
+P_(cơ) : Công suất ra ở đầu trục động cơ
+
+η = f(P_(cơ)): Vẽ được từ lý lịch máy điện và được biểu diễn như hình vẽ.
+
+Tổn hao công suất của động cơ khi phụ tải là P_(i) được xác định.
+
+> /; i = 1, 2, 3
+
+P_(i). η_(i): Công suất trên trục và hiệu suất của động cơ trong thời gian ti, xác định như hình vẽ.
+
+\- Tổn thất công suất trung bình, tính cho chu kỳ có n đoạn là:
+
+> \[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Chú ý: Với quạt gió tự làm mát, ![Hình từ Word, image167](/images/lessons/md-14-01/media/image167-wmf.png)
+
+Trong đó: t_(o) : Là thời gian nghỉ
+
+β: Hệ số, α: hệ số giảm truyền nhiệt khi khởi động và hãm (α = 0,75: ĐCMC; α = 0,5: ĐCXC)
+
+t_(k): Thời gian khởi động và hãm
+
+\* *Kiểm nghiệm điều kiện phát nóng bằng phương pháp dòng điện đẳng trị: I_(đt)*
+
+Ta đã biết: Tổn thất trong động cơ gồm 2 phần: Tổn thất biến đổi và tổn thất không đổi, trong đoạn phụ tải thứ n ta có:
+
+ΔP_(n) = K + V_(n) = K + b.I²_(n)
+
+Từ biểu thức tổn thất trung bình: /
+
+Nếu xem: ΔP_(tb) = K + b.I²_(đt) thì:
+
+ΔP_(tb) = K + b.I²_(đt) = /
+
+Trong đó: K: tổn thất không đổi
+
+V: Tổn thất biến đổi: V = b.I²
+
+B: Hệ số
+
+Xem tổn thất không đổi K khi phụ tải biến đổi là như nhau, ta được:
+
+I_(đt) = /
+
+Điều kiện kiểm nghiệm: I_(đt) ≤ I_(đm động cơ)
+
+Để tính toán giá trị của I_(đt), ta giải tích quá trình quá độ. Giả thiết ta có kết quả tình dòng điện i(t) dạng đường liên tục, dùng phương pháp bậc thang xác định i_(i); t_(i). Trường hợp đường cong dòng điện có dạng tăng trưởng lớn, ta dùng công thức gần đúng:
+
+> \[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Trong đó: I_(đi) và I_(ci) xác định theo hình C.
+
+\* *Phương pháp mômen đẳng trị*:
+
+Kiểm tra theo điều kiện phát nóng gián tiếp, mômem được suy ra từ phương pháp dòng đẳng trị.
+
+Khi mômen tỉ lệ với dòng điện: M = C.I (C: Hệ số tỉ lệ)
+
+Đối với động cơ 1 chiều: Động cơ này được thoả mãn khi φ_(động cơ) không đổi
+
+Đối với động cơ xoay chiều KĐB: M = C_(M).I₂.φ₂.cosϕ₂
+
+Ta cần phải có φ₂ = const và cosϕ₂ = const
+
+Công thức kiểm nghiệm:
+
+M_(đt) = / M_(đm động cơ) ≥ M_(đt)
+
+\**Phương pháp công suất đẳng trị*
+
+Ở truyền động tốc độ ít thay đổi thì P ∼ M -&gt; có thể dùng công suất đẳng trị để kiểm nghiệm phát nóng: P_(đđộng cơ) ≥ P_(đt)
+
+> P_(đt) = /
+
+Thực tế ở giữa đồ thị phụ tải, tốc độ truyền động sẽ có thay đổi lớn, trong quá trình khởi động và hãm. Do đó cần phải tính toán , hiệu chỉnh P(t). (Dùng ở TĐ tốc độ ít thay đổi M ∼ P).
+
+*Bài tập thực hành:*
+
+*Bài 1.*Cho đồ thị phụ tải tĩnh của một máy sản xuất có các tham số sau :
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+\- Hệ thống yêu cầu tốc độ bằng 1800V/phút
+
+\- Động cơ để kéo hệ thống trên có :Pđm = 13KW, nđm = 1000V/phútm = 2,2
+
+\- Hãy kiểm tra tính hợp lý của động cơ trên
+
+*Bài 2.* Cho đồ thị phụ tải sau :
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+\- Có tốc độ yêu cầu nyc = 720V/phút
+
+\- Động cơ kéo máy trên có thông số :Pđm = 11KW, nđm = 720V/phút, Uđm = 220/380V, đc = 60% đấu sao
+
+\- Hãy kiểm tra công suất của động cơ trên
+
+*Bài 3.*Hãy xác định công suất động cơ kéo 1 máy sản xuất có đồ thị phụ tải sau:
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+\- Có tốc độ yêu cầu bằng 1450V/phút.
+
+*Bài4.*Cho đồ thị phụ tải sau :
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+\- Dùng cho động cơ dài hạn có Pđm = 10 KW, nđm = 750V/phút, Uđm = 220/380V kéo phụ tải ở tốc độ định mức.
+
+\- Hãy kiểm tra công suất động cơ trên.
+
+*Bài 5.*Hãy xác định công suất động cơ nâng hàng trong cầu trục có đồ thị phụ tải như sau :
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+\- Tốc độ yêu cầu bằng 720V/phút, bỏ qua tổn hao trong khâu truyền lực.
+
+*Bài 6.*
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Công suất động cơ là 14KW, tc = 60% Kiểm tra công suất động cơ theo đồ thị phụ tải tĩnh đã cho. Nếu giữ công suất động cơ không thay đổi, giảm hệ số đóng điện của động cơ xuống là 45% thì động cơ có đạt yêu cầu không ?
+
+*Bài 7.*
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Tốc độ yêu cầu = 720V/phút. Động cơ kéo máy trên có số liệu như sau : Pđm = 16KW, nđm = 720V/phút, Uđm = 230/380V, đc = 40% đấu sao. Hãy kiểm nghiệm công suất động cơ trên.
+
+*Bài 8.*Cho đồ thị phụ tải như hình vẽ : Tốc độ yêu cầu của hệ thống bằng 720V/phút. Động cơ kéo hệ thống có Pđm = 11KW, Uđm = 380V, m = 1,8, nđm = 720V/phút. Hãy kiểm tra điều kiện quá tải của động cơ.
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+*Hình 1-50. Đồ thị phụ tải của động cơ*
+
+## Ôn tập và báo cáo
+
+- Chỉ ra vai trò của các khối trên sơ đồ truyền động.
+- Trình bày dữ liệu cần thu thập trước khi chọn động cơ.
+
+**Câu hỏi.** Vì sao phải xem đồ thị phụ tải khi chọn động cơ?

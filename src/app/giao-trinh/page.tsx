@@ -14,7 +14,7 @@ export default function Curriculum() {
           <p>Đọc bài học và mở chế độ trình chiếu cho lớp.</p>
         </div>
         <div className="catalog-lessons" aria-label="Bài học">
-          {lessons.map((lesson) => (
+          {lessons.toSorted((first, second) => first.lessonCode.localeCompare(second.lessonCode, 'vi')).map((lesson) => (
             <Link className="catalog-card" href={`/giao-trinh/${lesson.slug}`} key={lesson.slug}>
               <span className="catalog-card-copy">
                 <span className="mono">{lesson.lessonCode} · {lesson.moduleTitle}</span>

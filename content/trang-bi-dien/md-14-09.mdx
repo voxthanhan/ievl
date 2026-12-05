@@ -1,0 +1,231 @@
+---
+title: Mạch hãm động năng động cơ ba pha
+slug: md-14-09
+moduleCode: MĐ 14
+moduleTitle: Trang bị điện
+lessonCode: MĐ 14.09
+section: Bài 9 · Trang bị điện
+summary: Tách nguồn xoay chiều, cấp nguồn một chiều để hãm và kết thúc hãm theo thời gian.
+status: preview
+source:
+  file: docs/14. MĐ 14. Trang bị điện.doc
+  section: "Bài 9 · "
+  localOnly: true
+  tables: 1
+figures:
+  - id: overview
+    src: /images/lessons/md-14-09/overview.svg
+    title: Trình tự hãm động năng
+    label: Minh họa nguyên lý
+    alt: Chạy bằng AC → Tách AC → Hãm bằng DC → Cắt DC. Khóa chéo tách đường chạy và đường hãm. RTh kết thúc hãm.
+    note: Khóa chéo tách đường chạy và đường hãm. RTh kết thúc hãm. Đối chiếu sơ đồ đấu dây gốc trước khi thực hành.
+presentation:
+  - id: muc-tieu
+    title: Mục tiêu bài học
+    points:
+      - Phân tích mạch mở máy và mạch hãm.
+      - Giải thích trình tự cắt AC và cấp DC.
+    section: mục-tiêu
+  - id: nguyen-ly
+    title: Tạo mômen hãm
+    points:
+      - Khi dừng, tách stato khỏi nguồn AC trước.
+      - Nguồn DC cấp cho dây quấn tạo từ trường hãm khi rôto còn quay.
+    section: nội-dung-giáo-trình
+    figure: overview
+  - id: phan-tich
+    title: Phần mạch tạo nguồn hãm
+    points:
+      - Xác định biến thế BT, cầu chỉnh lưu CL và công tắc tơ H.
+      - Đối chiếu đường nguồn hãm với mạch động lực.
+    section: nội-dung-giáo-trình
+  - id: doi-chieu
+    title: Trạng thái điều khiển
+    points:
+      - K mở trước khi H cấp DC cho động cơ.
+      - RTh đếm thời gian và mở tiếp điểm để ngắt H.
+    section: nội-dung-giáo-trình
+  - id: van-dung
+    title: Kiểm tra và quan sát
+    points:
+      - Theo dõi đèn chạy và đèn hãm theo trình tự.
+      - Kiểm tra khóa chéo trước khi vận hành tại xưởng.
+    section: nội-dung-giáo-trình
+  - id: on-tap
+    title: Ôn tập kết thúc hãm
+    points:
+      - Ghi các trạng thái K, H và RTh.
+      - Nêu nguy cơ khi giữ dòng DC quá lâu.
+    section: ôn-tập-và-báo-cáo
+    question:
+      prompt: Vì sao phải cắt nguồn DC khi kết thúc hãm?
+      answer: Khi rôto dừng, mômen hãm mất tác dụng. Duy trì DC tiếp tục làm nóng dây quấn.
+---
+
+## Mục tiêu
+
+- Phân tích mạch mở máy và mạch hãm.
+- Giải thích trình tự cắt AC và cấp DC.
+
+## Nội dung giáo trình
+
+> **Ghi chú bản số hóa.** Bản Word có 4 vị trí hình thiếu ảnh nhúng. Các vị trí này được đánh dấu trong bài đọc.
+
+**Mã bài: MĐ 14.09**
+
+### **Giới thiệu:**
+
+/ Khi động cơ xoay chiều ba pha rotor lồng sóc đang quay, ta đột ngột cắt nguồn điện xoay chiều ba pha vào cuộn dây stator đồng thời đưa đóng điện một chiều vào cuộn dây. Khi đó dòng điện một chiều này sẽ sinh ra từ trường (chiều của nó được xác định bằng quy tắc vặn nút chai).
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Do rotor vẫn quay theo quán tính nên các thanh dẫn của rotor chuyển động cắt ngang đường sức từ của từ trường một chiều. Theo định luật cảm ứng điện từ, trên thanh dẫn rotor sẽ xuất hiện sức điện động cảm ứng E_(ư) (Chiều của sức điện động cảm ứng được xác định bằng quy tắc bàn tay phải). Do các thanh dẫn bị ngắn mạch ở hai đầu nên trong thanh dẫn suất hiện dòng ngắn mạch I_(n). Đồng thời các thanh dẫn đang chuyển động cắt ngang đường sức từ của cuộn dây stator nên nó chịu tác dụng một lực điện từ có trị số F = B.I.l.
+
+Lực điện từ này đặt trên thanh dẫn, có chiều ngược với lực quán tính F_(qt) nên nó tạo thành mô men ngược chiều với mô men của lực quán tính M_(qt). Đó là mô men hãm M_(h.)
+
+Nhờ có M_(h) mà tốc độ động cơ giảm → vận tốc của thanh dẫn giảm → I_(n) giảm nhanh → F_(h) giảm → M_(h) giảm. Khi động cơ dừng hẳn thì M_(h) = 0. Ngay lập tức ta phải cắt dòng điện một chiều để bảo vệ cho các cuộn dây của động cơ khỏi bị quá nhiệt và quá trình hãm kết thúc.
+
+Để thực hiện phương pháp hãm động năng ta phải thực hiện theo trình tự sau:
+
+\- Cắt điện xoay chiều ba pha ra khỏi động cơ.
+
+\- Đưa điện một chiều vào dây quấn Stato động cơ để tạo ra mô men hãm
+
+\- Cắt điện một chiều khi động cơ dừng hẳn, kết thúc quá trình hãm.
+
+### **Mục tiêu:**
+
+\- Phân tích được sơ đồ mạch điện hãm động năng động cơ KĐB 3 pha
+
+\- Lắp đặt, đấu nối và vận hành được mạch điện.
+
+\- Phát huy tính tích cực, chủ động, tư duy, sáng tạo, vệ sinh công nghiệp và đúng thời gian quy định.
+
+### **Nội dung:**
+
+### 1. Sơ đồ nguyên lý của mạch điện
+
+\+ Khảo sát sơ đồ nguyên lý mạch điện (Hình 9.1)
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 9.1: Sơ đồ nguyên lý mạch mở máy
+
+và hãm động năng đkb 3 pha rô to lồng sóc
+
+### 2. Nguyên lý làm việc của mạch điện
+
+\+ Nguyên lý làm việc mạch điện:
+
+- Đóng cầu dao CD cấp nguồn cho mạch.
+
+- Ấn nút mở máy M(3,5), quá trình mở máy bắt đầu.
+
+- Khi dừng máy ấn nút D(1,3), do được liên động cơ khí nên tiếp điểm D(1,9) đóng lại cấp nguồn cho cuộn dây H(13,4). Các tiếp điểm H ở mạch động lực đóng lại, nguồn DC được đưa vào 2 pha dây quấn động cơ, quá trình hãm động năng xãy ra. Khi đó RTh(9,4) cũng được cấp nguồn và bắt đầu tính thời gian duy trì.
+
+- Hết khoảng thời gian duy trì, tiếp điểm RTh(9,11) mở ra cắt điện cuộn dây H(13,4), kết thúc quá trình hãm động năng.
+
+Trường hợp không có sẵn nguồn DC thì lấy qua máy biến áp và cầu chỉnh lưu như hình 9.2.
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 9.2: Mạch tạo nguồn ĐC để hãm động năng
+
+\+ Vẽ sơ đồ đi dây (hình 9.3)
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 9.3: Sơ đồ đấu dây mạch mở máy và hãm động năng đkb 3 pha rô to lồng sóc
+
+### 3. Lắp đặt và vận hành mạch điện
+
+\+ Lựa chọn và gá lắp thiết bị
+
+<table> <colgroup> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>Stt</td> <td>Kí hiệu</td> <td>SL</td> <td>Chức năng</td> </tr> <tr> <td>1</td> <td>CD</td> <td>1</td> <td>Cầu dao nguồn đóng cắt không tải toàn bộ mạch.</td> </tr> <tr> <td>2</td> <td>1CC</td> <td>3</td> <td>Cầu chì bảo vệ ngắn mạch ở mạch động lực</td> </tr> <tr> <td>3</td> <td>2CC</td> <td>2</td> <td>Cầu chì bảo vệ ngắn mạch ở mạch điều khiển.</td> </tr> <tr> <td>4</td> <td>M; D</td> <td>2</td> <td>Nút ấn thường mở, thường đóng điều khiển mở máy và hãm dừng động cơ.</td> </tr> <tr> <td>5</td> <td>RN</td> <td>1</td> <td>Rơ le nhiệt bảo vệ quá tải cho động cơ (ĐKB).</td> </tr> <tr> <td>6</td> <td>K</td> <td>1</td> <td>Công tắc tơ mở máy trực tiếp động.</td> </tr> <tr> <td>7</td> <td>H</td> <td>1</td> <td>Công tắc tơ hãm động năng.</td> </tr> <tr> <td>8</td> <td>RTh</td> <td>1</td> <td>Rơ le thời gian; định thời gian hãm động năng.</td> </tr> <tr> <td>9</td> <td>BT</td> <td>1</td> <td>Biến thế 1 pha cung cấp điện áp hãm phù hợp.</td> </tr> <tr> <td>10</td> <td>CL</td> <td>1</td> <td>Cầu chỉnh lưu tạo nguồn DC để hãm động năng.</td> </tr> <tr> <td>11</td> <td>1Đ; 2Đ; 3Đ</td> <td>3</td> <td>Đèn tín hiệu trạng thái khởi động, hãm động năng và quá tải của động cơ.</td> </tr> </tbody> </table>
+
+\- Chọn đúng chủng loại, số lượng các thiết bị và khí cụ điện cần thiết. Đặc biệt là chọn đúng điện áp DC để hãm động năng.
+
+\- Định vị các thiết bị lên bảng (giá) thực hành hoặc tủ điện.
+
+\+ Bước 4: Lắp mạch điều khiển và động lực
+
+\* Lắp mạch điều khiển theo sơ đồ:
+
+\- Đọc, phân tích sơ đồ nguyên lý và sơ đồ nối dây.
+
+\- Liên kết bộ nút ấn, đánh số các đầu dây ra (có 4 đầu dây ra từ bộ nút ấn).
+
+\- Đấu đường dây vào cuộn hút công tắc tơ K, đấu tiếp điểm duy trì, khóa chéo.
+
+\- Đấu mạch RTh: chú ý kỹ các cực đấu dây ở đế RTh (cực cấp nguồn, điểm chung của các tiếp điểm...).
+
+\- Đấu đường dây vào cuộn hút công tắc tơ H (chú ý liên kết đúng cặp tiếp điểm của RTh; 8 - 6 và 8 - 5).
+
+\- Đấu mạch đèn tín hiệu 1Đ, 2Đ, 3Đ.
+
+\* Lắp mạch động lực theo sơ đồ:
+
+\- Đọc, phân tích sơ đồ nguyên lý và sơ đồ nối dây.
+
+\- Đấu dây theo sơ đồ.
+
+\- Lắp các tiếp điểm động lực của công tắc tơ H. Cần chú ý cực tính nguồn DC của cầu chỉnh lưu, cũng như ngỏ cấp nguồn AC vào. Tùy bộ chỉnh lưu sử dụng mà liên kết phù hợp (hình 2.42 là một dạng của diode cầu). Nguồn DC phải đưa vào sau tiếp điểm K, không cần lưu ý cực tính.
+
+\+ Kiểm tra
+
+- Mạch điều khiển: Dùng Ohm kế chấm vào điểm số 1 và số 6 trên sơ đồ hình 2.42.
+
+&nbsp;
+
+- Ấn nút M(3,5) để kiểm tra thông mạch, ngắn mạch cuộn dây K (nhận xét tương tự các phần trước).
+
+- Ấn nút D(1,3) để kiểm tra thông mạch, ngắn mạch cuộn dây H.
+
+&nbsp;
+
+- Kiểm tra mạch động lực:
+
+&nbsp;
+
+- Đối với mạch động lực cần lưu ý vị trí đưa nguồn DC vào mạch, phải kiểm tra cẩn thận nhằm tránh trường hợp nguồn AC và DC xung đột tại một điểm. Có thể kết hợp đo kiểm tra và quan sát bằng mắt.
+
+- Điện áp DC dùng hãm động năng khoảng 1/3 điện áp pha định mức của động cơ.
+
+\+ Vận hành mạch
+
+\- Cô lập mạch động lực (hở dây nối mạch động lực phía sau rơ le nhiệt).
+
+\- Chưa gắn RTh vào mạch.
+
+\- Cấp nguồn và vận hành mạch điều khiển:
+
+Ấn nút M(3,5) cuộn K hút, đèn 1Đ sáng;
+
+Ấn nút D(1,3); Dùng dây dẫn chấm nối tắt tiếp điểm RTh(9,11) (chấm vào 2 điểm 8 - 5 trên đế RTh) thì cuộn H hút, 1Đ tắt đi và 2Đ sáng. Hở mạch dây nối tắt, cuộn H mất điện, đèn 2Đ tắt.
+
+\- Cắt nguồn, liên kết lại dây nối mạch động lực, gắn RTh vào đế.
+
+\- Chỉnh thời gian đặt của RTh khoảng 5s. Sau đó cấp nguồn cho mạch, ấn nút M(3,5) để khởi động; ấn D(1,3) để hãm dừng. Quan sát trạng thái khởi động, trạng thái hãm dừng và giải thích?
+
+\- Thay đổi giá trị điện áp ra từ BT, thực hiện lại thao tác trên. Quan sát trạng thái khởi động, trạng thái hãm dừng và giải thích?
+
+\+ Mô phỏng sự cố
+
+Cắt nguồn cung cấp.
+
+\- Sự cố 1: Dời điểm nối dây trên đế RTh ở cực số 5 sang điểm số 6 và ngược lại. Sau đó cho mạch vận hành. Quan sát động cơ, ghi nhận hiện tượng, giải thích.
+
+\- Sự cố 2: Hạ giá trị thấp nhất của BT, cho mạch vận hành và quan sát hiện tượng, giải thích.
+
+\+ Bước 8: Viết báo cáo về quá trình thực hành
+
+\- Lược thuật lại quá trình lắp ráp, các sai lỗi mắc phải (nếu có).
+
+\- Giải thích các hiện tượng khi vận hành mạch, các nguyên nhân gây hư hỏng khi mô phỏng.
+
+## Ôn tập và báo cáo
+
+- Ghi các trạng thái K, H và RTh.
+- Nêu nguy cơ khi giữ dòng DC quá lâu.
+
+**Câu hỏi.** Vì sao phải cắt nguồn DC khi kết thúc hãm?

@@ -4,13 +4,14 @@ slug: md-14-03-mot-vi-tri
 moduleCode: MĐ 14
 moduleTitle: Trang bị điện
 lessonCode: MĐ 14.03
-section: Mục 1 · Mạch điều khiển một vị trí
-summary: Đọc sơ đồ, giải thích mạch tự giữ và kiểm tra mạch điều khiển bằng ôm kế.
+section: Bài 3 · Mạch điều khiển một vị trí và nhiều vị trí
+summary: Đọc sơ đồ, giải thích tự giữ, kiểm tra mạch và điều khiển động cơ từ một hoặc nhiều vị trí.
 status: preview
 source:
-  file: docs/working/md-14-03-mot-vi-tri.docx
-  originalFile: docs/14. MĐ 14. Trang bị điện.doc
-  section: Bài 3, mục 1. Tham khảo MĐ 12.02, mục 6.1 cho thao tác VOM.
+  file: docs/14. MĐ 14. Trang bị điện.doc
+  section: Bài 3 · MẠCH ĐIỀU KHIỂN ĐỘNG CƠ ĐIỆN KHÔNG ĐỒNG BỘ 3 PHA KHÔNG ĐẢO CHIỀU QUAY
+  localOnly: true
+  tables: 2
 figures:
   - id: nguyen-ly
     src: /images/lessons/md-14-03-mot-vi-tri/nguyen-ly.svg
@@ -71,6 +72,13 @@ presentation:
       - Khi RN tác động, tiếp điểm bảo vệ mở và cuộn K nhả.
       - Theo trình tự trong giáo trình, đèn 1Đ tắt và đèn 2Đ sáng.
       - Cấp điện lại sau khi mất nguồn thì cần thao tác mở máy lần nữa.
+  - id: nhieu-vi-tri
+    section: điều-khiển-nhiều-vị-trí
+    title: Mở và dừng từ nhiều vị trí
+    points:
+      - M₁ hoặc M₂ cấp điện cho cuộn K.
+      - K₁ cấp động lực, K₂ duy trì điện cho K.
+      - D₁ hoặc D₂ đều ngắt cuộn K và dừng động cơ.
   - id: on-tap
     section: ôn-tập-và-báo-cáo
     title: Giải thích từ hiện tượng quan sát
@@ -138,6 +146,12 @@ Giáo trình yêu cầu chọn khí cụ phù hợp với thông số động c�
 | Hở nhánh tự giữ `K` | Cuộn hút chỉ có điện khi giữ `M`. |
 | Hở một pha mạch động lực | Đối chiếu thông mạch từng pha khi đã cô lập nguồn. Ghi hiện tượng quan sát trong điều kiện thí nghiệm do giảng viên thiết lập. |
 
+## Điều khiển nhiều vị trí
+
+Trong mục 2 của giáo trình, **F** là aptomat nguồn. Nút **M₁** hoặc **M₂** mở máy. Khi cuộn **K** hút, **K₁** cấp điện động lực và **K₂** duy trì điện cho cuộn hút.
+
+Có thể dừng máy bằng **D₁** hoặc **D₂**, kể cả khi đã mở máy ở vị trí kia. Khi **RN** tác động, cuộn **K** mất điện và **K₁** nhả.
+
 ## Ôn tập và báo cáo
 
 1. Dùng sơ đồ giải thích đường cấp cho cuộn `K` trước và sau khi buông `M`.
@@ -145,3 +159,182 @@ Giáo trình yêu cầu chọn khí cụ phù hợp với thông số động c�
 3. Ghi cho mỗi lần kiểm tra: hai điểm đo, thang đo, kết quả có đơn vị, trạng thái nút ấn và nhận xét.
 
 **Ghi chú biên tập.** Tệp Word nguồn có các chú thích Hình 3.1–3.3. Các sơ đồ trên trang này được dựng từ phần thuyết minh và cần được giảng viên đối chiếu với bản hình gốc hoặc sơ đồ thực hành của lớp trước khi duyệt bài.
+
+
+## Nội dung giáo trình
+
+> **Ghi chú bản số hóa.** Bản Word có 5 vị trí hình thiếu ảnh nhúng. Các vị trí này được đánh dấu trong bài đọc.
+
+**Mã bài: MĐ 14.03**
+
+### **Mục tiêu**
+
+\- Phân tích được sơ đồ mạch điện điều khiển động cơ 3 pha quay theo một chiều.
+
+\- Lắp đặt, đấu nối và vận hành được mạch điện điều khiển động cơ 3 pha quay theo một chiều.
+
+\- Phát huy tính tích cực, chủ động, tư duy, sáng tạo, vệ sinh công nghiệp và đúng thời gian quy định.
+
+### **Nội dung**
+
+### **1. Mạch điều khiển 1 vị trí**
+
+#### **1.1. Sơ đồ nguyên lý của mạch điện**
+
+\+ Khảo sát sơ đồ nguyên lý mạch điện (Hình 3.1)
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 3.1. Sơ đồ mạch khởi động trực tiếp đkb 3 pha rô to lồng sóc quay 1 chiều
+
+### 1.2. Nguyên lý làm việc của mạch điện
+
+\+ Nguyên lý hoạt động:
+
+- Đóng cầu dao CD cấp nguồn cho mạch động lực và mạch điều khiển.
+
+- Ấn nút mở máy M(3,5), cuộn dây của công tắc tơ K(5,7) có điện nên các tiếp điểm K ở mạch động lực đóng lại, ĐKB được nối nguồn và bắt đầu hoạt động. Khi đó tiếp điểm K(3,5) cũng đóng lại để duy trì nguồn cung cấp cho cuộn dây K (dòng điện đi theo đường 1- D –3 - K – 5 - 7 – 4- RN – 4 - 6).
+
+- Dừng máy thì ấn nút D (1,3).
+
+\+ Bảo vệ:
+
+- Ngắn mạch: Cầu chì CC.
+
+- Quá tải: Rơ-le nhiệt RN: Khi ĐKB bị quá tải, dòng điện tăng lên, phần tử đốt nóng tác động làm mở tiếp điểm RN (2,4) nên cuộn dây K (5,7) mất điện, các tiếp điểm K động lực mở ra, động cơ dừng.
+
+- Sụt áp: Trường hợp điện áp mạch động lực và mạch điều khiển bằng nhau (hoặc quan hệ với nhau theo một tỉ lệ nào đó) thì mạch điện sẽ bảo vệ được sụt áp. Do khi điện áp cấp cho mạch điều khiển sụt giảm thì cuộn dây K (5,7) không làm việc.
+
+- Chống tự động mở máy lại: Khi động cơ đang làm việc, nếu vì lý do nào đó bị mất nguồn cung cấp, động cơ ngưng hoạt động. Nếu sau đó nguồn điện bình thường trở lại thì động cơ cũng không tự động làm việc nếu ta chưa thao tác nút ấn M(3,5). Vì trước đó cuộn hút K(5,7) đã mất nguồn làm cho tiếp điểm duy trì K(3,5) đã mở ra nên mạch điều khiển vẫn còn ở trạng thái hở mạch.
+
+\+ Vẽ sơ đồ đi dây thiết bị
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 3.2. Sơ đồ đi dây mạch điều khiển đkb quay 1 chiều
+
+### 1.3. Lắp đặt và vận hành mạch điện
+
+\+ Lựa chọn và gá lắp thiết bị
+
+<table> <colgroup> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>Stt</td> <td>Kí hiệu</td> <td>SL</td> <td>Chức năng</td> </tr> <tr> <td>1</td> <td>CD</td> <td>1</td> <td>Cầu dao nguồn: đóng cắt không tải toàn bộ mạch.</td> </tr> <tr> <td>2</td> <td>1CC</td> <td>3</td> <td>Cầu chì, bảo vệ ngắn mạch ở mạch động lực.</td> </tr> <tr> <td>3</td> <td>RN</td> <td>1</td> <td>Rơ le nhiệt, bảo vệ quá tải cho động cơ (ĐKB).</td> </tr> <tr> <td>4</td> <td>K</td> <td>1</td> <td>Công tắc tơ, điều khiển động cơ làm việc.</td> </tr> <tr> <td>5</td> <td>2CC</td> <td>2</td> <td>Cầu chì, bảo vệ ngắn mạch ở mạch điều khiển.</td> </tr> <tr> <td>6</td> <td>M; D</td> <td>1</td> <td>Nút ấn thường mở; thường đóng điều khiển mở máy và dừng động cơ.</td> </tr> <tr> <td>7</td> <td>1Đ; 2Đ</td> <td>1</td> <td>Đèn tín hiệu trạng thái làm việc và quá tải của động cơ.</td> </tr> </tbody> </table>
+
+- Chọn đúng chủng loại, số lượng các thiết bị, khí cụ điện cần thiết dựa vào công suất của động cơ ĐKB.
+
+- Định vị các thiết bị lên bảng (giá) hoặc tủ điện thực hành.
+
+Lắp mạch điều khiển
+
+- Đọc, phân tích sơ đồ nguyên lý và sơ đồ nối dây mạch điều khiển.
+
+- Đấu lần lượt các dây theo thứ tự
+
+- Kiểm tra mạch điều khiển: Sơ đồ kiểm tra như hình 2.13, nếu khi ấn nút M(3,5); quan sát kim của Ohm kế và kết luận:
+
+> Ohm kế chỉ một giá trị nào đó: Mạch lắp ráp đúng;
+>
+> Ohm kế chỉ 0Ω: Cuộn K bị ngắn mạch;
+>
+> Ohm kế không quay: Hở mạch điều khiển.
+
+\+ Kiểm tra mạch
+
+> \[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 3.3. Sơ đồ kiểm tra mạch điều khiển
+
+\+ Lắp ráp mạch động lực
+
+- Đọc, phân tích sơ đồ nguyên lý và sơ đồ nối dây mạch động lực.
+
+- Đấu lần lượt các dây theo sơ đồ (Nên từ trên xuống dưới, từ trái qua phải).
+
+- Kiểm tra mạch động lực: dùng đồng hồ Ohm kế đo thông mạch từng pha A, B, C và quan sát kim của đồng hồ bằng mắt (Khi chưa nối động cơ), lưu ý trường hợp mất 1 pha.
+
+\+ Vận hành mạch điện
+
+- Cô lập mạch động lực (hở dây nối mạch động lực phía sau rơ le nhiệt).
+
+- Cấp nguồn và vận hành mạch điều khiển:
+
+- Ấn nút M(3,5) cuộn K hút, đèn 1Đ sáng; buông tay ấn nút mạch vẫn hoạt động.
+
+- Ấn nút D(1,3) cuộn K nhã, đèn 1Đ tắt;
+
+- Ấn nút M(3,5); khi mạch đang vận hành tác động vào nút test ở RN, cuộn K mất điện, đèn 1Đ tắt và đèn 2Đ sáng lên.
+
+- Cắt nguồn, liên kết lại dây nối mạch động lực. Sau đó cấp nguồn cho mạch và thực hiện lại các thao tác ở trên. Quan sát chiều quay, tốc độ, trạng thái khởi động của động cơ.
+
+- Cắt nguồn, hoán vị thứ tự 2 pha nguồn vào cầu dao 1CD và vận hành lại. Quan sát chiều quay, tốc độ, trạng thái khởi động của động cơ.
+
+- Ghi nhận sự khác nhau giữa 2 trường hợp trên. Giải thích nguyên nhân?
+
+Mô phỏng một số sự cố cơ bản:
+
+- Cấp nguồn và cho mạch hoạt động như trên.
+
+- Sự cố 1: Mạch đang vận hành tác động vào nút test ở RN. Quan sát động cơ, ghi nhận hiện tượng, giải thích.
+
+- Sự cố 2: Cắt nguồn, hở mạch tiếp điểm K tại điểm số 3. Sau đó cấp lại nguồn, vận hành và quan sát hiện tượng, giải thích.
+
+- Sự cố 3: Phục hồi lại sự cố trên, hở 1 pha mạch động lực. Cho mạch vận hành quan sát hiện tượng, giải thích.
+
+Viết báo cáo về quá trình thực hành
+
+- Lược thuật lại quá trình lắp ráp, các sai lỗi mắc phải (nếu có).
+
+- Giải thích các hiện tượng khi vận hành mạch, các nguyên nhân gây hư hỏng khi mô phỏng...
+
+### **2. Mạch điều khiển nhiều vị trí**
+
+#### **2.1. Sơ đồ nguyên lý của mạch điện**
+
+\+ Khảo sát sơ đồ nguyên lý mạch điện (Hình 3.4)
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+### 2.2. Nguyên lý làm việc của mạch điện
+
+\+ Nguyên lý hoạt động:
+
+- Mở máy vị trí một: Đóng Aptomat nguồn F; Ấn nút M₁ cuộn hút contacto K có điện, đóng điện cho động cơ hoạt động qua các tiếp điểm K₁ trên mạch động lực và duy trì hoạt động của mạch qua tiếp điểm K₂.
+
+- Dừng máy vị trí một: Ấn nút D₁ cuộn hút contacto K mất điện nhả tiếp điểm K₁ loại động cơ ra khỏi lưới điện, mạch điều khiển ngừng làm việc do K₂ nhả ra; Cắt aptomat nguồn F.
+
+- Mở máy vị trí hai: Đóng Aptomat nguồn F; Ấn nút M₂ cuộn hút contacto K có điện, đóng điện cho động cơ hoạt động qua các tiếp điểm K₁ trên mạch động lực và duy trì hoạt động của mạch qua tiếp điểm K₂.
+
+- Dừng máy vị tri hai: Ấn nút D₂, cuộn hút contacto K mất điện nhả tiếp điểm K₁ loại động cơ ra khỏi lưới điện, mạch điều khiển ngừng làm việc do K₂ nhả ra; Cắt aptomat nguồn F.
+
+Chú ý: Mở máy vị trí hai, có thể dừng máy ở vị trí một hoặc hai và ngược lại.
+
+\+ Bảo vệ:
+
+Khi động cơ sự cố (quá tải, mất pha... ) làm cho dòng điện qua các phần tử đốt nóng của rơle nhiệt tăng cao, đốt nóng phần tử nhiệt tác động làm mở tiếp điểm thường kín RN trong mạch điều khiển làm mạch điều khiển mất điện contacto K nhả các tiếp điểm thường mở K₁ trong mạch động lực loại động cơ ra khỏi lưới điện, động cơ được bảo vệ an toàn
+
+\+ Vẽ sơ đồ đi dây thiết bị
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+### 2.3. Lắp đặt và vận hành mạch điện
+
+\+ Lựa chọn và gá lắp thiết bị
+
+<table> <colgroup> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>STT</td> <td>Thiết bị dụng cụ</td> <td>Số lượng</td> <td>Ghi chú</td> </tr> <tr> <td>1</td> <td>Áptomat 16A</td> <td>1</td> <td></td> </tr> <tr> <td>2</td> <td>Contacto 16A</td> <td>1</td> <td></td> </tr> <tr> <td>3</td> <td>Bộ nút ấn hai phím</td> <td>2</td> <td></td> </tr> <tr> <td>4</td> <td>Role nhiệt 10A</td> <td>1</td> <td></td> </tr> <tr> <td>5</td> <td>Động cơ không đồng bộ ba pha</td> <td>1</td> <td></td> </tr> <tr> <td>6</td> <td>Dây nối</td> <td>1bộ</td> <td></td> </tr> <tr> <td>7</td> <td>Đồng hồ vạn năng</td> <td>1</td> <td></td> </tr> <tr> <td>8</td> <td>Bộ dụng cụ (Tuốc lơ vít + kéo + kìm…)</td> <td>1bộ</td> <td></td> </tr> </tbody> </table>
+
+\+ Đấu nối mạch điện như sơ đồ.
+
+- Đấu mạch động lực theo thứ tự sau: Đấu động cơ M - phần tử nhiệt RN - tiếp điểm chính K₁ - chờ vào aptomat F.
+
+- Đấu mạch điều khiển theo thứ tự sau: Một đầu của nút ấn thường đóng D₁ - nút ấn thường đóng D₂ - nút ấn thường mở M₁ - cuộn dây contacto K - tiếp điểm của rơle nhiệt RN - chờ nguồn; nút ấn thường mở M₂ đấu song song với M₁; tiếp điểm K₂ đấu song song với 2 nút ấn thường mở M₁và M_(2.)
+
+\+ Kiểm tra không điện từng phần.
+
+- Mạch động lực: Ấn phần ứng contacto, đo lần lượt các cặp pha bằng đồng hồ vạn năng đặt ở thang đo x1, đồng hồ chỉ giá trị tương đương giá trị điện trở đo được trên đầu cực động cơ. Nếu sai khác kiểm tra lại mạch.
+
+- Mạch điều khiển: Đồng hồ vạn năng đặt ở thang đo x1. Đặt hai đầu que đo vào hai đầu mạch điều khiển, mạch nối đúng nếu đồng hồ chỉ “∞” khi chưa ấn một trong hai nút thường mở M₁, M_(2­) và chỉ giá trị tương đương điện trở của cuộn dây contacto khi ấn một trong hai nút thường mở M₁, M₂ (hoặc ấn phần ứng contacto để tiếp điểm thường mở K₂ đóng). Nếu sai khác kiểm tra lại mạch.
+
+\+ Hoạt động thử.
+
+- Nối dây chờ của mạch điều khiển và mạch động lực vào sau aptomat F;
+
+\- Đóng aptomat F; Ấn một trong hai nút ấn thường mở PB₁₁, PB₂₁ quan sát động cơ M hoạt động; Ấn một trong hai nút thường kín D₁, D₂ để dừng động cơ M; Cắt aptomat F

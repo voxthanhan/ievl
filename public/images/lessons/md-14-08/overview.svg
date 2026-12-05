@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240">
+<title>Chuyển từ Y sang Δ</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#086858"/></marker></defs>
+<rect width="680" height="240" fill="#f7fbf5"/>
+<g fill="none" stroke="#086858" stroke-width="3" marker-end="url(#arrow)"><path d="M320 57 H354"/>
+<path d="M508 91 V115"/></g>
+<style>text { fill: #173c37; stroke: none; font: 600 20px system-ui, sans-serif; text-anchor: middle; }</style>
+<g fill="#e3f3eb" stroke="#387a69" stroke-width="1.5"><rect x="24" y="23" width="296" height="68" rx="10"/><text><tspan x="172" y="65">Khởi động Y</tspan></text>
+<rect x="360" y="23" width="296" height="68" rx="10"/><text><tspan x="508" y="65">Nhả contactor Y</tspan></text>
+<rect x="360" y="122" width="296" height="68" rx="10"/><text><tspan x="508" y="164">Làm việc Δ</tspan></text></g>
+</svg>

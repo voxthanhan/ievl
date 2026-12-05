@@ -1,0 +1,293 @@
+---
+title: Mạch điều khiển động cơ ba pha đảo chiều quay
+slug: md-14-04
+moduleCode: MĐ 14
+moduleTitle: Trang bị điện
+lessonCode: MĐ 14.04
+section: Bài 4 · Trang bị điện
+summary: Điều khiển thuận, nghịch và phân biệt hai cách đổi chiều bằng khóa chéo.
+status: preview
+source:
+  file: docs/14. MĐ 14. Trang bị điện.doc
+  section: "Bài 4 · "
+  localOnly: true
+  tables: 2
+figures:
+  - id: overview
+    src: /images/lessons/md-14-04/overview.svg
+    title: Trình tự đổi chiều có nút dừng
+    label: Minh họa nguyên lý
+    alt: Quay thuận → Dừng và nhả T → Quay nghịch. Chỉ minh họa thứ tự trạng thái của phương án phải dừng trước khi đổi chiều.
+    note: Chỉ minh họa thứ tự trạng thái của phương án phải dừng trước khi đổi chiều. Đối chiếu sơ đồ đấu dây gốc trước khi thực hành.
+presentation:
+  - id: muc-tieu
+    title: Mục tiêu bài học
+    points:
+      - Giải thích đổi chiều bằng cách đổi thứ tự hai pha.
+      - Phân tích hai phương án điều khiển trong giáo trình.
+    section: mục-tiêu
+  - id: nguyen-ly
+    title: Thuận, nghịch và thứ tự pha
+    points:
+      - Nhận biết hai công tắc tơ T và N.
+      - Đối chiếu thứ tự pha khi chọn chạy thuận và chạy nghịch.
+    section: nội-dung-giáo-trình
+  - id: phan-tich
+    title: Phương án phải dừng trước
+    points:
+      - Cho mạch chạy thuận, dừng rồi mới chọn chạy nghịch.
+      - Quan sát tiếp điểm tự giữ và trạng thái cuộn hút.
+    section: nội-dung-giáo-trình
+    figure: overview
+  - id: doi-chieu
+    title: Phương án dùng nút ấn kép
+    points:
+      - Đọc liên động của bộ nút ấn và khóa chéo điện.
+      - Đối chiếu trình tự theo thuyết minh của phương án.
+    section: nội-dung-giáo-trình
+  - id: van-dung
+    title: Bảo vệ và kiểm tra
+    points:
+      - Phân biệt bảo vệ ngắn mạch bằng CC và bảo vệ quá tải bằng RN.
+      - Kiểm tra từng phần theo sơ đồ đã được giảng viên xác nhận.
+    section: nội-dung-giáo-trình
+  - id: on-tap
+    title: Ôn tập khóa chéo
+    points:
+      - Ghi lại trạng thái T, N và đèn tín hiệu khi thay đổi chiều.
+      - Giải thích vai trò tiếp điểm thường đóng của công tắc tơ đối diện.
+    section: ôn-tập-và-báo-cáo
+    question:
+      prompt: Nếu khóa chéo mất tác dụng, điều kiện nào cần phát hiện?
+      answer: T và N có thể đồng thời nhận lệnh hút. Phải đối chiếu khóa chéo trong bài tập khi phần động lực đã cô lập.
+---
+
+## Mục tiêu
+
+- Giải thích đổi chiều bằng cách đổi thứ tự hai pha.
+- Phân tích hai phương án điều khiển trong giáo trình.
+
+## Nội dung giáo trình
+
+> **Ghi chú bản số hóa.** Tên mục và chú thích hình trong bản Word dùng “trực tiếp” và “gián tiếp” chưa thống nhất. Khi giảng, định danh theo thao tác: phương án phải dừng trước và phương án dùng nút ấn kép. Bản Word có 3 vị trí hình thiếu ảnh nhúng. Các vị trí này được đánh dấu trong bài đọc.
+
+**Mã bài: MĐ 14.04**
+
+### **Giới thiệu:**
+
+Trong tiến trình làm việc của một số máy công nghiệp, sẽ có thời điểm cần phải đảo chiều quay của động cơ để chuyển sang chế độ làm việc khác. Ví dụ như: Quá trình cắt ren trên máy tiện; Quá trình nâng hạ của cầu thang máy; Quá trình hoạt động của băng tải...
+
+Thay đổi chiều quay của động cơ xoay chiều ba pha, về nguyên tắc ta phải đổi chiều của từ trường quay stato bằng cách đổi thứ tự hai trong ba pha vào động cơ. Chúng ta có thể đổi thứ tự pha vào động cơ bằng cầu dao hai ngả. Tuy sử dụng phương pháp điều khiển này có giảm được giá thành, dễ lắp đặt nhưng rất bất tiện trong quá trình vận hành; Mặt khác quá trình đóng nhả tiếp điểm không dứt khoát dễ phát sinh ra hồ quang.
+
+Để khác phục nhược điểm trên ta sử dụng bộ khởi động từ kép (KĐTK) kèm theo bộ nút ấn. Tuỳ theo yêu cầu công việc mà ta chọn cách điều khiển phù hợp. Trong bài ta nghiên cứu mạch đảo chiều quay động cơ ba pha bằng KĐTK với phương thức điều khiển: Trước khi đảo chiều quay phải ấn nút “dừng”. Mạch này mô phỏng hoạt động của một băng tải, khi hàng tới đích thì băng tải phải dừng một thời gian để bốc hàng sau đó mới quay trở lại cho chu trình tiếp theo, do vậy khi cần đảo chiều quay phải cho động cơ dừng hẳn, mới thực hiện khởi động động cơ theo chiều ngược lại, phương thức đảo chiều này gọi là **đảo chiều gián tiếp**. Sơ đồ nguyên lý được thể hiện trên hình vẽ.
+
+### **Mục tiêu:**
+
+\- Phân tích được sơ đồ mạch điều khiển động cơ KĐB 3 pha đảo chiều quay.
+
+\- Lắp đặt, đấu nối và vận hành được mạch điện.
+
+\- Phát huy tính tích cực, chủ động, tư duy, sáng tạo, vệ sinh công nghiệp và đúng thời gian quy định.
+
+### **Nội dung:**
+
+### 1. Mạch đảo chiều quay trực tiếp
+
+### 1.1. Sơ đồ nguyên lý của mạch điện
+
+\+ Khảo sát sơ đồ nguyên lý mạch điện (hình 4.1)
+
+//
+
+
+
+
+
+
+
+### 1.2. Nguyên lý làm việc của mạch điện
+
+\+ Nguyên lý hoạt động:
+
+- Đóng cầu dao CD và cấp nguồn cho mạch điều khiển: Mạch chuẩn bị làm việc.
+
+- Ấn nút M_(T)(3,5), cuộn dây T(7,4) có điện nên các tiếp điểm T ở mạch động lực đóng lại, động cơ quay theo chiều thuận. Khi đó tiếp điểm T(3,5) cũng đóng lại để tự duy trì, đồng thời tiếp điểm T(9,11) mở ra để cắt điện cuộn dây N(11,4).
+
+- Quá trình xảy ra tương tự khi ấn nút M_(N) (3,9). Cuộn dây N(11,4) được cấp nguồn, thứ tự pha đưa vào động cơ được hoán đổi nên động cơ sẽ quay ngược chiều với ban đầu. Lúc đó tiếp điểm N(5,7) cũng mở ra và cuộn dây T (7,4) được cô lập.
+
+- Dừng máy thì ấn nút D(1,3). Chú ý là phải dừng máy trước khi đảo chiều quay.
+
+\+ Bảo vệ:
+
+- Ngắn mạch: Cầu chì CC.
+
+- Quá tải: Rơ-le nhiệt RN.
+
+- Liên động:
+
+- Duy trì: T(3,5); N(3,9).
+
+- Khóa chéo T(9,11), N(5,7 ) có tác dụng đảm bảo an toàn cho mạch; tại một thời điểm chỉ có một công tắc tơ làm việc, tránh trường hợp ngắn mạch động lực (nếu 2 công tắc tơ cùng hút đồng thời).
+
+\+ Vẽ sơ đồ đi dây
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 4.2: Sơ đồ đi dây mạch đảo chiều gián tiếp đkb 3 pha
+
+### 1.3. Lắp đặt và vận hành mạch điện
+
+\+ Lựa chọn và gá lắp thiết bị
+
+<table> <colgroup> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>Stt</td> <td>Kí hiệu</td> <td>SL</td> <td>Chức năng</td> </tr> <tr> <td>1</td> <td>CD</td> <td>1</td> <td>Cầu dao nguồn: đóng cắt không tải toàn bộ mạch.</td> </tr> <tr> <td>2</td> <td>1CC</td> <td>3</td> <td>Cầu chì bảo vệ ngắn mạch ở mạch động lực.</td> </tr> <tr> <td>3</td> <td>2CC</td> <td>2</td> <td>Cầu chì bảo vệ ngắn mạch ở mạch điều khiển.</td> </tr> <tr> <td>4</td> <td>RN</td> <td>1</td> <td>Rơ le nhiệt bảo vệ quá tải cho động cơ (ĐKB).</td> </tr> <tr> <td>5</td> <td>T, N</td> <td>2</td> <td>Công tắc tơ điều khiển động cơ quay thuận, nghịch.</td> </tr> <tr> <td>6</td> <td>M<sub>T</sub>; M<sub>N</sub></td> <td>2</td> <td>Nút ấn thường mở, điều khiển động cơ quay thuận, quay nghịch.</td> </tr> <tr> <td>7</td> <td>D</td> <td>1</td> <td>Nút ấn thường đóng, điều khiển dừng động cơ.</td> </tr> <tr> <td>8</td> <td>1Đ;2Đ;3Đ</td> <td>3</td> <td>Đèn tín hiệu trạng thái quay thuận, quay nghịch và quá tải của động cơ.</td> </tr> </tbody> </table>
+
+\- Chọn đúng chủng loại, số lượng các thiết bị và khí cụ điện cần thiết.
+
+\- Định vị các thiết bị lên bảng (giá) thực hành, hoặc tủ điện.
+
+\+ Lắp mạch điều khiển
+
+\- Đọc, phân tích sơ đồ nguyên lý và sơ đồ đi dây mạch điều khiển.
+
+\- Đánh số các dây nối giữa các thiết bị.
+
+\- Lắp mạch điều khiển theo sơ đồ và theo trình tự số dây:
+
+\- Liên kết bộ nút ấn, đánh số các đầu dây ra (có 4 hoặc 5 đầu dây ra từ bộ nút ấn).
+
+\- Đấu 1 đầu của cuộn hút này với 1 cực tiếp điểm thường đóng của công tắc tơ kia.
+
+\- Đấu cực còn lại của tiếp điểm thường đóng với các đầu dây ra từ bộ ấn.
+
+\- Đấu tiếp điểm duy trì, đầu còn lại của cuộn hút, mạch đèn tín hiệu ...
+
+\- Kiểm tra mạch điều khiển:
+
+Dùng Ohm kế chấm vào điểm số 1 và số 6 trên sơ đồ hình 2.16b.
+
+Ấn nút M_(T) để kiểm tra thông mạch, ngắn mạch cuộn dây T (nhận xét tương tự phần 1.1.3).
+
+Ấn nút M_(N) để kiểm tra thông mạch, ngắn mạch cuộn dây N.
+
+Kiểm tra mạch tín hiệu.
+
+\+ Lắp mạch động lực
+
+\- Đấu đúng theo sơ đồ đi dây.
+
+\- Hoán vị thứ tự 2 pha trong 3 pha ở công tắc tơ N (xem sơ đồ nối dây).
+
+\- Kiểm tra mạch động lực: Tiến hành tương tự như trên cần lưu ý trường hợp mất 1 pha, có thể kết hợp đo kiểm và quan sát bằng mắt.
+
+\+ Vận hành mạch điện
+
+\- Cô lập mạch động lực (hở dây nối mạch động lực phía sau rơ le nhiệt).
+
+\- Cấp nguồn và vận hành mạch điều khiển: Ấn nút MT(3,5) cuộn T(7,6) hút, đèn 1Đ sáng; Ấn nút D(1,3) cuộn T(7,6) nhã, đèn 1Đ tắt; Ấn nút MN(3,9) cuộn N(11,6) hút, đèn 2Đ sáng;
+
+\- Khi cuộn T(7,6) đang hút, ấn MN(3,9). Quan sát hiện tượng, giải thích?
+
+\- Tác động vào nút test ở RN. Quan sát hiện tượng, giải thích?
+
+\- Cắt nguồn, liên kết lại dây nối mạch động lực. Sau đó cấp nguồn cho mạch và thực hiện lại các thao tác ở trên. Quan sát chiều quay, tốc độ và trạng thái khởi động của động cơ.
+
+\+ Mô phỏng sự cố
+
+\- Sự cố 1: Mạch đang vận hành tác động vào nút test ở RN. Quan sát động cơ, ghi nhận hiện tượng, giải thích.
+
+\- Sự cố 2: Cắt nguồn, cô lập mạch động lực (hở dây nối mạch động lực phía sau rơ le nhiệt). Nối tắt tiếp điểm N(5,7) và T(9,11). Sau đó cấp lại nguồn, vận hành và quan sát hiện tượng, giải thích.
+
+Chú ý: sự cố này chỉ được mô phỏng khi đã cô lập mạch động lực.
+
+\+ Viết báo cáo về quá trình thực hành:
+
+\- Lược thuật lại quá trình lắp ráp, các sai lỗi mắc phải (nếu có).
+
+\- Giải thích các hiện tượng khi vận hành mạch, các nguyên nhân gây hư hỏng khi mô phỏng...
+
+### **2. Mạch đảo chiều quay gián tiếp**
+
+### 2.1. Sơ đồ nguyên lý của mạch điện
+
+\+ Khảo sát sơ đồ nguyên lý mạch điện (hình 4.3)
+
+\[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 4.3: Mạch đảo chiều trực tiếp đkb 3 pha
+
+### 2.2. Nguyên lý làm việc của mạch điện
+
+\+ Nguyên lý hoạt động:
+
+Đóng cầu dao CD và cấp nguồn cho mạch điều khiển: Mạch chuẩn bị làm việc.
+
+Ấn nút M_(T)(3,5), cuộn dây T(9,4) có điện nên các tiếp điểm T ở mạch động lực đóng lại, động cơ quay theo chiều thuận. Khi đó tiếp điểm T(3,5) cũng đóng lại để tự duy trì, đồng thời tiếp điểm T(13,15) mở ra để cắt điện cuộn dây N(15,4).
+
+Quá trình xảy ra tương tự khi ấn nút M_(N) (3,11). Cuộn dây N(15,4) được cấp nguồn, thứ tự pha đưa vào động cơ được hoán đổi nên động cơ sẽ quay ngược chiều với ban đầu. Lúc đó tiếp điểm N(7,9) cũng mở ra và cuộn dây T (9,4) được cô lập.
+
+Dừng máy thì ấn nút D(1,3).
+
+\+ Bảo vệ:
+
+Ngắn mạch: Cầu chì CC.
+
+Quá tải: Rơ-le nhiệt RN.
+
+Liên động:
+
+Duy trì: T(3,5); N(3,11).
+
+Khóa chéo T(13,15), N(7,9 ) có tác dụng đảm bảo an toàn cho mạch; tại một thời điểm chỉ có một công tắc tơ làm việc, tránh trường hợp ngắn mạch động lực (nếu 2 công tắc tơ cùng hút đồng thời).
+
+Chú ý:Sơ đồ này tương tự như sơ đồ hình 2.2.1, nhưng ở đây sử dụng bộ nút ấn kép (liên động cơ khí) để thực hiện đảo chiều trực tiếp. Nghĩa là, khi động cơ đang vận hành với chiều quay nào đó; muốn đảo chiều thì không cần phải ấn nút dừng mà chỉ việc ấn ngay nút đảo chiều.
+
+\+ Sơ đồ đi dây thiết bị
+
+> \[Vị trí hình trong Word nguồn chưa có hình nhúng.\]
+
+Hình 4.3: Sơ đồ đi dây mạch đảo chiều trực tiếp đkb 3 pha có tín hiệu
+
+### 2.3. Lắp đặt và vận hành mạch điện
+
+\+ Lựa chọn và gá lắp thiết bị
+
+<table> <colgroup> <col /> <col /> <col /> <col /> </colgroup> <tbody> <tr> <td>Stt</td> <td>Kí hiệu</td> <td>SL</td> <td>Chức năng</td> </tr> <tr> <td>1</td> <td>CD</td> <td>1</td> <td>Cầu dao nguồn: đóng cắt không tải toàn bộ mạch.</td> </tr> <tr> <td>2</td> <td>1CC</td> <td>3</td> <td>Cầu chì bảo vệ ngắn mạch ở mạch động lực.</td> </tr> <tr> <td>3</td> <td>2CC</td> <td>2</td> <td>Cầu chì bảo vệ ngắn mạch ở mạch điều khiển.</td> </tr> <tr> <td>4</td> <td>RN</td> <td>1</td> <td>Rơ le nhiệt bảo vệ quá tải cho động cơ (ĐKB).</td> </tr> <tr> <td>5</td> <td>T, N</td> <td>2</td> <td>Công tắc tơ điều khiển động cơ quay thuận, nghịch.</td> </tr> <tr> <td>6</td> <td>M<sub>T</sub>; M<sub>N</sub></td> <td>2</td> <td>Nút ấn kép (liên động cơ khí), điều khiển động cơ quay thuận, quay nghịch.</td> </tr> <tr> <td>7</td> <td>D</td> <td>1</td> <td>Nút ấn thường đóng, điều khiển dừng động cơ.</td> </tr> <tr> <td>8</td> <td>1Đ;2Đ;3Đ</td> <td>3</td> <td>Đèn tín hiệu trạng thái quay thuận, quay nghịch và quá tải của động cơ.</td> </tr> </tbody> </table>
+
+\- Chọn đúng chủng loại, số lượng các thiết bị và khí cụ điện cần thiết.
+
+\- Định vị các thiết bị lên bảng (giá) thực hành, hoặc tủ điện.
+
+\+ Lắp mạch điều khiển
+
+\- Tương tự như các mạch điều khiển khác
+
+\- Lưu ý đấu khi đấu bộ nút ấn kép M_(T) (3,5); M_(N) (3,11).
+
+\- Khi lắp ráp cần liên kết chính xác các cực nối dây trong bộ nút ấn.
+
+\- Cần xác định chính xác vị trí lắp tiếp điểm duy trì.
+
+\+ Lắp mạch động lực
+
+\- Tương tự như các .mạch động lực khác.
+
+\+ Mô phỏng sự cố (Tự tạo sự cố nhưng các sự cố đó phải an toàn)
+
+**BÀI TẬP MỞ RỘNG**
+
+Mạch đảo chiều quay trực tiếp ĐKB 3 pha điều khiển ở 2 nơi.
+
+\- Sinh viên vẽ hoàn chỉnh sơ đồ và lắp ráp mạch.
+
+\- Vận hành, quan sát và ghi nhận hiện tượng.
+
+\- Mô phỏng sự cố, quan sát ghi nhận hiện tượng.
+
+\- Làm báo cáo thực hành, giải thích hiện tượng.
+
+## Ôn tập và báo cáo
+
+- Ghi lại trạng thái T, N và đèn tín hiệu khi thay đổi chiều.
+- Giải thích vai trò tiếp điểm thường đóng của công tắc tơ đối diện.
+
+**Câu hỏi.** Nếu khóa chéo mất tác dụng, điều kiện nào cần phát hiện?

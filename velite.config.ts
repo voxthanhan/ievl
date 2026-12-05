@@ -18,7 +18,13 @@ const lessons = defineCollection({
     section: s.string(),
     summary: s.string(),
     status: s.enum(['preview', 'approved']).default('preview'),
-    source: s.object({ file: s.string(), originalFile: s.string().optional(), section: s.string() }),
+    source: s.object({
+      file: s.string(),
+      originalFile: s.string().optional(),
+      section: s.string(),
+      localOnly: s.boolean().default(false),
+      tables: s.number().int().nonnegative().optional(),
+    }),
     figures: s.array(s.object({
       id: key,
       src: s.string().startsWith('/images/lessons/'),

@@ -1,8 +1,8 @@
 # IEVL · Giáo trình điện công nghiệp
 
-Bản mẫu đầu tiên của giai đoạn 1 là **MĐ 14.03, mục 1**, theo [kế hoạch triển khai](./Implementation_plan.md). Trang đọc và màn chiếu lấy nội dung từ cùng một tệp bài MDX. Velite tạo dữ liệu bài học khi build và KaTeX hiển thị công thức trong bài đọc.
+Mô-đun **MĐ 14 · Trang bị điện** có 10 bài, theo [kế hoạch triển khai](./Implementation_plan.md). Trang đọc và màn chiếu lấy nội dung từ cùng một tệp bài MDX. Velite tạo dữ liệu bài học khi build và KaTeX hiển thị công thức trong bài đọc.
 
-## Mở bài mẫu
+## Mở giáo trình
 
 Yêu cầu Node.js 22 trở lên. Cài và chạy ứng dụng tại thư mục dự án.
 
@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Mở [bài MĐ 14.03](http://localhost:3000/giao-trinh/md-14-03-mot-vi-tri). Chọn **Trình chiếu** để mở sáu màn. Dùng phím mũi tên, danh sách màn hoặc nút Trước/Tiếp để chuyển màn. Công cụ trình chiếu có phóng to, toàn màn hình, bút vẽ, hoàn tác và xóa chú thích.
+Mở [danh mục mô-đun](http://localhost:3000/giao-trinh) rồi chọn bài và nút **Trình chiếu**. Dùng phím mũi tên, danh sách màn hoặc nút Trước/Tiếp để chuyển màn. Công cụ trình chiếu có phóng to, toàn màn hình, bút vẽ, hoàn tác và xóa chú thích. [MĐ 14.03](http://localhost:3000/giao-trinh/md-14-03-mot-vi-tri) có cả phần điều khiển một vị trí và nhiều vị trí.
 
 ## Chuyển Word sang bản MDX nháp
 
@@ -22,14 +22,15 @@ Mở [bài MĐ 14.03](http://localhost:3000/giao-trinh/md-14-03-mot-vi-tri). Ch�
    npx tsx scripts/import-docx.ts "./docs/working/md-14-03-mot-vi-tri.docx" md-14-03-mot-vi-tri
    ```
 
-3. Mỗi lượt nhập tạo thư mục riêng trong `.drafts/`. Duyệt Markdown, `ra-soat.md`, hình trong `assets/` và đối chiếu lại bảng, công thức, ký hiệu và số hình với Word. Lượt nhập mới giữ nguyên bản đã biên tập.
-4. Cập nhật thông tin nguồn, nội dung và các màn chiếu trong bản MDX. Đưa bản đã biên tập vào `content/` và chép tài nguyên đã duyệt từ `assets/` vào `public/images/lessons/<slug>/`. Ba sơ đồ minh họa của bài mẫu có chú thích liên hệ Hình 3.1–3.3 và cần được giảng viên đối chiếu với sơ đồ thực hành. Các vị trí hình tương ứng trong bản Word nguồn thiếu hình nhúng.
+3. Mỗi lượt nhập tạo thư mục riêng trong `.drafts/`. Đối chiếu số bảng, ô gộp, công thức, ký hiệu, hình và chú thích trong bản nháp với Word. Chuyển WMF và EMF sang PNG để trình duyệt hiển thị. Ghi chú trong bài đọc nếu Word thiếu hình hoặc có ký hiệu cần đối chiếu.
+4. Cập nhật thông tin nguồn, nội dung và các màn chiếu trong bản MDX. Đưa bản đã biên tập vào `content/` và chép tài nguyên đã duyệt vào `public/images/lessons/<slug>/`. Đặt `source.localOnly` cho nguồn Word chỉ lưu ở máy biên tập và ghi số bảng đối chiếu vào `source.tables`. Giảng viên đối chiếu sơ đồ dựng từ thuyết minh với sơ đồ thực hành trước khi dùng tại xưởng.
 
 ## Kiểm tra trước khi phát hành
 
 ```powershell
 npm run typecheck
 npm run build
+npm run check:site
 ```
 
-Kiểm tra trang đọc và trình chiếu trên máy chiếu của lớp. Giảng viên duyệt nội dung và ba sơ đồ minh họa của bài mẫu trước khi áp dụng quy trình cho các bài còn lại trong MĐ 14.
+Workflow [Verify MĐ 14 for Vercel](./.github/workflows/verify-md14.yml) build và kiểm tra đủ 10 bài khi có pull request hoặc push vào `main`. Kết nối GitHub của dự án Vercel tự tạo lượt triển khai khi có commit mới trên `main`. Bản production chờ workflow của đúng SHA thành công rồi mới build và phát hành.

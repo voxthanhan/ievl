@@ -38,6 +38,7 @@ function importLesson() {
   const doc = JSON.parse(runPandoc(['--from=docx', '--to=json', '--extract-media=assets', source])) as PandocDocument;
   const issues = new Set<string>();
   const markers = new Map<string, string>();
+  const tables: { block: Block; marker: string }[] = [];
 
   function inlineText(value: unknown): string {
     if (Array.isArray(value)) return value.map(inlineText).join('');
@@ -91,16 +92,49 @@ function importLesson() {
         issues.add(`Kiểm tra ảnh liên kết ${target}.`);
       }
     }
-    if (node.t === 'Para' && /(^\s*\/\s*$|Bản Word nguồn không có hình nhúng)/.test(inlineText(node))) {
+    if (node.t === 'Para' && /(^\s*\/\s*$|Word nguồn.+(?:thiếu|chưa có|không có) hình nhúng)/.test(inlineText(node))) {
       issues.add('Có vị trí hình thiếu trong bản Word nguồn. Đối chiếu với sơ đồ thực hành trước khi duyệt.');
     }
-    if (node.t === 'Table') issues.add('Đối chiếu bảng, nhất là ô gộp và đơn vị, với bản Word.');
     prepareMdx(node.c);
+    if (node.t === 'Table') {
+      issues.add('Đối chiếu bảng, ô gộp và đơn vị với bản Word.');
+      const marker = protect('');
+      tables.push({ block: { ...node }, marker });
+      // Markdown pipe tables cannot represent Word row and column spans.
+      node.t = 'Para';
+      node.c = [{ t: 'Str', c: marker }];
+    }
   }
 
   prepareMdx(doc.blocks);
+  if (tables.length > 0) {
+    const tableHtml = runPandoc(['--from=json', '--to=html5', '--wrap=none'], JSON.stringify({
+      ...doc,
+      meta: {},
+      blocks: tables.map(({ block }) => block),
+    }));
+    const extracted = [...tableHtml.matchAll(/<table(?:\s[^>]*)?>[\s\S]*?<\/table>/gi)];
+    if (extracted.length !== tables.length) throw new Error('Không thể giữ toàn bộ bảng Word trong bản nháp MDX.');
+
+    for (const [index, [table]] of extracted.entries()) {
+      const jsx = table.replace(/<[^>]+>/g, (tag) => tag
+        .replace(/\s(?:class|style|width|height)="[^"]*"/gi, '')
+        .replace(/\bcolspan="(\d+)"/gi, 'colSpan={$1}')
+        .replace(/\browspan="(\d+)"/gi, 'rowSpan={$1}')
+        .replace(/^(<(?:img|br|hr|col)\b[^>]*?)\s*\/?\s*>$/i, '$1 />'))
+        .replace(/\r?\n/g, ' ');
+      markers.set(tables[index].marker, jsx);
+    }
+  }
   let body = runPandoc(['--from=json', '--to=gfm+tex_math_dollars-raw_html', '--wrap=none'], JSON.stringify(doc));
-  for (const [marker, entity] of markers) body = body.replaceAll(marker, entity);
+  for (const { marker } of tables.toReversed()) body = body.replaceAll(marker, () => markers.get(marker)!);
+  for (const [marker, value] of markers) body = body.replaceAll(marker, () => value);
+  body = body.replace(/<table>[\s\S]*?<\/table>/g, (table) =>
+    table.replace(/\s*\$\$\s*([\s\S]*?)\s*\$\$\s*/g, (_, math: string) => ' $' + math.replace(/\s+/g, ' ') + '$ ')
+      .replace(/\r?\n/g, ' '),
+  );
+  body = body.replace(/^#+[ \t]*(?=\r?$)/gm, '')
+    .replace(/^(#{1,6}[ \t]+[^\r\n]*?\S)[ \t]+(?=\r?$)/gm, '$1');
 
   const frontmatter = stringify({
     title,
