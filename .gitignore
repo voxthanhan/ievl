@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.velite/
+.cache/
+.drafts/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+.env*
+/docs/*.doc
+/docs/*.docx

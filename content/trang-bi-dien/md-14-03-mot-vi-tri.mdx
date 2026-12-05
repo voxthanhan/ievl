@@ -1,0 +1,147 @@
+---
+title: Điều khiển động cơ ba pha không đảo chiều quay
+slug: md-14-03-mot-vi-tri
+moduleCode: MĐ 14
+moduleTitle: Trang bị điện
+lessonCode: MĐ 14.03
+section: Mục 1 · Mạch điều khiển một vị trí
+summary: Đọc sơ đồ, giải thích mạch tự giữ và kiểm tra mạch điều khiển bằng ôm kế.
+status: preview
+source:
+  file: docs/working/md-14-03-mot-vi-tri.docx
+  originalFile: docs/14. MĐ 14. Trang bị điện.doc
+  section: Bài 3, mục 1. Tham khảo MĐ 12.02, mục 6.1 cho thao tác VOM.
+figures:
+  - id: nguyen-ly
+    src: /images/lessons/md-14-03-mot-vi-tri/nguyen-ly.svg
+    label: Tham chiếu Hình 3.1
+    title: Mạch khởi động trực tiếp một chiều.
+    alt: Mạch động lực đi qua CD, 1CC, tiếp điểm K và RN đến động cơ. Mạch điều khiển có nút D, nút M song song tiếp điểm tự giữ K, cuộn K và tiếp điểm RN.
+    note: Minh họa dựng lại từ thuyết minh trong giáo trình.
+  - id: di-day
+    src: /images/lessons/md-14-03-mot-vi-tri/di-day.svg
+    label: Tham chiếu Hình 3.2
+    title: Đối chiếu các nhánh chức năng.
+    alt: Hai dãy khối chức năng chỉ đường từ cầu dao đến động cơ và đường từ cầu chì điều khiển đến cuộn K và rơ-le nhiệt.
+    note: Minh họa chức năng, chưa xác nhận sơ đồ đấu dây và số đầu nối.
+  - id: do-kiem
+    src: /images/lessons/md-14-03-mot-vi-tri/do-kiem.svg
+    label: Tham chiếu Hình 3.3
+    title: Kiểm tra mạch điều khiển bằng ôm kế.
+    alt: Ôm kế nối hai điểm kiểm tra trên nhánh gồm nút dừng D, nút mở máy M, cuộn K và tiếp điểm thường đóng RN, với nguồn đã cô lập.
+    note: Minh họa phép đo từ thuyết minh, các điểm đo ký hiệu P và Q để phân biệt với số dây thật.
+presentation:
+  - id: muc-tieu
+    section: mục-tiêu
+    title: Mạch khởi động trực tiếp một vị trí
+    points:
+      - Phân biệt mạch động lực với mạch điều khiển.
+      - Giải thích vì sao nhả M mà động cơ vẫn chạy.
+      - Xác định điều kiện kiểm tra bằng ôm kế.
+  - id: doc-so-do
+    section: sơ-đồ-mạch-điện
+    title: Đọc sơ đồ mạch điện
+    figure: nguyen-ly
+    points:
+      - Động lực cấp điện cho động cơ qua tiếp điểm chính K.
+      - Điều khiển dùng M để mở máy, D để dừng và RN để ngắt khi quá tải.
+  - id: tu-giu
+    section: nguyên-lý-tự-giữ
+    title: Vì sao cuộn K vẫn có điện?
+    figure: nguyen-ly
+    points:
+      - Ấn M làm cuộn K hút và đóng tiếp điểm phụ K.
+      - Buông M, tiếp điểm phụ K duy trì đường cấp cho cuộn hút.
+    question:
+      prompt: Điều gì xảy ra nếu nhánh tiếp điểm tự giữ K bị hở?
+      answer: Cuộn K chỉ có điện trong lúc giữ M. Buông M thì cuộn K nhả và động cơ dừng.
+  - id: do-kiem
+    section: đo-kiểm-mạch
+    title: Kiểm tra bằng ôm kế
+    figure: do-kiem
+    points:
+      - Cô lập nguồn và xác nhận mạch không còn điện áp.
+      - Chọn thang Ω và chỉnh 0 Ω với đồng hồ kim.
+      - Đặt hai que vào điểm kiểm tra, giữ M và đọc kết quả.
+  - id: bao-ve
+    section: vận-hành-và-quan-sát-sự-cố
+    title: Quan sát rơ-le nhiệt tác động
+    figure: di-day
+    points:
+      - Khi RN tác động, tiếp điểm bảo vệ mở và cuộn K nhả.
+      - Theo trình tự trong giáo trình, đèn 1Đ tắt và đèn 2Đ sáng.
+      - Cấp điện lại sau khi mất nguồn thì cần thao tác mở máy lần nữa.
+  - id: on-tap
+    section: ôn-tập-và-báo-cáo
+    title: Giải thích từ hiện tượng quan sát
+    points:
+      - Chỉ ra nhánh duy trì điện cho cuộn K sau khi buông M.
+      - Nêu hiện tượng khi hở nhánh tự giữ và khi RN tác động.
+      - Ghi hai điểm đo, thang đo, kết quả và kết luận.
+---
+
+## Mục tiêu
+
+- Phân tích sơ đồ điều khiển động cơ không đồng bộ ba pha quay theo một chiều.
+- Trình bày trình tự kiểm tra và vận hành mạch điều khiển một vị trí.
+- Giải thích hiện tượng quan sát được khi thử bảo vệ hoặc khi nhánh tự giữ bị hở.
+
+## Sơ đồ mạch điện
+
+Mạch động lực cấp điện cho động cơ ba pha. Mạch điều khiển cấp điện cho cuộn hút công tắc tơ **K** để đóng hoặc mở đường cấp động lực. Mạch minh họa bên dưới dùng ký hiệu khí cụ trong giáo trình.
+
+<Diagram id="nguyen-ly" />
+
+| Ký hiệu | Chức năng |
+| --- | --- |
+| `CD` | Cầu dao nguồn. |
+| `1CC`, `2CC` | Cầu chì bảo vệ ngắn mạch cho phần động lực và điều khiển. |
+| `K` | Công tắc tơ. Tiếp điểm chính đóng cắt động lực. Tiếp điểm phụ thường mở tạo nhánh tự giữ. |
+| `RN` | Rơ-le nhiệt. Tiếp điểm bảo vệ mở khi rơ-le tác động. |
+| `M`, `D` | Nút mở máy thường mở và nút dừng thường đóng. |
+| `1Đ`, `2Đ` | Hai đèn tín hiệu làm việc và quá tải trong bài thực hành. |
+
+<Diagram id="di-day" />
+
+## Nguyên lý tự giữ
+
+1. Khi có nguồn điều khiển và `RN` ở trạng thái bình thường, ấn `M` cấp điện cho cuộn `K`.
+2. `K` hút, tiếp điểm chính đóng để cấp điện cho động cơ. Tiếp điểm phụ thường mở của `K` đóng, tạo đường cấp song song với `M`.
+3. Khi buông `M`, cuộn `K` vẫn được cấp điện qua tiếp điểm phụ. Ấn `D` hoặc tác động `RN` làm mạch cuộn hút mất điện, `K` nhả và động cơ dừng.
+4. Nếu mất nguồn, tiếp điểm tự giữ mở khi `K` nhả. Khi nguồn trở lại và các nút ở trạng thái nghỉ, mạch chờ thao tác mở máy mới.
+
+## Đo kiểm mạch
+
+> Cô lập nguồn và xác nhận khu vực đo không còn điện áp trước khi dùng thang điện trở hoặc thông mạch.
+
+Theo phần thực hành của MĐ 12.02, chọn thang Ω phù hợp. Với VOM kim, chập hai que và chỉnh kim về $0\,\Omega$ trước khi đo. Trên sơ đồ kiểm tra mạch điều khiển, đặt que vào hai điểm kiểm tra, giữ `M` và quan sát kim. Kết quả đọc phụ thuộc cấu hình mạch và các nhánh song song tại điểm đo.
+
+<Diagram id="do-kiem" />
+
+| Quan sát | Nhận xét để kiểm tra tiếp |
+| --- | --- |
+| Có giá trị điện trở hữu hạn | Có đường dẫn qua mạch đang kiểm tra. Đối chiếu với điện trở dự kiến và trạng thái các tiếp điểm. |
+| Chỉ gần $0\,\Omega$ | Kiểm tra xem đường đo có bị nối tắt, bao gồm khả năng bỏ qua cuộn `K`. |
+| Kim ở phía vô cùng hoặc đồng hồ số báo OL | Đường đo hở trong cấu hình hiện tại. Kiểm tra điểm đặt que, nút ấn, dây và cuộn hút. |
+
+## Vận hành và quan sát sự cố
+
+Trong phần minh họa, giảng viên cho lớp dự đoán trạng thái cuộn hút và đèn trước mỗi thao tác. Phần vận hành thiết bị thật thực hiện tại xưởng dưới hướng dẫn của giảng viên.
+
+Giáo trình yêu cầu chọn khí cụ phù hợp với thông số động cơ, đọc sơ đồ nguyên lý và sơ đồ đi dây, rồi kiểm tra riêng mạch điều khiển và mạch động lực. Phần kiểm tra mạch động lực xét tính thông mạch của từng pha trước khi nối động cơ. Sau khi thử chức năng điều khiển với phần động lực đã cô lập, giảng viên hướng dẫn chuyển sang vận hành toàn mạch tại xưởng.
+
+| Tình huống | Hiện tượng cần ghi nhận |
+| --- | --- |
+| Ấn rồi buông `M` ở mạch bình thường | `K` hút và giữ, đèn `1Đ` duy trì sáng. |
+| Ấn `D` | `K` nhả và đèn `1Đ` tắt. |
+| Thử tác động `RN` khi mạch đang chạy | `K` nhả, `1Đ` tắt và `2Đ` sáng theo bố trí tín hiệu của bài. |
+| Hở nhánh tự giữ `K` | Cuộn hút chỉ có điện khi giữ `M`. |
+| Hở một pha mạch động lực | Đối chiếu thông mạch từng pha khi đã cô lập nguồn. Ghi hiện tượng quan sát trong điều kiện thí nghiệm do giảng viên thiết lập. |
+
+## Ôn tập và báo cáo
+
+1. Dùng sơ đồ giải thích đường cấp cho cuộn `K` trước và sau khi buông `M`.
+2. So sánh hiện tượng của mạch bình thường với mạch hở nhánh tự giữ.
+3. Ghi cho mỗi lần kiểm tra: hai điểm đo, thang đo, kết quả có đơn vị, trạng thái nút ấn và nhận xét.
+
+**Ghi chú biên tập.** Tệp Word nguồn có các chú thích Hình 3.1–3.3. Các sơ đồ trên trang này được dựng từ phần thuyết minh và cần được giảng viên đối chiếu với bản hình gốc hoặc sơ đồ thực hành của lớp trước khi duyệt bài.
